@@ -7,26 +7,26 @@ import type { LandingContent } from "../types";
 export default (f: Facts): LandingContent => ({
   metaTitle: "Meal Planner App & Diet Plans | MyNutriRise",
   metaDescription:
-    "Plan a week of meals in minutes with MyNutriRise: calorie-counted meal plans, grocery lists, halal recipes and four-week diet plans. Start planning free.",
+    "Plan a week of meals with MyNutriRise Premium: calorie-counted meal plans, grocery lists and four-week diet plans. Meal templates and Quick Add are free.",
   breadcrumb: "Meal Planner",
   title: "Meal planner app: plan your week, shop once, eat to your goal",
   intro:
-    "MyNutriRise is a free meal planner and diet plan app. Build a week of meals that fits your calorie and protein targets, turn it into a grocery list, and log each meal in one tap when you eat it.",
+    "MyNutriRise is a meal planner and diet plan app. Save the meals you eat often as templates and log them in one tap, free. With Premium, plan a whole week that fits your calorie and protein targets and turn it into a grocery list.",
   screenshots: [
     {
       name: "meal-prep",
       alt: "MyNutriRise meal planner showing a weekly plan with meals and calories for each day",
-      caption: "Plan the week, with calories and protein for every day.",
+      caption: "Plan the week with Premium, with calories and protein for every day.",
     },
     {
       name: "grocery",
       alt: "MyNutriRise grocery list generated from a weekly meal plan, grouped by produce, dairy and meat",
-      caption: "Turn your plan into a grocery list grouped by aisle.",
+      caption: "With Premium, turn your plan into a grocery list grouped by aisle.",
     },
     {
       name: "meal-templates",
       alt: "MyNutriRise meal templates with protein, carbs and fat and an Add to Log button",
-      caption: "Save meals you eat often and log them in one tap.",
+      caption: "Save meals you eat often and log them in one tap, free.",
     },
   ],
   blocks: [
@@ -39,27 +39,27 @@ export default (f: Facts): LandingContent => ({
     { type: "h3", text: "1. Start from your numbers" },
     {
       type: "p",
-      text: "A plan only helps if it fits your goal. Find your daily target with the <calorie>calorie calculator</calorie> and split it into protein, carbs and fat with the <macro>macro calculator</macro>. In the app, the weekly planner shows calories and protein for each day and for the whole week, so you can see at a glance whether the plan matches your targets.",
+      text: "A plan only helps if it fits your goal. Find your daily target with the <calorie>calorie calculator</calorie> and split it into protein, carbs and fat with the <macro>macro calculator</macro>. With Premium, the weekly planner in the app shows calories and protein for each day and for the whole week, so you can see at a glance whether the plan matches your targets.",
     },
     { type: "h3", text: "2. Choose recipes you will actually eat" },
     {
       type: "p",
-      text: `Pick from ${f.RECIPES} recipes across ${f.CUISINES} cuisines, each with full nutrition details, and filter by vegetarian, keto, high-protein or gluten-free. The dish and recipe catalogue is screened for pork and alcohol. Browse a sample in our <recipes>recipe library</recipes>. You can also import a recipe from sites such as AllRecipes or BBC Good Food and the app estimates its calories and macros from the ingredients.`,
+      text: `Pick from ${f.RECIPES} recipes across ${f.CUISINES} cuisines, each with full nutrition details, and filter by vegetarian, keto, high-protein or gluten-free. The dish and recipe catalogue is screened for pork and alcohol. Browse a sample in our <recipes>recipe library</recipes>. With Premium you get the full recipe library and can import a recipe from sites such as AllRecipes or BBC Good Food and the app estimates its calories and macros from the ingredients.`,
     },
     { type: "h3", text: "3. Or let a plan do the thinking" },
     {
       type: "p",
-      text: `If you would rather not build a week from scratch, follow one of ${f.DIET_PLAN_COUNT} guided four-week diet plans, such as clean eating, high protein or Mediterranean, or let the AI create daily and weekly meal plans for styles like keto, Mediterranean and vegan.`,
+      text: `If you would rather not build a week from scratch, start one of ${f.DIET_PLAN_COUNT} guided four-week diet plans, such as clean eating, high protein or Mediterranean: the first week is free and the full four weeks come with Premium. With Premium, the AI can also create daily and weekly meal plans for styles like keto, Mediterranean and vegan.`,
     },
     { type: "h3", text: "4. Shop once" },
     {
       type: "p",
-      text: "The meal prep planner turns your week into a grocery list grouped by aisle, so you buy what you need and nothing more. You can share the plan and the list with whoever does the shopping.",
+      text: "With Premium, the meal prep planner turns your week into a grocery list grouped by aisle, so you buy what you need and nothing more. You can share the plan and the list with whoever does the shopping.",
     },
     { type: "h3", text: "5. Log in one tap" },
     {
       type: "p",
-      text: "Save meals you eat often as templates and add them to your day with one tap. If you go off-plan, snap a photo of what you ate instead and the AI logs it, so your day stays accurate either way.",
+      text: "Save meals you eat often as templates and add them to your day with one tap; templates and Quick Add are free. If you go off-plan, snap a photo of what you ate instead and the AI logs it, so your day stays accurate either way.",
     },
     { type: "h2", text: "How to build a balanced week" },
     {
@@ -121,16 +121,16 @@ export default (f: Facts): LandingContent => ({
     {
       question: "Is MyNutriRise a free meal planner?",
       answer:
-        "Yes. You can download the app and plan meals for free. Premium is optional and raises limits on features such as AI photo scans and the AI coach.",
+        "Partly. The app is free to download, and meal templates and Quick Add are free: save the meals you eat often and log them in one tap. The weekly meal planner, grocery lists, recipe import, AI meal plans and weeks 2–4 of the guided diet plans need Premium.",
     },
     {
       question: "Can the app make a meal plan for me?",
-      answer: `Yes. You can follow one of ${f.DIET_PLAN_COUNT} guided four-week diet plans or let the AI create daily and weekly meal plans for styles such as keto, Mediterranean and vegan.`,
+      answer: `Yes. You can start any of the ${f.DIET_PLAN_COUNT} guided four-week diet plans and follow the first week free; the remaining weeks need Premium. With Premium, the AI can also create daily and weekly meal plans for styles such as keto, Mediterranean and vegan.`,
     },
     {
       question: "Does it create a grocery list?",
       answer:
-        "Yes. The meal prep planner turns your weekly plan into a grocery list grouped by aisle, which you can share.",
+        "Yes, with Premium. The meal prep planner turns your weekly plan into a grocery list grouped by aisle, which you can share.",
     },
     {
       question: "Can I plan halal meals?",
@@ -145,11 +145,11 @@ export default (f: Facts): LandingContent => ({
     {
       question: "Can I add my own recipes?",
       answer:
-        "Yes. Import a recipe from a supported recipe website or save your own meals as templates, and the app estimates calories and macros from the ingredients.",
+        "Yes. Saving your own meals as templates is free. With Premium you can also import a recipe from a supported recipe website, and the app estimates calories and macros from the ingredients.",
     },
   ],
   disclaimer:
     "This page gives general information, not medical advice. Calorie values are estimates. If you have a medical condition, food allergies, are pregnant or breastfeeding, or are under 18, speak to a doctor or registered dietitian before changing your diet.",
-  ctaTitle: "Plan your week with MyNutriRise",
-  ctaBody: "Free to download. Build a plan that fits your targets and get a grocery list in minutes.",
+  ctaTitle: "Start planning with MyNutriRise",
+  ctaBody: "Free to download, with free meal templates and Quick Add. Upgrade to Premium for the weekly planner and grocery lists.",
 });
