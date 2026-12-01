@@ -144,7 +144,7 @@ export function ComparePage({ lang, slug }: { lang: Locale; slug: CompareSlug })
           >
             {tools.shared.ctaButton}
           </Link>
-          <StoreButtons lang={lang} t={common.store} className="mt-5" />
+          <StoreButtons lang={lang} t={common.store} className="mt-5" placement="compare" />
         </div>
       </div>
     </div>

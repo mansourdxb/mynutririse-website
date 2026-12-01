@@ -25,17 +25,20 @@ export function StoreButtons({
   lang,
   reassurance = false,
   className = "",
+  placement = "page",
 }: {
   t: StoreText;
   lang: Locale;
   reassurance?: boolean;
   className?: string;
+  /** Where the buttons sit (landing, tool, article…), reported with download clicks and store campaigns. */
+  placement?: string;
 }) {
   return (
     <div className={className}>
       <div className="flex flex-wrap items-center justify-center gap-3">
-        <StoreBadge store="apple" lang={lang} t={t} />
-        <StoreBadge store="google" lang={lang} t={t} />
+        <StoreBadge store="apple" lang={lang} t={t} placement={placement} />
+        <StoreBadge store="google" lang={lang} t={t} placement={placement} />
       </div>
       {reassurance && <p className="mt-4 text-center text-sm text-ink-3">{t.reassurance}</p>}
     </div>

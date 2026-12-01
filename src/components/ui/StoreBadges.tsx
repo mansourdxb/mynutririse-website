@@ -1,6 +1,7 @@
 import Image from "next/image";
-import { APP_STORE_URL, PLAY_STORE_URL, type Locale } from "@/i18n/config";
+import type { Locale } from "@/i18n/config";
 import { downloadClickAttrs } from "@/lib/analytics";
+import { storeUrl } from "@/lib/storeLinks";
 import type { Messages } from "@/i18n/messages";
 
 /**
@@ -46,7 +47,7 @@ export function StoreBadge({
   const label = apple ? `${t.appleSmall} ${t.appleBig}` : `${t.googleSmall} ${t.googleBig}`;
   return (
     <a
-      href={apple ? APP_STORE_URL : PLAY_STORE_URL}
+      href={storeUrl(store, lang, placement)}
       target="_blank"
       rel="noopener"
       data-store={store}

@@ -2,9 +2,10 @@
 
 import { useEffect, useSyncExternalStore } from "react";
 import Image from "next/image";
-import { APP_STORE_URL, PLAY_STORE_URL, localePath, type Locale } from "@/i18n/config";
+import { localePath, type Locale } from "@/i18n/config";
 import type { Messages } from "@/i18n/messages";
 import { downloadClickAttrs } from "@/lib/analytics";
+import { storeUrl } from "@/lib/storeLinks";
 
 const DISMISS_KEY = "mnr-download-bar-dismissed";
 const DISMISS_EVENT = "mnr-download-bar";
@@ -43,7 +44,7 @@ export function MobileDownloadBar({ lang, t }: { lang: Locale; t: Messages["comm
   const dismissed = useSyncExternalStore(subscribeDismissed, readDismissed, () => true);
   const scrolled = useSyncExternalStore(subscribeScroll, () => window.scrollY > SHOW_AFTER_PX, () => false);
   const store = useSyncExternalStore(noSubscribe, storeForDevice, () => null);
-  const href = store === "apple" ? APP_STORE_URL : store === "google" ? PLAY_STORE_URL : localePath(lang, "/download");
+  const href = store ? storeUrl(store, lang, "mobile_bar") : localePath(lang, "/download");
   const external = store !== null;
   const show = scrolled && !dismissed;
 

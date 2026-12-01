@@ -39,7 +39,7 @@ export function CTA({
           </AnimatedSection>
 
           <AnimatedSection delay={0.2} className="mt-10">
-            <StoreButtons lang={lang} t={store} />
+            <StoreButtons lang={lang} t={store} placement="cta" />
           </AnimatedSection>
         </div>
       </div>
