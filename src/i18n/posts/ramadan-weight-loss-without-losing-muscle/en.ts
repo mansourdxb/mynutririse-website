@@ -5,9 +5,9 @@ import type { PostContent } from "../types";
 // such as <ramadan>…</ramadan> are listed in LINK_TAGS there.
 export default (f: Facts): PostContent => ({
   title: "Losing weight during Ramadan without losing muscle",
-  metaTitle: "Lose Weight in Ramadan Without Losing Muscle",
+  metaTitle: "How to Lose Weight in Ramadan Without Losing Muscle",
   description:
-    "How to lose fat during Ramadan while keeping your muscle: what research shows, the right deficit, protein at iftar and suhoor, training timing and after Eid.",
+    "Ramadan weight loss without losing muscle: what research shows, the right calorie deficit, protein at iftar and suhoor, when to train, and what to do after Eid.",
   breadcrumb: "Ramadan weight loss",
   readTime: "8 min read",
   blocks: [
@@ -83,7 +83,7 @@ export default (f: Facts): PostContent => ({
     },
     {
       type: "p",
-      text: "Sweets are part of Ramadan for many families. Enjoy them in small portions a few times a week rather than every night, and log them so you can see how they fit. Our <ramadan>Ramadan diet plan</ramadan> page has more detail on balanced suhoor and iftar meals.",
+      text: "Sweets are part of Ramadan for many families. Enjoy them in small portions a few times a week rather than every night, and log them so you can see how they fit. Our <ramadan>Ramadan diet plan</ramadan> page has more detail on balanced suhoor and iftar meals, and the <ramadannutrition>Ramadan nutrition guide</ramadannutrition> covers water and calories between iftar and suhoor.",
     },
     { type: "h2", text: "After Eid: keep what you gained" },
     {
