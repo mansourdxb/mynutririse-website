@@ -4,6 +4,7 @@ import type { Locale } from "@/i18n/config";
 import type { Messages } from "@/i18n/messages";
 
 export function CTA({
+  lang,
   t,
   store,
 }: {
@@ -38,7 +39,7 @@ export function CTA({
           </AnimatedSection>
 
           <AnimatedSection delay={0.2} className="mt-10">
-            <StoreButtons t={store} />
+            <StoreButtons lang={lang} t={store} />
           </AnimatedSection>
         </div>
       </div>

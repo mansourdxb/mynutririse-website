@@ -116,8 +116,8 @@ export default async function ComparePage({
         <div className="mt-12 rounded-[2rem] bg-gradient-to-br from-emerald-700 via-emerald-600 to-teal-600 shadow-[0_30px_60px_-30px_rgb(4_120_87/0.55)] dark:from-emerald-900 dark:via-emerald-800 dark:to-teal-900 dark:shadow-none dark:ring-1 dark:ring-white/10 p-8 text-center sm:p-10">
           <h2 className="text-h3 text-white">{t.ctaTitle}</h2>
           <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
-            <AppStoreButton store="apple" t={common.store} />
-            <AppStoreButton store="google" t={common.store} />
+            <AppStoreButton lang={lang} store="apple" t={common.store} />
+            <AppStoreButton lang={lang} store="google" t={common.store} />
           </div>
         </div>
       </div>

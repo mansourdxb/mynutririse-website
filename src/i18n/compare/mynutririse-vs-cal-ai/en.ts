@@ -26,7 +26,7 @@ export default (f: Facts): CompareContent => ({
     },
     {
       feature: "Halal and cultural food",
-      ours: `${f.CUISINES} cuisines incl. Gulf, Middle Eastern and South Asian; halal filtering checked across every dish`,
+      ours: `${f.CUISINES} cuisines incl. Gulf, Middle Eastern and South Asian; dish catalogue screened for pork and alcohol`,
       theirs: "Not mentioned in its store listing",
     },
     {
@@ -98,7 +98,7 @@ export default (f: Facts): CompareContent => ({
     },
     {
       question: "Which app is better for halal food?",
-      answer: `MyNutriRise checks halal filtering across every dish in its library of ${f.CUISINES} cuisines. Halal food is not mentioned in Cal AI's store listing.`,
+      answer: `MyNutriRise screens its dish catalogue of ${f.CUISINES} cuisines for pork and alcohol, though this is not a halal certification. Halal food is not mentioned in Cal AI's store listing.`,
     },
   ],
   summary: {

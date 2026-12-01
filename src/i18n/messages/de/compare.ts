@@ -16,7 +16,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
   rows: [
     {
       feature: "Bibliotheken für halale & kulturelle Küche",
-      ours: `${f.CUISINES} Küchen der Welt – türkisch, marokkanisch, pakistanisch, afghanisch, Golfregion & mehr, durchgehend auf Halal geprüft`,
+      ours: `${f.CUISINES} Küchen der Welt – türkisch, marokkanisch, pakistanisch, afghanisch, Golfregion & mehr, Gerichtekatalog auf Schweinefleisch und Alkohol geprüft`,
       theirs: "Große allgemeine Lebensmitteldatenbank; keine eigenen Halal- oder Kulturküchen-Bibliotheken",
     },
     {
@@ -78,7 +78,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
     },
     {
       question: "Ist MyFitnessPal halal-freundlich?",
-      answer: `MyFitnessPal hat eine große allgemeine Lebensmitteldatenbank, aber keine eigenen Bibliotheken für halale oder kulturelle Küche. MyNutriRise deckt ${f.CUISINES} Küchen der Welt ab, prüft den Halal-Filter für jedes Gericht im Katalog und bietet den halal-freundlichen Mahlzeitenplan „Gesunde Nahost-Küche“.`,
+      answer: `MyFitnessPal hat eine große allgemeine Lebensmitteldatenbank, aber keine eigenen Bibliotheken für halale oder kulturelle Küche. MyNutriRise deckt ${f.CUISINES} Küchen der Welt ab, prüft seinen Gerichtekatalog auf Schweinefleisch und Alkohol und bietet den halal-freundlichen Mahlzeitenplan „Gesunde Nahost-Küche“.`,
     },
     {
       question: "Welche App hat den besseren KI-Foto-Scan?",

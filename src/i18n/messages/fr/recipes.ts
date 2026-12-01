@@ -5,7 +5,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
   metaTitle: `${f.RECIPES} recettes halal, saines et du monde`,
   metaDescription: `Les recettes MyNutriRise de ${f.CUISINES} cuisines du monde — turque, marocaine, pakistanaise, afghane et plus — avec calories et macros détaillées.`,
   title: `${f.RECIPES} recettes. <accent>Votre culture incluse.</accent>`,
-  intro: `Des kebabs turcs au pulao afghan : ${f.CUISINES} cuisines du monde avec calories et macros détaillées, compatibles halal de bout en bout. Pour en savoir plus, consultez la page <link>appli de nutrition halal</link>. Un avant-goût de ce que contient l’app :`,
+  intro: `Des kebabs turcs au pulao afghan : ${f.CUISINES} cuisines du monde avec calories et macros détaillées, et un catalogue de plats contrôlé pour exclure porc et alcool. Pour en savoir plus, consultez la page <link>appli de nutrition halal</link>. Un avant-goût de ce que contient l’app :`,
   featuredTitle: "Plats à la une de la bibliothèque",
   itemListName: "Recettes MyNutriRise à la une",
   // Same order as the per-dish nutrition data in the page.

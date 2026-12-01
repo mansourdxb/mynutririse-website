@@ -40,7 +40,19 @@ export const INGREDIENT_LINES = atLeast(INGREDIENT_LINE_COUNT, 1000); // "33,000
 export const COOKING_METHOD_COUNT = 4260;
 export const COOKING_METHODS = atLeast(COOKING_METHOD_COUNT, 100); // "4,200+"
 
+// Verified 2026-12-01 against PRODUCTION Firestore `cuisines`, read through the
+// app's own read path (MyNutriRise scripts/halal/catalogue_scan.js,
+// loadServedDishes): 61 category docs, 5,327 served dish rows, 5,067 distinct
+// English dish names. 418 rows are Premium-tier; the rest are free. This is
+// the searchable cuisine catalogue, a different count from DISH_COUNT above
+// (dishes that carry a full recipe).
+export const CATALOGUE_DISH_COUNT = 5067;
+
 // Verified: owner-confirmed — every dish is halal-checked, enforced by tests.
+// SCOPE (MyNutriRise docs/release/content_stores.md): the catalogue stores are
+// screened for pork and alcohol by a term list plus a concept pass. It is not a
+// halal certification, and AI photo estimates and packaged-food rows are
+// outside it. Homepage copy says "screened for pork and alcohol" for that reason.
 export const HALAL_CHECK = `Halal filtering checked across every dish in the catalogue`;
 
 // Verified: app World Cuisines grid (cuisine_browser.dart) — 53 tiles, of which
@@ -132,6 +144,7 @@ export function factsFor(lang: string) {
   return {
     RECIPES: atLeastFor(RECIPE_COUNT, 100, lang),
     DISHES: atLeastFor(DISH_COUNT, 100, lang),
+    CATALOGUE_DISHES: atLeastFor(CATALOGUE_DISH_COUNT, 1000, lang),
     INGREDIENT_LINES: atLeastFor(INGREDIENT_LINE_COUNT, 1000, lang),
     COOKING_METHODS: atLeastFor(COOKING_METHOD_COUNT, 100, lang),
     CUISINES: atLeastFor(CUISINE_COUNT, 10, lang),

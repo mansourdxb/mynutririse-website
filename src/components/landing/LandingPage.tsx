@@ -71,7 +71,7 @@ export function LandingPage({ lang, config }: { lang: Locale; config: LandingCon
         <Breadcrumbs lang={lang} t={common.breadcrumbs} items={[{ name: t.breadcrumb, href: path }]} />
         <h1 className="mt-6 text-center text-h1 text-ink">{t.title}</h1>
         <p className="mx-auto mt-5 max-w-2xl text-center text-lead text-ink-3">{richText(lang, t.intro)}</p>
-        <StoreButtons t={common.store} reassurance className="mt-8" />
+        <StoreButtons lang={lang} t={common.store} reassurance className="mt-8" />
       </div>
 
       <div className="mx-auto mt-12 grid max-w-4xl grid-cols-1 gap-8 px-6 sm:grid-cols-3">

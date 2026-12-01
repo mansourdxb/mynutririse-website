@@ -511,3 +511,10 @@ html[dir="rtl"] .anim-menu-slide {
     transform: none;
   }
 }
+
+/* Mobile download bar (MobileDownloadBar): reserve its height so it never covers the end of a page. */
+@media (width < 48rem) {
+  body.has-download-bar {
+    padding-bottom: calc(5.25rem + env(safe-area-inset-bottom));
+  }
+}

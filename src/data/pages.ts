@@ -19,6 +19,13 @@ const PARTIAL_PAGES: Record<string, readonly Locale[]> = {
   "/blog/ramadan-weight-loss-without-losing-muscle": ["en", "ar"],
   "/blog/calories-in-gulf-arabic-dishes": ["en", "ar"],
   "/compare/mynutririse-vs-cal-ai": ["en"],
+  "/blog/calories-in-kabsa": ["en", "ar"],
+  "/blog/calories-in-machboos": ["en", "ar"],
+  "/blog/calories-in-shawarma": ["en", "ar"],
+  "/blog/calories-in-hummus": ["en", "ar"],
+  "/blog/calories-in-kunafa": ["en", "ar"],
+  "/blog/are-ai-calorie-counters-accurate": ["en", "ar"],
+  "/blog/ramadan-nutrition-guide": ["en", "ar"],
 };
 
 export function pageLocales(path: string): readonly Locale[] {

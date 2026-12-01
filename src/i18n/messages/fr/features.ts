@@ -65,7 +65,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
     body: "Des kebabs turcs au pulao afghan, chaque recette est accompagnée de toutes ses valeurs nutritionnelles, et la cuisine de votre culture y a toute sa place — pas une entrée manquante dans la base de données.",
     bullets: [
       `${f.RECIPES} recettes avec de vraies quantités d’ingrédients et les étapes de préparation`,
-      `${f.CUISINES} cuisines du monde, halal vérifié partout`,
+      `${f.CUISINES} cuisines du monde, catalogue de plats contrôlé pour exclure porc et alcool`,
       "Filtres intelligents : végétarien, céto, riche en protéines et sans gluten",
       "Importez des recettes depuis AllRecipes, BBC Good Food et d’autres sites de cuisine",
       "Parcourez par catégorie : petit-déjeuner, soupes, desserts et des dizaines d’autres",
@@ -103,7 +103,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
   // Floating mock cards. {placeholders} are filled with demo values in code;
   // <count></count> marks where the animated number goes.
   cards: {
-    nutritionAlt: "Résultat d’un scan repas par IA dans MyNutriRise affichant calories, macros et score santé",
+    nutritionAlt: "Vérification d’un scan repas par IA dans MyNutriRise affichant calories, macros et aliments détectés",
     calories: "Calories",
     caloriesOf: "/ {n} kcal",
     kcalRemaining: "{n} kcal restantes",
@@ -113,14 +113,14 @@ export default (f: Facts): ReturnType<typeof en> => ({
     fat: "Lipides",
     gramUnit: "g",
 
-    wellnessAlt: "Tableau de bord MyNutriRise avec suivi des calories, de l’eau, de l’exercice et du sommeil",
+    wellnessAlt: "Écran Aujourd’hui de MyNutriRise avec calories restantes, consommées et brûlées, macros et repas du jour",
     fasting: "Jeûne",
     remaining: "restant",
     protocol: "Protocole 16:8",
     sleep: "{h} h {m} min de sommeil",
     goodQuality: "Bonne qualité",
 
-    coachingAlt: "Conversation avec le coach IA de MyNutriRise, avec conseils sur les repas, l’exercice et le poids",
+    coachingAlt: "Conversation avec le coach IA de MyNutriRise qui propose un repas riche en protéines adapté aux calories restantes",
     weeklyReport: "Rapport hebdomadaire",
     consistency: "Régularité",
     avgKcal: "kcal moy.",
@@ -140,7 +140,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
     cuisineChips: ["Turque", "Marocaine", "Pakistanaise", "Afghane", "Golfe"],
     cultureIncluded: "La cuisine de votre culture, incluse",
 
-    workoutsAlt: "Routines d’entraînement MyNutriRise — Corps entier, Séance push et Séance pull avec boutons de démarrage",
+    workoutsAlt: "Écran Entraînements de MyNutriRise avec une routine enregistrée, ses exercices et un bouton pour la démarrer",
     cardioAlt: "Suivi cardio MyNutriRise avec marche, course, vélo et natation",
     cardioTracker: "Suivi cardio",
     exercisesCount: `${f.STRENGTH_EXERCISE_COUNT} exercices`,

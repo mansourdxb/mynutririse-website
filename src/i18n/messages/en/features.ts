@@ -64,7 +64,7 @@ export default (f: Facts) => ({
     body: "From Turkish kebabs to Afghan pulao — every recipe comes with full nutrition details, and your culture's food is a first-class citizen, not a missing database entry.",
     bullets: [
       `${f.RECIPES} recipes with real ingredient amounts & cooking steps`,
-      `${f.CUISINES} world cuisines — halal-checked throughout`,
+      `${f.CUISINES} world cuisines — dish catalogue screened for pork and alcohol`,
       "Smart filters: vegetarian, keto, high-protein & gluten-free",
       "Import recipes from AllRecipes, BBC Good Food & other recipe sites",
       "Browse by category — Breakfast, Soups, Desserts & dozens more",
@@ -102,7 +102,7 @@ export default (f: Facts) => ({
   // Floating mock cards. {placeholders} are filled with demo values in code;
   // <count></count> marks where the animated number goes.
   cards: {
-    nutritionAlt: "AI meal scan result in MyNutriRise showing calories, macros and health score",
+    nutritionAlt: "AI meal scan review in MyNutriRise showing calories, macros and the foods it detected",
     calories: "Calories",
     caloriesOf: "/ {n} kcal",
     kcalRemaining: "{n} kcal remaining",
@@ -112,14 +112,14 @@ export default (f: Facts) => ({
     fat: "Fat",
     gramUnit: "g",
 
-    wellnessAlt: "MyNutriRise dashboard with calories, water, exercise and sleep tracking",
+    wellnessAlt: "MyNutriRise Today screen with calories left, eaten and burned, macros and today's meals",
     fasting: "Fasting",
     remaining: "remaining",
     protocol: "16:8 Protocol",
     sleep: "{h}h {m}m Sleep",
     goodQuality: "Good quality",
 
-    coachingAlt: "MyNutriRise AI coach chat with meal, exercise and weight guidance",
+    coachingAlt: "MyNutriRise AI coach chat suggesting a high-protein meal that fits the calories left",
     weeklyReport: "Weekly Report",
     consistency: "Consistency",
     avgKcal: "Avg kcal",
@@ -139,7 +139,7 @@ export default (f: Facts) => ({
     cuisineChips: ["Turkish", "Moroccan", "Pakistani", "Afghan", "Gulf"],
     cultureIncluded: "Your culture's food, included",
 
-    workoutsAlt: "MyNutriRise workout routines — Full Body, Push Day and Pull Day with start buttons",
+    workoutsAlt: "MyNutriRise workouts screen with a saved routine, its exercises and a Start Routine button",
     cardioAlt: "MyNutriRise cardio tracker with walking, running, cycling and swimming",
     cardioTracker: "Cardio Tracker",
     exercisesCount: `${f.STRENGTH_EXERCISE_COUNT} Exercises`,

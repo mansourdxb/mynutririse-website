@@ -147,7 +147,7 @@ export function ToolPage({ lang, toolKey }: { lang: Locale; toolKey: GuideKey })
           >
             {s.ctaButton}
           </Link>
-          <StoreButtons t={common.store} className="mt-5" />
+          <StoreButtons lang={lang} t={common.store} className="mt-5" />
         </div>
       </div>
     </div>

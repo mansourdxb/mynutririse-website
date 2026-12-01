@@ -1,4 +1,6 @@
 import type { Facts } from "@/data/facts";
+import { PRIVACY_ANALYTICS_SECTION } from "@/lib/analytics";
+import { analyticsLastUpdated, analyticsSection } from "./privacyAnalytics";
 import type en from "../en/privacy";
 
 // Inline tags: <b>…</b> bold, <email>…</email> support mailto link,
@@ -9,7 +11,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
   metaDescription:
     "Découvrez comment MyNutriRise collecte, utilise, stocke et protège vos informations personnelles et de santé, avec qui nous les partageons et vos droits.",
   title: "Politique de confidentialité",
-  lastUpdated: "Dernière mise à jour : 29 mai 2026",
+  lastUpdated: PRIVACY_ANALYTICS_SECTION ? analyticsLastUpdated : "Dernière mise à jour : 29 mai 2026",
   // Translations: note that the English version is the legally binding one. Empty in English.
   bindingNote:
     "Cette traduction est fournie à titre indicatif. Seule la version anglaise fait foi en cas de divergence.",
@@ -182,5 +184,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
         { type: "p", variant: "tight", text: "Site web : <site>https://mynutririse.com</site>" },
       ],
     },
+    // §11 Website analytics: unpublished until Umami is enabled (see privacyAnalytics.ts).
+    ...(PRIVACY_ANALYTICS_SECTION ? [analyticsSection] : []),
   ],
 });

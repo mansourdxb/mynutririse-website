@@ -65,7 +65,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
     body: "من الكباب التركي إلى البلاو الأفغاني — كل وصفة تأتي بتفاصيل غذائية كاملة، وطعام ثقافتك له مكانة أساسية، لا مجرد إدخال مفقود في قاعدة البيانات.",
     bullets: [
       `${f.RECIPES} وصفة بمقادير مكوّنات حقيقية وخطوات طهي`,
-      `${f.CUISINES} مطبخاً عالمياً — مع التحقق من الحلال في كل مكان`,
+      `${f.CUISINES} مطبخاً عالمياً — وقائمة الأطباق مُدقّقة لاستبعاد لحم الخنزير والكحول`,
       "فلاتر ذكية: نباتية، وكيتو، وعالية البروتين، وخالية من الغلوتين",
       "استورد الوصفات من AllRecipes وBBC Good Food ومواقع وصفات أخرى",
       "تصفّح حسب الفئة — الفطور والشوربات والحلويات وعشرات غيرها",
@@ -103,7 +103,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
   // Floating mock cards. {placeholders} are filled with demo values in code;
   // <count></count> marks where the animated number goes.
   cards: {
-    nutritionAlt: "نتيجة تحليل وجبة بالذكاء الاصطناعي في MyNutriRise تعرض السعرات والمغذيات الكبرى والتقييم الصحي",
+    nutritionAlt: "مراجعة مسح وجبة بالذكاء الاصطناعي في MyNutriRise تعرض السعرات والمغذيات الكبرى والأطعمة التي تعرّف عليها",
     calories: "السعرات",
     caloriesOf: "/ {n} سعرة",
     kcalRemaining: "متبقٍّ {n} سعرة",
@@ -113,14 +113,14 @@ export default (f: Facts): ReturnType<typeof en> => ({
     fat: "الدهون",
     gramUnit: "غ",
 
-    wellnessAlt: "لوحة تحكم MyNutriRise مع تتبّع السعرات والماء والتمارين والنوم",
+    wellnessAlt: "شاشة اليوم في MyNutriRise مع السعرات المتبقية والمتناولة والمحروقة والمغذيات الكبرى ووجبات اليوم",
     fasting: "الصيام",
     remaining: "متبقٍّ",
     protocol: "بروتوكول 16:8",
     sleep: "نوم {h} س {m} د",
     goodQuality: "جودة جيدة",
 
-    coachingAlt: "محادثة المدرّب الذكي في MyNutriRise مع إرشادات للوجبات والتمارين والوزن",
+    coachingAlt: "محادثة المدرّب الذكي في MyNutriRise يقترح فيها وجبة عالية البروتين تناسب السعرات المتبقية",
     weeklyReport: "التقرير الأسبوعي",
     consistency: "الانتظام",
     avgKcal: "متوسط السعرات",
@@ -140,7 +140,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
     cuisineChips: ["تركي", "مغربي", "باكستاني", "أفغاني", "خليجي"],
     cultureIncluded: "طعام ثقافتك، حاضر هنا",
 
-    workoutsAlt: "روتينات التمارين في MyNutriRise — الجسم الكامل ويوم الدفع ويوم السحب مع أزرار البدء",
+    workoutsAlt: "شاشة التمارين في MyNutriRise مع روتين محفوظ وتمارينه وزر بدء الروتين",
     cardioAlt: "متتبّع الكارديو في MyNutriRise مع المشي والجري وركوب الدراجة والسباحة",
     cardioTracker: "متتبّع الكارديو",
     exercisesCount: `${f.STRENGTH_EXERCISE_COUNT} تمرين`,

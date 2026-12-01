@@ -4,6 +4,9 @@ import { inter, manrope, plexArabic } from "../fonts";
 import "../globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+import { MobileDownloadBar } from "@/components/layout/MobileDownloadBar";
+import Script from "next/script";
+import { UMAMI_DOMAINS, UMAMI_SCRIPT_SRC, UMAMI_WEBSITE_ID, analyticsEnabled } from "@/lib/analytics";
 import { JsonLd } from "@/components/ui/JsonLd";
 import {
   APP_STORE_URL,
@@ -98,8 +101,17 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
           }}
         />
         <JsonLd data={organizationJsonLd} />
-        <Navbar lang={locale} t={t.nav} />
+        <Navbar lang={locale} t={t.nav} store={t.store} />
         <main className="flex-1">{children}</main>
+        <MobileDownloadBar lang={locale} t={t.downloadBar} />
+        {analyticsEnabled && (
+          <Script
+            src={UMAMI_SCRIPT_SRC}
+            data-website-id={UMAMI_WEBSITE_ID}
+            data-domains={UMAMI_DOMAINS}
+            strategy="afterInteractive"
+          />
+        )}
         <Footer
           lang={locale}
           t={t}

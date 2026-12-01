@@ -7,22 +7,92 @@ export default (f: Facts): ReturnType<typeof en> => ({
       "Controla tus calorías, escanea tus comidas con IA, sigue planes de alimentación halal y culturales, haz seguimiento de tu ayuno y recibe coaching nutricional inteligente.",
   },
   hero: {
+    eyebrow: "Contador de calorías con IA · Empieza gratis",
     title: "Contador de calorías con IA para <hl>adelgazar y ganar músculo</hl>",
-    tagline: "Seguimiento de nutrición y fitness para la vida real",
-    lead: "Toma una foto y la IA registra tu comida. Sigue planes de alimentación halal y culturales, haz seguimiento de tu ayuno y tus entrenamientos, y recibe coaching inteligente: todo lo que necesitas para una vida más sana y feliz.",
-    quizLink: "¿No sabes por dónde empezar? Obtén tu plan personalizado en 1 minuto →",
-    screenshotAlt: "Pantalla Hoy de MyNutriRise con calorías restantes, macronutrientes y pasos",
-    pills: ["Escaneo de comidas con IA", "Dietas halal y culturales", `${f.RECIPES} recetas`],
-  },
-  intro: {
-    title: "Una app de dieta pensada para la comida que de verdad comes",
-    paragraphs: [
-      "MyNutriRise es una app de dieta y contador de calorías para quien quiere adelgazar, ganar músculo o simplemente comer mejor sin renunciar a la comida que le gusta. Haz una foto a tu plato y la IA estima sus calorías y macros, o regístralo por búsqueda, código de barras o voz cuando sea más rápido.",
-      "Si tu objetivo es perder peso, la app fija un objetivo diario de calorías según tu meta, tu cuerpo y tu nivel de actividad, y te muestra cómo encaja cada comida. Si quieres ganar músculo, el contador de macros mantiene a la vista la proteína, los carbohidratos y la grasa, junto con rutinas de entrenamiento y un registro de ejercicios.",
-      `Planificar es más fácil con un planificador de comidas que se apoya en ${f.RECIPES} recetas y ${f.DIET_PLAN_COUNT} planes de dieta guiados de cuatro semanas. El ayuno intermitente también está incluido: ${f.FASTING_PLAN_COUNT} planes de ayuno, del 16:8 y el 5:2 a un horario para Ramadán, cada uno con su temporizador.`,
-      `Comer halal forma parte de la app desde el principio. El filtro halal está revisado en cada plato, y la biblioteca abarca ${f.CUISINES} cocinas, entre ellas la del Golfo y la emiratí, la turca, la marroquí, la persa y la pakistaní. Toda la app está disponible en árabe, además de en español, inglés, alemán, francés y ruso, para que registres platos árabes y del Golfo en tu idioma.`,
-      "¿No sabes por dónde empezar? Las calculadoras gratuitas de calorías, macros e IMC que verás más abajo te dan un punto de partida razonable en segundos, sin crear una cuenta.",
+    lead: "Haz una foto de tu comida y la IA registra las calorías y los macros. Sigue planes de comidas basados en la cocina árabe, del Golfo y del mundo, y controla el ayuno, los entrenamientos y tu progreso en una sola app.",
+    facts: [
+      `${f.LANGUAGE_COUNT} idiomas, incluido el árabe`,
+      `${f.CATALOGUE_DISHES} platos de ${f.CUISINES} cocinas`,
+      "Catálogo de platos revisado para excluir cerdo y alcohol",
     ],
+    quizLink: "¿No sabes por dónde empezar? Obtén tu plan personalizado en 1 minuto →",
+    screenshotAlt: "Pantalla Hoy de MyNutriRise con las calorías restantes, los macros y las comidas del día",
+  },
+  features: {
+    eyebrow: "Qué hace",
+    title: "Todo lo que necesitas para comer bien, en una app",
+    items: {
+      scan: {
+        title: "Haz una foto",
+        description:
+          "La IA reconoce cada alimento del plato, calcula la porción y muestra sus calorías y macros. Revísalo, ajústalo y regístralo.",
+        link: "Cómo funciona el registro con fotos",
+        alt: "Resultado del escaneo: wrap de shawarma de pollo con calorías, proteínas, carbohidratos y grasas",
+      },
+      log: {
+        title: "Calorías y macros",
+        description:
+          "Registra con foto, código de barras, voz o búsqueda. Las calorías, proteínas, carbohidratos y grasas se actualizan con cada comida.",
+        link: "Calculadora de macros gratis",
+        alt: "Menú de registro con escaneo de fotos, búsqueda, código de barras y voz",
+      },
+      plans: {
+        title: "Planes de comidas para tu cocina",
+        description: `Ideas de comidas de un catálogo de ${f.CATALOGUE_DISHES} platos, ${f.DISHES} de ellos con receta completa, con opciones árabes, del Golfo y aptas para halal.`,
+        link: "Planificador de comidas",
+        alt: "Planes de alimentación: más saciante, bajo en carbohidratos y alto en proteína",
+      },
+      fasting: {
+        title: "Ayuno, también en Ramadán",
+        description: `${f.FASTING_PLAN_COUNT} planes de ayuno, del 16:8 a un horario de Ramadán, con temporizador en directo.`,
+        link: "Plan de dieta para Ramadán",
+        alt: "Temporizador de ayuno listo para un ayuno de 16 horas",
+      },
+      coach: {
+        title: "Coach de nutrición con IA",
+        description:
+          "Pregunta qué comer a continuación. Las respuestas se basan en las calorías y los macros que te quedan hoy.",
+        link: "Todas las funciones",
+        alt: "El coach de IA sugiere un almuerzo alto en proteína según las calorías restantes",
+      },
+    },
+    more: "Ver todas las funciones",
+  },
+  steps: {
+    eyebrow: "Cómo funciona",
+    title: "Empieza en tres pasos",
+    items: [
+      {
+        title: "Fija tu objetivo",
+        description:
+          "Descarga la app gratis y elige tu objetivo: adelgazar, ganar músculo o comer mejor. Calcula tu objetivo diario de calorías.",
+      },
+      {
+        title: "Registra tus comidas",
+        description: "Haz una foto, escanea un código de barras, habla o busca. Registrar una comida lleva segundos.",
+      },
+      {
+        title: "Sigue tu plan",
+        description: "Elige un plan de comidas o de ayuno y sigue tu peso y tus rachas en la pantalla Progreso.",
+      },
+    ],
+  },
+  culture: {
+    eyebrow: "Pensada para lo que comes",
+    title: "Cocina árabe, del Golfo y del mundo, en tu idioma",
+    body: `MyNutriRise conoce ${f.CATALOGUE_DISHES} platos de ${f.CUISINES} cocinas, entre ellas la del Golfo y emiratí, libanesa, persa, turca y pakistaní. Toda la app funciona en ${f.LANGUAGE_COUNT} idiomas, con el árabe de derecha a izquierda.`,
+    points: [
+      "Calorías y macros por ración de platos del Golfo, el Levante, Persia y el sur de Asia",
+      "Catálogo de platos y recetas revisado para excluir cerdo y alcohol",
+      "Interfaz completa en árabe, además de inglés, alemán, español, francés y ruso",
+    ],
+    links: {
+      arabic: "Contador de calorías en árabe",
+      halal: "App de nutrición halal",
+      gulf: "Calorías de platos árabes y del Golfo",
+    },
+    screenshotAlt: "Pantalla de cocinas del mundo con platos árabes, del Golfo, libaneses e indios",
+    rtlAlt: "La pantalla Hoy de MyNutriRise en árabe",
   },
   resources: {
     toolsEyebrow: "Herramientas gratis",
@@ -32,168 +102,6 @@ export default (f: Facts): ReturnType<typeof en> => ({
     guidesTitle: "Últimas guías",
     allGuides: "Leer todas las guías",
   },
-  pressBar: {
-    heading: "Han hablado de nosotros",
-  },
-  howItWorks: {
-    eyebrow: "Cómo funciona",
-    title: "Más saludable en <hl>tres pasos sencillos</hl>",
-    steps: [
-      {
-        title: "Descarga la app y fija tu objetivo",
-        description:
-          "Consigue MyNutriRise gratis, dile cuál es tu objetivo —bajar de peso, ganar músculo o comer mejor— y elige un plan que se adapte a tu vida y a tu cultura.",
-      },
-      {
-        title: "Fotografía tus comidas",
-        description:
-          "Toma una foto y la IA identifica los alimentos, las porciones, las calorías y los macros; o registra por voz, con el código de barras o con la búsqueda en segundos.",
-      },
-      {
-        title: "Ve resultados reales",
-        description:
-          "Sigue tus tendencias, recibe coaching de la IA y crea rachas que perduran: los informes semanales te muestran exactamente cuánto has avanzado.",
-      },
-    ],
-  },
-  goals: {
-    eyebrow: "Tu objetivo, a tu manera",
-    title: "Sea cual sea tu meta, <hl>te acompañamos</hl>",
-    items: [
-      { title: "Bajar de peso", description: "Objetivos de calorías y planes ajustados a un ritmo saludable." },
-      { title: "Ganar músculo", description: "Planes altos en proteína, rutinas de entrenamiento y registro de ejercicios." },
-      {
-        title: "Comer halal y según tu cultura",
-        description: `${f.CUISINES} cocinas —turca, pakistaní, afgana y más—, con verificación halal en todo el catálogo.`,
-      },
-      { title: "Probar el ayuno intermitente", description: "16:8, 5:2 y más, con temporizadores y análisis de tu ayuno." },
-      { title: "Controlar tus macros", description: "Proteína, carbohidratos y grasa con desgloses diarios precisos." },
-      { title: "Comer equilibrado", description: `${f.RECIPES} recetas saludables y planes de alimentación generados con IA.` },
-      { title: "Ponerte en forma", description: "Entrenamientos, cardio y sincronización de wearables con Apple Health y Health Connect." },
-      { title: "Crear hábitos saludables", description: "Rachas, lecciones diarias y un puntaje de bienestar que te mantiene motivado." },
-    ],
-  },
-  showcase: {
-    screenAlt: "Pantalla de {name} en la app MyNutriRise",
-    eyebrow: "Mírala en acción",
-    title: "Pantallas preciosas, <hl>posibilidades infinitas</hl>",
-    lead: "Cada pantalla, diseñada con cuidado. Descubre la experiencia completa de MyNutriRise.",
-    row1: [
-      "Analíticas y tendencias",
-      "Temporizador de ayuno",
-      "Planes de comidas con IA",
-      "Búsqueda de alimentos",
-      "Biblioteca de ejercicios",
-      "Puntaje de bienestar",
-      "Micronutrientes",
-      "Registro de comidas",
-      "Categorías de recetas",
-      "Plantillas de comidas",
-    ],
-    row2: [
-      "Planes de alimentación",
-      "Wearables",
-      "Logros",
-      "Retos",
-      "Informe semanal",
-      "Progreso de peso",
-      "Horario de comidas",
-      "Acciones rápidas",
-      "Dietas culturales",
-      "Comparar alimentos",
-    ],
-  },
-  premium: {
-    badge: "Premium",
-    title: "Desbloquea todo tu potencial",
-    lead: "Premium te ofrece análisis más profundos y herramientas más inteligentes para un bienestar óptimo.",
-    heroFeatures: [
-      {
-        title: "Micronutrientes avanzados",
-        description: `Controla ${f.MICRONUTRIENT_COUNT} vitaminas y minerales clave. Entiende tus carencias nutricionales con desgloses detallados y sugerencias inteligentes.`,
-      },
-      {
-        title: "Análisis con IA",
-        description:
-          "Análisis a fondo de tus hábitos alimentarios y tendencias, con planes de mejora personalizados y adaptados a tu cuerpo.",
-      },
-      {
-        title: "Planes de comidas inteligentes",
-        description:
-          "Planes diarios y semanales generados con IA y ajustados a tus objetivos. Keto, mediterránea, alta en proteína y más.",
-      },
-      {
-        title: "Coaching ampliado",
-        description: `Más coaching con IA: hasta ${f.PREMIUM_COACH_MESSAGES_PER_DAY} mensajes al coach al día en lugar de ${f.FREE_COACH_MESSAGES_PER_DAY}.`,
-      },
-    ],
-    moreTitle: "Y aún más herramientas Premium",
-    moreFeatures: [
-      {
-        title: "Escáner de comidas con IA",
-        description: `Fotografía cualquier comida: la IA identifica los alimentos y las porciones, y registra las calorías y los macros al instante. ${f.PREMIUM_PHOTO_SCANS_PER_DAY} escaneos al día.`,
-      },
-      { title: "Listas de compras inteligentes", description: "Listas de compras generadas automáticamente a partir de tus planes de alimentación y recetas." },
-      {
-        title: "Planes y análisis de ayuno",
-        description: "Acceso completo a los protocolos de ayuno intermitente con analíticas detalladas de tu progreso.",
-      },
-      {
-        title: "Exportación de datos e informes PDF",
-        description: "Exporta tus datos nutricionales en informes PDF detallados para ti o para tu nutricionista.",
-      },
-      {
-        title: "Comparador de alimentos",
-        description:
-          "Compara dos alimentos que hayas registrado según sus calorías, macros y puntaje de salud para tomar mejores decisiones.",
-      },
-      {
-        title: "Integración con wearables",
-        description: "Sincroniza con Apple Health y Google Health Connect tu actividad, tus pasos y las calorías quemadas.",
-      },
-      { title: "Planificador de preparación de comidas", description: "Planifica y organiza la preparación semanal de tus comidas con porciones y listas de compras." },
-      {
-        title: "Puntaje nutricional",
-        description: "Obtén un puntaje de bienestar diario basado en tus hábitos alimentarios y el equilibrio de nutrientes.",
-      },
-      {
-        title: "Panel de analíticas",
-        description: "Gráficos y tendencias detallados de tu nutrición, tu peso y tu progreso de salud.",
-      },
-    ],
-    trialButton: "Empieza la prueba gratis",
-  },
-  science: {
-    eyebrow: "Por qué confiar",
-    title: "Basada en <hl>ciencia real</hl>",
-    lead: "Sin promesas mágicas: solo cálculos nutricionales consolidados, datos fiables y una IA que muestra su trabajo.",
-    pillars: [
-      {
-        title: "Cálculo de calorías probado",
-        description:
-          "Los objetivos diarios usan la ecuación de Mifflin–St Jeor —la fórmula en la que confían los nutricionistas para estimar las necesidades energéticas—, ajustada a tu objetivo y a tu actividad.",
-      },
-      {
-        title: "Datos de alimentos verificados",
-        description:
-          "La información nutricional proviene de bases de datos de alimentos verificadas —no de estimaciones colaborativas— e incluye alimentos cotidianos, productos envasados y platos culturales.",
-      },
-      {
-        title: "Una IA que puedes corregir",
-        description:
-          "Cada escaneo por foto muestra su estimación antes de registrarla —alimentos, porciones y macros—, así que tú mantienes el control. Ajusta lo que quieras con un toque.",
-      },
-      {
-        title: "Honesta por diseño",
-        description:
-          "Sin objetivos de dietas extremas: los mínimos de calorías te protegen de comer de menos, y un ritmo semanal sostenible es mejor que las promesas exageradas.",
-      },
-    ],
-  },
-  community: {
-    eyebrow: "Comunidad",
-    title: "Creadores que hacen seguimiento con nosotros",
-  },
   faq: {
     eyebrow: "Preguntas frecuentes",
     title: "Respuestas a tus preguntas",
@@ -201,22 +109,25 @@ export default (f: Facts): ReturnType<typeof en> => ({
     items: [
       {
         question: "¿MyNutriRise es gratis?",
-        answer:
-          "Sí. MyNutriRise se descarga y se usa gratis, incluido el escaneo de comidas por foto con IA con un límite diario. Premium es opcional: aumenta el límite de escaneos y desbloquea el seguimiento de micronutrientes y los informes PDF. Puedes cancelar cuando quieras.",
+        answer: `Sí. Puedes descargar y usar MyNutriRise gratis, con ${f.FREE_PHOTO_SCANS_PER_DAY} escaneos de fotos con IA y ${f.FREE_COACH_MESSAGES_PER_DAY} mensajes al coach al día. Premium es opcional: sube los límites a ${f.PREMIUM_PHOTO_SCANS_PER_DAY} escaneos y ${f.PREMIUM_COACH_MESSAGES_PER_DAY} mensajes al día y añade el seguimiento de micronutrientes y los informes en PDF.`,
       },
       {
-        question: "¿Es compatible con dietas halal y culturales?",
-        answer: `Sí. MyNutriRise abarca ${f.CUISINES} cocinas del mundo —turca, marroquí, persa, pakistaní, afgana, bangladesí, del Golfo y emiratí, y muchas más—, además de recetas aptas para halal, el plan de alimentación «Saludable de Medio Oriente» e incluso un horario de ayuno para el Ramadán. La app también está disponible en inglés, árabe, alemán, español, francés y ruso.`,
+        question: "¿Qué precisión tiene el escaneo de fotos?",
+        answer:
+          "Es una estimación. Las porciones son difíciles de calcular a partir de una foto, así que la app muestra cada alimento y su porción antes de registrarlo y te deja cambiar lo que quieras. Para alimentos envasados, escanear el código de barras es más exacto.",
       },
       {
-        question: "¿Cómo funciona el escaneo de comidas con IA?",
-        answer:
-          "Toma una foto de tu plato y la IA identifica los alimentos, estima las porciones y registra automáticamente las calorías y los macros. También puedes registrar por voz, escaneando el código de barras o con la búsqueda.",
+        question: "¿Conoce la comida árabe y del Golfo?",
+        answer: `Sí. El catálogo tiene ${f.CATALOGUE_DISHES} platos de ${f.CUISINES} cocinas, entre ellas la del Golfo y emiratí, libanesa, persa y pakistaní, y toda la app está disponible en árabe.`,
       },
       {
-        question: "¿También puedo hacer seguimiento del ayuno y los entrenamientos?",
+        question: "¿La comida de la app es halal?",
         answer:
-          "Sí: protocolos de ayuno intermitente como 16:8 y 5:2 con temporizadores y análisis, además de rutinas de entrenamiento, una biblioteca de ejercicios y sincronización con Apple Health y Google Health Connect.",
+          "Nuestro catálogo de platos y recetas se revisa para excluir cerdo y alcohol, y los platos que contienen alguno de los dos se eliminan. No es una certificación halal y no incluye productos envasados, alimentos que añadas tú ni las estimaciones de fotos con IA.",
+      },
+      {
+        question: "¿Puedo controlar también el ayuno y los entrenamientos?",
+        answer: `Sí. Hay ${f.FASTING_PLAN_COUNT} planes de ayuno, del 16:8 a un horario de Ramadán, además de rutinas de entrenamiento, una biblioteca de ejercicios y sincronización con Apple Health y Health Connect.`,
       },
       {
         question: "¿En qué dispositivos está disponible?",
@@ -229,6 +140,10 @@ export default (f: Facts): ReturnType<typeof en> => ({
           "Sí. MyNutriRise es el nombre completo de la app y mucha gente la busca como Nutri Rise. Es la misma app gratuita en App Store y Google Play, con las mismas funciones y la misma cuenta.",
       },
     ],
+  },
+  download: {
+    title: "Empieza con tu próxima comida",
+    lead: "Gratis para iPhone y Android. Premium es opcional.",
   },
   cta: {
     title: "Empieza hoy tu camino hacia el bienestar",

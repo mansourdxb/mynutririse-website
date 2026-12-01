@@ -55,8 +55,8 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
             })}
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
-            <AppStoreButton store="apple" t={common.store} />
-            <AppStoreButton store="google" t={common.store} />
+            <AppStoreButton lang={lang} store="apple" t={common.store} />
+            <AppStoreButton lang={lang} store="google" t={common.store} />
           </div>
         </div>
       </div>

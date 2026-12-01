@@ -25,7 +25,7 @@ export default (f: Facts): LandingContent => ({
     },
     {
       name: "today",
-      alt: "MyNutriRise Today screen showing calories left, macronutrients and steps",
+      alt: "MyNutriRise Today screen showing calories left, macronutrients and today's meals",
       caption: "See calories and protein for the day across both meals.",
     },
   ],
@@ -106,7 +106,7 @@ export default (f: Facts): LandingContent => ({
       items: [
         `A Ramadan schedule is one of ${f.FASTING_PLAN_COUNT} fasting plans in the app, with a timer for your fast.`,
         "Snap a photo of your iftar plate and the AI logs calories and macros, so you can see how the whole evening adds up.",
-        `Halal filtering is checked across every dish, and the library covers ${f.CUISINES} cuisines, including Gulf and Middle Eastern recipes.`,
+        `The dish catalogue is screened for pork and alcohol, and the library covers ${f.CUISINES} cuisines, including Gulf and Middle Eastern recipes.`,
         "The app is fully available in Arabic.",
       ],
     },

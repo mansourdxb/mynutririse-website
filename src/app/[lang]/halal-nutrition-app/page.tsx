@@ -51,7 +51,7 @@ export default async function HalalNutritionAppPage({
         <h1 className="mt-6 text-h1 text-ink">{t.title}</h1>
         <p className="mt-6 text-lead text-ink-3">{t.intro}</p>
 
-        <StoreButtons t={common.store} reassurance className="mt-8" />
+        <StoreButtons lang={lang} t={common.store} reassurance className="mt-8" />
 
         <section className="mt-14">
           <h2 className="text-2xl font-bold text-ink">{t.library.title}</h2>
@@ -140,7 +140,7 @@ export default async function HalalNutritionAppPage({
               ),
             })}
           </p>
-          <StoreButtons t={common.store} className="mt-6" />
+          <StoreButtons lang={lang} t={common.store} className="mt-6" />
         </div>
       </div>
     </div>

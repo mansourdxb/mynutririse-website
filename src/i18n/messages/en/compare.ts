@@ -15,7 +15,7 @@ export default (f: Facts) => ({
   rows: [
     {
       feature: "Halal & cultural cuisine libraries",
-      ours: `${f.CUISINES} world cuisines — Turkish, Moroccan, Pakistani, Afghan, Gulf & more, halal-checked throughout`,
+      ours: `${f.CUISINES} world cuisines — Turkish, Moroccan, Pakistani, Afghan, Gulf & more, dish catalogue screened for pork and alcohol`,
       theirs: "Large general food database; no dedicated halal/cultural libraries",
     },
     {
@@ -77,7 +77,7 @@ export default (f: Facts) => ({
     },
     {
       question: "Is MyFitnessPal halal-friendly?",
-      answer: `MyFitnessPal has a large general food database but no dedicated halal or cultural cuisine libraries. MyNutriRise covers ${f.CUISINES} world cuisines, checks halal filtering across every dish in its catalogue, and includes a halal-friendly Middle Eastern Healthy meal plan.`,
+      answer: `MyFitnessPal has a large general food database but no dedicated halal or cultural cuisine libraries. MyNutriRise covers ${f.CUISINES} world cuisines, screens its dish catalogue for pork and alcohol, and includes a halal-friendly Middle Eastern Healthy meal plan.`,
     },
     {
       question: "Which app has better AI photo scanning?",

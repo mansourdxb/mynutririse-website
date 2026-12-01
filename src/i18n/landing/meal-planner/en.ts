@@ -44,7 +44,7 @@ export default (f: Facts): LandingContent => ({
     { type: "h3", text: "2. Choose recipes you will actually eat" },
     {
       type: "p",
-      text: `Pick from ${f.RECIPES} recipes across ${f.CUISINES} cuisines, each with full nutrition details, and filter by vegetarian, keto, high-protein or gluten-free. Halal filtering is checked across every dish. Browse a sample in our <recipes>recipe library</recipes>. You can also import a recipe from sites such as AllRecipes or BBC Good Food and the app estimates its calories and macros from the ingredients.`,
+      text: `Pick from ${f.RECIPES} recipes across ${f.CUISINES} cuisines, each with full nutrition details, and filter by vegetarian, keto, high-protein or gluten-free. The dish and recipe catalogue is screened for pork and alcohol. Browse a sample in our <recipes>recipe library</recipes>. You can also import a recipe from sites such as AllRecipes or BBC Good Food and the app estimates its calories and macros from the ingredients.`,
     },
     { type: "h3", text: "3. Or let a plan do the thinking" },
     {
@@ -135,7 +135,7 @@ export default (f: Facts): LandingContent => ({
     {
       question: "Can I plan halal meals?",
       answer:
-        "Yes. Halal filtering is checked across every dish in the recipe library, and the library includes Gulf, Middle Eastern and South Asian recipes.",
+        "Yes. The recipe library is screened for pork and alcohol, dishes that contain either are removed, and the library includes Gulf, Middle Eastern and South Asian recipes. This is not a halal certification.",
     },
     {
       question: "How many calories should my meal plan have?",

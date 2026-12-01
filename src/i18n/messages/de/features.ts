@@ -65,7 +65,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
     body: "Vom türkischen Kebab bis zum afghanischen Pulao – jedes Rezept kommt mit vollständigen Nährwertangaben, und das Essen deiner Kultur ist fester Bestandteil statt fehlender Datenbankeintrag.",
     bullets: [
       `${f.RECIPES} Rezepte mit echten Zutatenmengen & Zubereitungsschritten`,
-      `${f.CUISINES} Küchen der Welt – durchgehend auf Halal geprüft`,
+      `${f.CUISINES} Küchen der Welt – Gerichtekatalog auf Schweinefleisch und Alkohol geprüft`,
       "Smarte Filter: vegetarisch, Keto, proteinreich & glutenfrei",
       "Rezepte importieren von AllRecipes, BBC Good Food & anderen Rezeptseiten",
       "Nach Kategorien stöbern – Frühstück, Suppen, Desserts & Dutzende mehr",
@@ -103,7 +103,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
   // Floating mock cards. {placeholders} are filled with demo values in code;
   // <count></count> marks where the animated number goes.
   cards: {
-    nutritionAlt: "Ergebnis eines KI-Mahlzeit-Scans in MyNutriRise mit Kalorien, Makros und Gesundheitswert",
+    nutritionAlt: "Prüfung eines KI-Mahlzeit-Scans in MyNutriRise mit Kalorien, Makros und den erkannten Lebensmitteln",
     calories: "Kalorien",
     caloriesOf: "/ {n} kcal",
     kcalRemaining: "{n} kcal übrig",
@@ -113,14 +113,14 @@ export default (f: Facts): ReturnType<typeof en> => ({
     fat: "Fett",
     gramUnit: "g",
 
-    wellnessAlt: "MyNutriRise-Dashboard mit Kalorien-, Wasser-, Bewegungs- und Schlaf-Tracking",
+    wellnessAlt: "Heute-Bildschirm von MyNutriRise mit verbleibenden, gegessenen und verbrannten Kalorien, Makros und den Mahlzeiten des Tages",
     fasting: "Fasten",
     remaining: "verbleibend",
     protocol: "16:8-Methode",
     sleep: "{h} h {m} min Schlaf",
     goodQuality: "Gute Qualität",
 
-    coachingAlt: "Chat mit dem KI-Coach in MyNutriRise mit Tipps zu Mahlzeiten, Bewegung und Gewicht",
+    coachingAlt: "Chat mit dem KI-Coach in MyNutriRise, der eine eiweißreiche Mahlzeit passend zu den verbleibenden Kalorien vorschlägt",
     weeklyReport: "Wochenbericht",
     consistency: "Beständigkeit",
     avgKcal: "Ø kcal",
@@ -140,7 +140,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
     cuisineChips: ["Türkisch", "Marokkanisch", "Pakistanisch", "Afghanisch", "Golfregion"],
     cultureIncluded: "Das Essen deiner Kultur – inklusive",
 
-    workoutsAlt: "Trainingsroutinen in MyNutriRise – Ganzkörper, Push-Tag und Pull-Tag mit Start-Buttons",
+    workoutsAlt: "Trainingsbildschirm von MyNutriRise mit einer gespeicherten Routine, ihren Übungen und einem Start-Button",
     cardioAlt: "Cardio-Tracker in MyNutriRise mit Gehen, Laufen, Radfahren und Schwimmen",
     cardioTracker: "Cardio-Tracker",
     exercisesCount: `${f.STRENGTH_EXERCISE_COUNT} Übungen`,

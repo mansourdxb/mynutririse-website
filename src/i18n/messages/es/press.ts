@@ -18,7 +18,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
       key: "Recetas",
       value: `${f.RECIPES}, con cantidades reales de ingredientes y pasos de preparación, en ${f.DISHES} platos`,
     },
-    { key: "Cocinas", value: `${f.CUISINES} cocinas del mundo, con el filtro halal verificado en cada plato` },
+    { key: "Cocinas", value: `${f.CUISINES} cocinas del mundo, con el catálogo de platos revisado para excluir cerdo y alcohol` },
     {
       key: "Planes de ayuno",
       value: `${f.FASTING_PLAN_COUNT} planes, incluidos 16:8, 5:2, OMAD y un horario de Ramadán`,

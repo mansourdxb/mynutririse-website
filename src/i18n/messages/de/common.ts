@@ -18,15 +18,15 @@ export default (f: Facts): ReturnType<typeof en> => ({
   nav: {
     logoAlt: "MyNutriRise-Logo",
     features: "Funktionen",
-    tools: "Tools",
-    customPlan: "Persönlicher Plan",
-    premium: "Premium",
+    mealPlans: "Ernährungspläne",
     recipes: "Rezepte",
-    blog: "Blog",
+    calculators: "Rechner",
+    guides: "Ratgeber",
     support: "Hilfe",
     download: "App herunterladen",
     openMenu: "Menü öffnen",
     closeMenu: "Menü schließen",
+    menuLabel: "Hauptmenü",
     language: "Sprache",
   },
   footer: {
@@ -59,6 +59,11 @@ export default (f: Facts): ReturnType<typeof en> => ({
     madeWith: "Mit {heart} für ein gesünderes Leben gemacht",
     heartLabel: "grünes Herz",
     languages: "Sprachen",
+  },
+  downloadBar: {
+    title: "MyNutriRise herunterladen",
+    subtitle: "Kostenlos für iPhone und Android",
+    close: "Schließen",
   },
   store: {
     appleSmall: "Laden im",

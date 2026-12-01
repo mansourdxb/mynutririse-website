@@ -286,7 +286,7 @@ export function QuizFlow({
               </div>
 
               <p className="mx-auto mt-6 max-w-md leading-relaxed text-ink-3">{t.resultBody}</p>
-              <StoreButtons t={store} reassurance className="mt-8" />
+              <StoreButtons lang={lang} t={store} reassurance className="mt-8" />
               <a
                 href={`mailto:?subject=${encodeURIComponent(t.emailSubject)}&body=${emailBody}`}
                 className="mt-3 inline-block text-sm font-medium text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 dark:hover:text-emerald-300"
