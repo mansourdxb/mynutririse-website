@@ -1,0 +1,21 @@
+// Cloudflare Workers static-assets site for www.mynutririse.com.
+// Build first: `npm run build:cloudflare` (writes ./out).
+//
+// No routes or custom domains are configured here on purpose: this Worker
+// serves only its workers.dev address until the production cutover, which is a
+// separate, approved step (see docs/cloudflare-migration.md).
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "mynutririse-site",
+  "main": "scripts/cloudflare/worker.js",
+  "compatibility_date": "2026-11-18",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./out",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/embed/tools/*"]
+  }
+}

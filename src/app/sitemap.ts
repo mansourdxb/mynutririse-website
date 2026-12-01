@@ -48,11 +48,21 @@ const pages: Entry[] = [
   { path: "/blog/how-much-protein-to-build-muscle", changeFrequency: "monthly", priority: 0.7 },
   { path: "/blog/ramadan-weight-loss-without-losing-muscle", changeFrequency: "monthly", priority: 0.7 },
   { path: "/blog/calories-in-gulf-arabic-dishes", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/blog/calories-in-kabsa", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/blog/calories-in-machboos", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/blog/calories-in-shawarma", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/blog/calories-in-hummus", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/blog/calories-in-kunafa", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/blog/are-ai-calorie-counters-accurate", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/blog/ramadan-nutrition-guide", changeFrequency: "monthly", priority: 0.7 },
   { path: "/privacy", changeFrequency: "yearly", priority: 0.3 },
   { path: "/terms", changeFrequency: "yearly", priority: 0.3 },
 ];
 
 // Every page in every language, each listing all its language alternates.
+// Static in both builds; required for the Cloudflare static export.
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return pages.flatMap(({ path, changeFrequency, priority }) =>
     pageLocales(path).map((lang) => ({

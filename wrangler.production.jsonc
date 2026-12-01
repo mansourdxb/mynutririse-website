@@ -1,0 +1,26 @@
+// PRODUCTION config for www.mynutririse.com. Not deployed yet: deploying it is
+// step 6 of docs/cloudflare-migration.md and needs the owner's approval.
+//
+// Build with `npm run build:cloudflare` (NOT the -preview script), then
+// `npx wrangler deploy -c wrangler.production.jsonc`.
+//
+// Uses a zone ROUTE, not a Custom Domain: the route only takes traffic once the
+// `www` DNS record is switched to Proxied, so the switch and the rollback are
+// one DNS toggle each, and Vercel's `www` CNAME never has to be deleted.
+// Requires the mynutririse.com zone to be Active in this Cloudflare account.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "mynutririse-site",
+  "main": "scripts/cloudflare/worker.js",
+  "compatibility_date": "2026-11-18",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "www.mynutririse.com/*", "zone_name": "mynutririse.com" }],
+  "assets": {
+    "directory": "./out",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/embed/tools/*"]
+  }
+}
