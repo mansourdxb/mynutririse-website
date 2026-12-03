@@ -223,11 +223,6 @@ export default (f: Facts): ReturnType<typeof en> => ({
         answer:
           "صُمّم MyNutriRise لهواتف iPhone وAndroid. حمّله من روابط متاجر التطبيقات في هذه الصفحة وستتم مزامنة بياناتك مع حسابك.",
       },
-      {
-        question: "هل MyNutriRise هو نفسه Nutri Rise؟",
-        answer:
-          "نعم. MyNutriRise هو الاسم الكامل للتطبيق، ويبحث عنه كثيرون باسم Nutri Rise. إنه التطبيق المجاني نفسه على App Store وGoogle Play، بالمزايا نفسها والحساب نفسه.",
-      },
     ],
   },
   cta: {

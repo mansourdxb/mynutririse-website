@@ -223,11 +223,6 @@ export default (f: Facts): ReturnType<typeof en> => ({
         answer:
           "MyNutriRise создан для iPhone и Android-смартфонов. Скачай его по ссылкам на магазины приложений на этой странице — данные синхронизируются с твоим аккаунтом.",
       },
-      {
-        question: "MyNutriRise и Nutri Rise — это одно и то же?",
-        answer:
-          "Да. MyNutriRise — полное название приложения, и многие ищут его как Nutri Rise. Это то же бесплатное приложение в App Store и Google Play, с теми же функциями и тем же аккаунтом.",
-      },
     ],
   },
   cta: {

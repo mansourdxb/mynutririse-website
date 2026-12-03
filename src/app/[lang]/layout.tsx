@@ -28,7 +28,7 @@ const organizationJsonLd = {
   "@type": "Organization",
   "@id": ORGANIZATION_ID,
   name: BRAND,
-  alternateName: "Nutri Rise",
+  alternateName: "mynutririse",
   url: BASE_URL,
   logo: { "@type": "ImageObject", url: LOGO_URL },
   sameAs: [APP_STORE_URL, PLAY_STORE_URL, ...SOCIAL_LINKS.map((s) => s.url)],

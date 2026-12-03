@@ -223,11 +223,6 @@ export default (f: Facts): ReturnType<typeof en> => ({
         answer:
           "MyNutriRise ist für iPhone und Android-Smartphones gemacht. Lade die App über die App-Store-Links auf dieser Seite herunter – deine Daten werden mit deinem Konto synchronisiert.",
       },
-      {
-        question: "Ist MyNutriRise dasselbe wie Nutri Rise?",
-        answer:
-          "Ja. MyNutriRise ist der vollständige Name der App, und viele suchen sie als Nutri Rise. Es ist dieselbe kostenlose App im App Store und bei Google Play, mit denselben Funktionen und demselben Konto.",
-      },
     ],
   },
   cta: {

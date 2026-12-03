@@ -63,6 +63,18 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
     // (ratingValue + ratingCount). No rating figures exist in the codebase.
   };
 
+  // Site name signal for Google results (developers.google.com/search/docs/appearance/site-names).
+  const websiteJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${BASE_URL}/#website`,
+    name: BRAND,
+    alternateName: ["mynutririse", "mynutririse.com"],
+    url: `${BASE_URL}/`,
+    inLanguage: lang,
+    publisher: { "@id": ORGANIZATION_ID },
+  };
+
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -78,6 +90,10 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(appJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
       />
       <script
         type="application/ld+json"
