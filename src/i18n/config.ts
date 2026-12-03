@@ -3,6 +3,17 @@ export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = "en";
 
 export const BASE_URL = "https://www.mynutririse.com";
+export const BRAND = "MyNutriRise";
+export const APP_STORE_URL = "https://apps.apple.com/app/mynutririse/id6764006876";
+export const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.nutririse.app";
+export const ORGANIZATION_ID = `${BASE_URL}/#organization`;
+/** Official MyNutriRise social profiles (owner-confirmed 2026-11-13), in footer order. */
+export const SOCIAL_LINKS = [
+  { key: "instagram", url: "https://www.instagram.com/mynutririse" },
+  { key: "facebook", url: "https://www.facebook.com/mynutririse" },
+  { key: "x", url: "https://x.com/mynutririse" },
+] as const;
+export const LOGO_URL = `${BASE_URL}/logo.png`;
 
 /** Native names, shown in the language switcher. */
 export const localeNames: Record<Locale, string> = {
@@ -34,6 +45,20 @@ export const noindexLocales: readonly Locale[] = [];
 /** App screenshot in the given language, served from public/screenshots/<lang>/. */
 export function screenshot(lang: Locale, name: string): string {
   return `/screenshots/${lang}/${name}.webp`;
+}
+
+/**
+ * Absolute URL for an already-localized path. The site root is written without
+ * a trailing slash ("https://www.mynutririse.com"), the form Next.js emits for
+ * canonical/og:url, so sitemap, hreflang, canonical and JSON-LD all match.
+ */
+export function siteUrl(localizedPath: string): string {
+  return localizedPath === "/" ? BASE_URL : `${BASE_URL}${localizedPath}`;
+}
+
+/** Absolute URL for a page in a language: absoluteUrl("ar", "/about"). */
+export function absoluteUrl(lang: Locale, path: string): string {
+  return siteUrl(localePath(lang, path));
 }
 
 export function isLocale(value: string): value is Locale {

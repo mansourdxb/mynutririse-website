@@ -3,7 +3,7 @@ import type { Facts } from "@/data/facts";
 export default (f: Facts) => ({
   metaTitle: "MyFitnessPal Alternative: MyNutriRise vs MyFitnessPal (2026)",
   metaDescription:
-    "How MyNutriRise compares to MyFitnessPal for halal & cultural food tracking, AI photo logging, fasting, and workouts.",
+    "MyNutriRise vs MyFitnessPal: how the two compare on halal and cultural food tracking, AI photo logging, fasting, workouts and pricing. An honest summary.",
   breadcrumb: "Compare",
   title: "MyNutriRise vs MyFitnessPal",
   intro: "Both track calories well. The difference is what you eat — and how much effort logging takes.",
@@ -94,4 +94,13 @@ export default (f: Facts) => ({
     quiz: "Try the <link>1-minute plan quiz</link> to see what your plan would look like.",
   },
   ctaTitle: "Track the food you actually eat",
+  index: {
+    breadcrumb: "Compare",
+    metaTitle: "Compare Calorie Counter Apps: MyNutriRise vs Others",
+    metaDescription: "Honest comparisons of MyNutriRise with MyFitnessPal and other calorie counter apps: features, pricing, languages and where each app is stronger. Read now.",
+    title: "Compare MyNutriRise with other apps",
+    intro: "Honest, sourced comparisons with other calorie counter and diet apps, including where they are stronger.",
+    lastChecked: "Last checked:",
+    sourcesNote: "Details about other apps come from their official store listings above, last checked on",
+  },
 });

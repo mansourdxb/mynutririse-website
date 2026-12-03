@@ -7,8 +7,13 @@ const eslintConfig = defineConfig([
   ...nextTs,
   // Message files are `export default (f: Facts) => ({...})` by design.
   {
-    files: ["src/i18n/messages/**/*.ts"],
+    files: ["src/i18n/messages/**/*.ts", "src/i18n/landing/**/*.ts", "src/i18n/compare/**/*.ts", "src/i18n/posts/**/*.ts"],
     rules: { "import/no-anonymous-default-export": "off" },
+  },
+  // CommonJS helper scripts load modules with require().
+  {
+    files: ["scripts/**/*.cjs"],
+    rules: { "@typescript-eslint/no-require-imports": "off" },
   },
   // Override default ignores of eslint-config-next.
   globalIgnores([

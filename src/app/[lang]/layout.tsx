@@ -1,44 +1,38 @@
 import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
-import { IBM_Plex_Sans_Arabic, Inter, Manrope } from "next/font/google";
+import { inter, manrope, plexArabic } from "../fonts";
 import "../globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
-import { MotionProvider } from "@/components/ui/MotionProvider";
 import { JsonLd } from "@/components/ui/JsonLd";
-import { dir, isLocale, locales, localePath, ogLocale, type Locale } from "@/i18n/config";
+import {
+  APP_STORE_URL,
+  BASE_URL,
+  BRAND,
+  LOGO_URL,
+  ORGANIZATION_ID,
+  PLAY_STORE_URL,
+  SOCIAL_LINKS,
+  dir,
+  isLocale,
+  locales,
+  localePath,
+  ogLocale,
+  type Locale,
+} from "@/i18n/config";
 import { languageAlternates } from "@/i18n/metadata";
 import { getMessages } from "@/i18n/messages";
 
 const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "@id": "https://www.mynutririse.com/#organization",
-  name: "MyNutriRise",
-  url: "https://www.mynutririse.com",
-  logo: "https://www.mynutririse.com/logo.png",
-  sameAs: ["https://apps.apple.com/app/mynutririse/id6764006876"],
+  "@id": ORGANIZATION_ID,
+  name: BRAND,
+  alternateName: "mynutririse",
+  url: BASE_URL,
+  logo: { "@type": "ImageObject", url: LOGO_URL },
+  sameAs: [APP_STORE_URL, PLAY_STORE_URL, ...SOCIAL_LINKS.map((s) => s.url)],
 };
-
-const inter = Inter({
-  subsets: ["latin", "cyrillic"],
-  variable: "--font-body",
-  display: "swap",
-});
-
-const manrope = Manrope({
-  subsets: ["latin", "cyrillic"],
-  variable: "--font-heading",
-  display: "swap",
-});
-
-const plexArabic = IBM_Plex_Sans_Arabic({
-  subsets: ["arabic", "latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-arabic",
-  display: "swap",
-  preload: false,
-});
 
 // Pre-render every language; any other first segment is a 404.
 export const dynamicParams = false;
@@ -88,7 +82,8 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
   const { lang } = await params;
   if (!isLocale(lang)) notFound();
   const locale: Locale = lang;
-  const t = getMessages(locale).common;
+  const messages = getMessages(locale);
+  const t = messages.common;
 
   return (
     <html
@@ -103,11 +98,13 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
           }}
         />
         <JsonLd data={organizationJsonLd} />
-        <MotionProvider>
-          <Navbar lang={locale} t={t.nav} />
-          <main className="flex-1">{children}</main>
-          <Footer lang={locale} t={t} />
-        </MotionProvider>
+        <Navbar lang={locale} t={t.nav} />
+        <main className="flex-1">{children}</main>
+        <Footer
+          lang={locale}
+          t={t}
+          tools={{ heading: messages.home.resources.toolsEyebrow, cards: messages.tools.index.cards }}
+        />
       </body>
     </html>
   );
