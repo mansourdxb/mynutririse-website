@@ -149,7 +149,7 @@ export function ArticlePage({
           <ContentBlocks lang={lang} blocks={t.blocks} sourcesHeading={tools.shared.sourcesHeading} links={links} />
         </div>
 
-        <ArticleCta heading={t.cta.heading} body={t.cta.body} store={common.store} />
+        <ArticleCta lang={lang} heading={t.cta.heading} body={t.cta.body} store={common.store} />
       </article>
     </div>
   );

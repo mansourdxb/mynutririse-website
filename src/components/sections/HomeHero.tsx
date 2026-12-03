@@ -1,0 +1,63 @@
+import Link from "next/link";
+import { DeviceFrame } from "@/components/ui/DeviceFrame";
+import { StoreBadges } from "@/components/ui/StoreBadges";
+import { localePath, screenshot, type Locale } from "@/i18n/config";
+import type { Messages } from "@/i18n/messages";
+import { rich } from "@/i18n/rich";
+
+/** Section 1: what the app is, where to get it, and the real Today screen. Visible on first paint. */
+export function HomeHero({
+  lang,
+  t,
+  store,
+}: {
+  lang: Locale;
+  t: Messages["home"]["hero"];
+  store: Messages["common"]["store"];
+}) {
+  return (
+    <section className="bg-gradient-to-b from-accent-soft/70 to-canvas pt-24 pb-14 md:pt-32 md:pb-20">
+      <div className="container-page grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
+        <div className="text-center lg:text-start">
+          <p className="eyebrow mb-4">{t.eyebrow}</p>
+          <h1 className="text-display text-ink">
+            {rich(t.title, { hl: (c) => <span className="text-accent-strong">{c}</span> })}
+          </h1>
+          <p className="mx-auto mt-6 max-w-xl text-lead text-ink-2 lg:mx-0">{t.lead}</p>
+
+          <StoreBadges lang={lang} t={store} className="mt-8 justify-center lg:justify-start" placement="hero" />
+          <p className="mt-3 text-sm text-ink-3">{store.reassurance}</p>
+
+          <ul className="mt-8 flex flex-wrap justify-center gap-2 lg:justify-start">
+            {t.facts.map((fact) => (
+              <li
+                key={fact}
+                className="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3 py-1.5 text-sm text-ink-2"
+              >
+                <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true" />
+                {fact}
+              </li>
+            ))}
+          </ul>
+
+          <p className="mt-6 text-sm">
+            <Link
+              href={localePath(lang, "/quiz")}
+              className="rounded-sm font-semibold text-accent-strong underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-canvas"
+            >
+              {t.quizLink}
+            </Link>
+          </p>
+        </div>
+
+        <DeviceFrame
+          src={screenshot(lang, "home-today")}
+          alt={t.screenshotAlt}
+          sizes="(min-width: 1024px) 300px, 240px"
+          eager
+          className="mx-auto w-[240px] lg:w-[300px]"
+        />
+      </div>
+    </section>
+  );
+}

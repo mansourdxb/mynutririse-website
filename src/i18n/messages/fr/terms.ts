@@ -36,7 +36,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
             "L’enregistrement des repas et le suivi des calories et des macros",
             "Un minuteur et un suivi du jeûne intermittent",
             "Un coaching nutritionnel propulsé par l’IA",
-            `Une base de données de cuisines du monde comptant ${f.DISHES} plats`,
+            `Une base de données de cuisines du monde comptant ${f.CATALOGUE_DISHES} aliments, dont ${f.DISHES} avec recettes complètes`,
             "La génération de listes de courses",
             "Le suivi de la consommation d’eau",
             "Le suivi de la progression physique avec photos",

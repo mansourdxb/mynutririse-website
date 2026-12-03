@@ -4,7 +4,7 @@ export default (f: Facts) => ({
   metaTitle: `${f.RECIPES} Recipes — Halal, Cultural & Healthy`,
   metaDescription: `MyNutriRise recipes from ${f.CUISINES} world cuisines — Turkish, Moroccan, Pakistani, Afghan and more — with full calories and macros, from breakfasts to mains.`,
   title: `${f.RECIPES} recipes. <accent>Your culture included.</accent>`,
-  intro: `From Turkish kebabs to Afghan pulao — ${f.CUISINES} world cuisines with full calories and macros, halal-friendly throughout — see the <link>halal nutrition app</link> page for the full story. A taste of what's in the app:`,
+  intro: `From Turkish kebabs to Afghan pulao — ${f.CUISINES} world cuisines with full calories and macros and a dish catalogue screened for pork and alcohol — see the <link>halal nutrition app</link> page for the full story. A taste of what's in the app:`,
   featuredTitle: "Featured dishes from the library",
   itemListName: "Featured MyNutriRise recipes",
   // Same order as the per-dish nutrition data in the page.

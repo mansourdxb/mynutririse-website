@@ -16,7 +16,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
   rows: [
     {
       feature: "Bibliothèques halal et cuisines du monde",
-      ours: `${f.CUISINES} cuisines du monde — turque, marocaine, pakistanaise, afghane, du Golfe et plus encore, halal vérifié partout`,
+      ours: `${f.CUISINES} cuisines du monde — turque, marocaine, pakistanaise, afghane, du Golfe et plus encore, catalogue de plats contrôlé pour exclure porc et alcool`,
       theirs: "Vaste base de données alimentaire généraliste ; pas de bibliothèques halal ni de cuisines du monde dédiées",
     },
     {
@@ -78,7 +78,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
     },
     {
       question: "MyFitnessPal est-elle compatible halal ?",
-      answer: `MyFitnessPal dispose d’une vaste base de données alimentaire généraliste, mais pas de bibliothèques halal ni de cuisines du monde dédiées. MyNutriRise couvre ${f.CUISINES} cuisines du monde, vérifie le filtrage halal sur chaque plat de son catalogue et propose un programme alimentaire compatible halal, « Moyen-Orient équilibré ».`,
+      answer: `MyFitnessPal dispose d’une vaste base de données alimentaire généraliste, mais pas de bibliothèques halal ni de cuisines du monde dédiées. MyNutriRise couvre ${f.CUISINES} cuisines du monde, contrôle son catalogue de plats pour exclure le porc et l’alcool, et propose un programme alimentaire compatible halal, « Moyen-Orient équilibré ».`,
     },
     {
       question: "Quelle app propose la meilleure analyse photo par IA ?",

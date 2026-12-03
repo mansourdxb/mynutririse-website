@@ -122,9 +122,9 @@ const tools = (f: Facts): ReturnType<typeof en> => ({
   },
 
   bmr: {
-    metaTitle: "Calculadora de TMB: calorías que quemas en reposo",
+    metaTitle: "Calculadora de metabolismo basal (TMB) online",
     metaDescription:
-      "Calculadora de TMB gratis con la ecuación Mifflin-St Jeor: descubre cuántas calorías quema tu cuerpo en reposo y planifica bajar de peso o ganar músculo.",
+      "Qué es el metabolismo basal y cómo se calcula: calculadora de TMB gratis con la ecuación Mifflin-St Jeor para saber cuántas calorías quemas en reposo.",
     breadcrumb: "Calculadora de TMB",
     title: "Calculadora de TMB",
     subtitle: "Descubre cuántas calorías quema tu cuerpo en reposo absoluto.",

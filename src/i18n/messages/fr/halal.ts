@@ -9,7 +9,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
   intro:
     "La plupart des applis de calories ont été pensées autour des menus occidentaux : cherchez un biryani, un mandi ou un kabuli pulao et vous obtenez un haussement d’épaules. MyNutriRise est différente : le suivi de l’alimentation halal y est une fonctionnalité à part entière, pas un ajout de dernière minute.",
   library: {
-    title: `Halal vérifié sur ${f.DISHES} plats et ${f.CUISINES} cuisines`,
+    title: `${f.CATALOGUE_DISHES} plats de ${f.CUISINES} cuisines, contrôlés pour exclure porc et alcool`,
     body: "Chaque plat est accompagné des calories, protéines, glucides et lipides par portion — de l’Adana kebab (380 kcal) au tajine de poulet (380 kcal) en passant par le kabuli pulao (480 kcal). Parcourez les cuisines que votre famille prépare vraiment :",
     cuisines: [
       "Turque",
@@ -49,7 +49,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
   faqs: [
     {
       question: "MyNutriRise est-elle compatible halal ?",
-      answer: `Oui. Le filtrage halal est vérifié sur chacun des ${f.DISHES} plats du catalogue, issus de ${f.CUISINES} cuisines du monde, avec des recettes et des programmes alimentaires compatibles halal — dont un programme dédié, « Moyen-Orient équilibré ».`,
+      answer: `Oui. L’ensemble du catalogue, soit ${f.CATALOGUE_DISHES} plats de ${f.CUISINES} cuisines du monde, est contrôlé pour exclure le porc et l’alcool, et les plats qui en contiennent sont retirés. Cela inclut les ${f.DISHES} plats accompagnés d’une recette complète. Vous trouverez aussi des recettes et des programmes alimentaires compatibles halal — dont un programme dédié, « Moyen-Orient équilibré ». Ce n’est pas une certification halal.`,
     },
     {
       question: "Existe-t-il un mode Ramadan ?",

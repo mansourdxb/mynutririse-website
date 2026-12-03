@@ -36,7 +36,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
             "Registro de comidas y seguimiento de calorías y macros",
             "Temporizador y seguimiento del ayuno intermitente",
             "Coaching nutricional con IA",
-            `Base de datos de dietas culturales con ${f.DISHES} platos`,
+            `Base de datos de dietas culturales con ${f.CATALOGUE_DISHES} alimentos, incluidos ${f.DISHES} con recetas completas`,
             "Generación de listas de compras",
             "Seguimiento del consumo de agua",
             "Seguimiento del progreso corporal con fotos",

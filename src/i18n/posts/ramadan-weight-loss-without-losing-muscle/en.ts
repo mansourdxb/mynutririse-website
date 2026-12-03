@@ -5,11 +5,11 @@ import type { PostContent } from "../types";
 // such as <ramadan>…</ramadan> are listed in LINK_TAGS there.
 export default (f: Facts): PostContent => ({
   title: "Losing weight during Ramadan without losing muscle",
-  metaTitle: "Lose Weight in Ramadan Without Losing Muscle",
+  metaTitle: "How to Lose Weight in Ramadan Without Losing Muscle",
   description:
-    "How to lose fat during Ramadan while keeping your muscle: what research shows, the right deficit, protein at iftar and suhoor, training timing and after Eid.",
+    "Ramadan weight loss without losing muscle: what research shows, the right calorie deficit, protein at iftar and suhoor, when to train, and what to do after Eid.",
   breadcrumb: "Ramadan weight loss",
-  readTime: "8 min read",
+  readTime: "9 min read",
   blocks: [
     {
       type: "p",
@@ -83,7 +83,7 @@ export default (f: Facts): PostContent => ({
     },
     {
       type: "p",
-      text: "Sweets are part of Ramadan for many families. Enjoy them in small portions a few times a week rather than every night, and log them so you can see how they fit. Our <ramadan>Ramadan diet plan</ramadan> page has more detail on balanced suhoor and iftar meals.",
+      text: "Sweets are part of Ramadan for many families. Enjoy them in small portions a few times a week rather than every night, and log them so you can see how they fit. Our <ramadan>Ramadan diet plan</ramadan> page has more detail on balanced suhoor and iftar meals, and the <ramadannutrition>Ramadan nutrition guide</ramadannutrition> covers water and calories between iftar and suhoor.",
     },
     { type: "h2", text: "After Eid: keep what you gained" },
     {
@@ -94,6 +94,37 @@ export default (f: Facts): PostContent => ({
     {
       type: "p",
       text: `MyNutriRise includes a Ramadan fasting schedule among ${f.FASTING_PLAN_COUNT} fasting plans, logs iftar dishes from a photo and shows your protein for the day across all three eating moments. It is fully available in Arabic. See the <weightloss>weight loss app</weightloss> page for how it works.`,
+    },
+    { type: "h2", text: "Frequently asked questions" },
+    { type: "h3", text: "Do you lose weight during Ramadan?" },
+    {
+      type: "p",
+      text: "Usually a little. The reviews cited below found small reductions in weight and fat mass in healthy adults, larger in people with overweight or obesity, and found that most of the weight came back within a few weeks after Ramadan. Part of what is lost can be muscle, which is why protein and training matter.",
+    },
+    { type: "h3", text: "How can I lose weight fast in Ramadan?" },
+    {
+      type: "p",
+      text: "Faster is rarely better here. A large deficit on top of long fasts tends to cost more muscle and leaves you tired. A deficit of about 300–500 kcal a day, roughly 0.25–0.5 kg a week, is easier to keep up; the <deficit>calorie deficit calculator</deficit> shows what that means for your own numbers.",
+    },
+    { type: "h3", text: "How do I maintain my weight during Ramadan?" },
+    {
+      type: "p",
+      text: "Eat close to your maintenance calories rather than below them. Your needs stay roughly the same, so the aim is to fit the same energy into iftar, the evening and suhoor without one very large meal. Logging what you eat for a week or two shows whether you are drifting up or down.",
+    },
+    { type: "h3", text: "Should I work out before or after iftar?" },
+    {
+      type: "p",
+      text: "Either can work. Training shortly before iftar keeps sessions short and lets you eat soon after, but keep the intensity moderate because you are fasted. Training 1–2 hours after iftar lets you drink water during the session, which many people prefer for heavier lifting. Stop if you feel dizzy or unwell.",
+    },
+    { type: "h3", text: "What should I eat at suhoor to protect muscle?" },
+    {
+      type: "p",
+      text: "Include a solid portion of protein, such as eggs, labneh, Greek yogurt or ful medames, with wholegrain bread, some vegetables and water. In the plan above, suhoor carries about a third of the day's protein.",
+    },
+    { type: "h3", text: "How much water should I drink in Ramadan?" },
+    {
+      type: "p",
+      text: "Spread it across the night rather than drinking a lot at once, and count soup, fruit and vegetables towards it. Our Ramadan nutrition guide, linked above, gives an amount based on body weight and a simple schedule from iftar to suhoor.",
     },
     { type: "h2", text: "Who should talk to a doctor first" },
     {

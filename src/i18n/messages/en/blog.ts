@@ -116,9 +116,9 @@ export default (f: Facts) => ({
   },
   aiPhoto: {
     title: "How AI Photo Calorie Tracking Actually Works",
-    metaTitle: "How AI Photo Calorie Tracking Actually Works",
+    metaTitle: "AI Food Photo Calorie Estimator: How It Works",
     description:
-      "Snap a photo, get calories and macros. Here's what happens behind the scenes — and how to get the most accurate results.",
+      "How an AI food photo calorie estimator turns a picture of your meal into calories and macros, where it struggles, and five tips for more accurate scans.",
     breadcrumb: "How AI Photo Calorie Tracking",
     dateLabel: "June 9, 2026",
     readTime: "4 min read",
@@ -135,7 +135,7 @@ export default (f: Facts) => ({
       { type: "h2", text: "How accurate is it?" },
       {
         type: "p",
-        text: "For everyday meals, photo estimation typically lands close enough to keep your daily totals meaningful — and crucially, it's accurate <em>consistently</em>, which matters more than perfection. A tracking method you actually use every day beats a precise one you abandon after a week. Mixed dishes, hidden oils, and stacked foods are the hardest cases, which is why a good app lets you edit the AI's guess in one tap.",
+        text: "For everyday meals, photo estimation typically lands close enough to keep your daily totals meaningful — and crucially, it's accurate <em>consistently</em>, which matters more than perfection. A tracking method you actually use every day beats a precise one you abandon after a week. Mixed dishes, hidden oils, and stacked foods are the hardest cases, which is why a good app lets you edit the AI's guess in one tap. For what independent tests have measured, see <aiaccuracy>are AI calorie counters accurate?</aiaccuracy>",
       },
       { type: "h2", text: "Five tips for better scans" },
       {

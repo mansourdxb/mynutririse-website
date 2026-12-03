@@ -14,9 +14,9 @@ const head = ["Dish", "Serving", "kcal (approx.)", "Protein", "Carbs", "Fat"];
 
 export default (f: Facts): PostContent => ({
   title: "Calories in popular Gulf and Arabic dishes",
-  metaTitle: "Calories in Gulf & Arabic Dishes",
+  metaTitle: "Calories in Machboos, Harees, Shawarma & Arabic Dishes",
   description:
-    "Approximate calories and macros for machboos, mandi, harees, shawarma, kunafa, hummus, falafel and more, where the numbers come from and how to log them.",
+    "Approximate calories and macros per serving for machboos, harees, shawarma, knafeh, luqaimat, koshari and more Arabic dishes, with the source of each number.",
   breadcrumb: "Calories in Arabic dishes",
   readTime: "7 min read",
   blocks: [
@@ -27,6 +27,10 @@ export default (f: Facts): PostContent => ({
     {
       type: "p",
       text: "<b>How to read these numbers:</b> all values are approximate. The same dish can vary a lot between kitchens depending on the amount of ghee or oil, the cut of meat, the ratio of rice to meat and the portion size. Use them as a starting point and adjust the portion to what you actually ate.",
+    },
+    {
+      type: "p",
+      text: "<b>Two different datasets, kept separate.</b> The dish tables on this page are per serving, as listed in the MyNutriRise dish catalogue in the app (the hummus and falafel table is the exception: USDA values per 100 g). Our detailed pages on <kabsacal>kabsa</kabsacal>, <machbooscal>machboos</machbooscal>, <shawarmacal>shawarma</shawarmacal>, <hummuscal>hummus</hummuscal> and <kunafacal>kunafa</kunafacal> use a different source: published research and national food composition tables, per 100 g, with the source and method on every row. The two will not match, because a serving is not 100 g and the catalogue recipes and the laboratory samples were prepared differently. Neither replaces the other; compare per-serving figures with per-serving figures, and per-100 g with per-100 g.",
     },
     { type: "h2", text: "Gulf rice and meat dishes" },
     {

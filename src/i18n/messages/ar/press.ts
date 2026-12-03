@@ -18,7 +18,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
       key: "الوصفات",
       value: `${f.RECIPES} بمقادير مكوّنات حقيقية وخطوات طهي، عبر ${f.DISHES} طبقاً`,
     },
-    { key: "المطابخ", value: `${f.CUISINES} مطبخاً عالمياً، مع التحقق من فلترة الحلال في كل طبق` },
+    { key: "المطابخ", value: `${f.CUISINES} مطبخاً عالمياً، وقائمة الأطباق مُدقّقة لاستبعاد لحم الخنزير والكحول` },
     {
       key: "خطط الصيام",
       value: `${f.FASTING_PLAN_COUNT} خطط منها 16:8 و5:2 وOMAD وجدول لرمضان`,
