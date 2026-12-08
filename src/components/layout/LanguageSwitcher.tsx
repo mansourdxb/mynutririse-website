@@ -14,7 +14,7 @@ function basePath(pathname: string): string {
 }
 
 // Simplified 3:2 flags, drawn inline (no image requests). English uses the US
-// flag; Arabic uses the UAE flag.
+// flag; Arabic uses the Saudi flag.
 const FLAGS: Record<Locale, React.ReactNode> = {
   en: (
     <>
@@ -25,12 +25,18 @@ const FLAGS: Record<Locale, React.ReactNode> = {
       <rect width="12" height={(7 * 20) / 13} fill="#3C3B6E" />
     </>
   ),
+  // Saudi flag, simplified: at this size the script reads as one white wave above the sword.
   ar: (
     <>
-      <rect width="30" height="20" fill="#fff" />
-      <rect width="30" height="6.67" fill="#00732F" />
-      <rect y="13.33" width="30" height="6.67" fill="#000" />
-      <rect width="7.5" height="20" fill="#FF0000" />
+      <rect width="30" height="20" fill="#006C35" />
+      <path
+        d="M7.5 8.5c1.2-1.4 2.3-1.4 3.4 0s2.3 1.4 3.4 0 2.3-1.4 3.4 0 2.3 1.4 3.4 0"
+        fill="none"
+        stroke="#fff"
+        strokeWidth="1.2"
+        strokeLinecap="round"
+      />
+      <path d="M8 13.2h13.5M21.5 12.2v2" fill="none" stroke="#fff" strokeWidth="1" strokeLinecap="round" />
     </>
   ),
   de: (
