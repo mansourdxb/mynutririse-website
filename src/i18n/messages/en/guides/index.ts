@@ -8,6 +8,7 @@ import tdee from "./tdee";
 import protein from "./protein";
 import deficit from "./deficit";
 import bodyFat from "./bodyFat";
+import burned from "./burned";
 
 // Long-form explainer + FAQ for each calculator, keyed like data/tools.ts.
 const toolGuides = (f: Facts) => ({
@@ -20,6 +21,7 @@ const toolGuides = (f: Facts) => ({
   protein: protein(f),
   deficit: deficit(f),
   bodyFat: bodyFat(f),
+  burned: burned(f),
 });
 
 export default toolGuides;

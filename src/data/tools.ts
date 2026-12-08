@@ -65,6 +65,13 @@ export const toolPages = [
     related: ["bmi", "protein", "idealWeight"],
     guides: ["track-macros-halal-cultural-meals", "ai-photo-calorie-tracking"],
   },
+  {
+    key: "burned",
+    href: "/tools/calories-burned-calculator",
+    emoji: "🏃",
+    related: ["tdee", "deficit", "calorie"],
+    guides: ["how-many-calories-to-lose-weight", "ai-photo-calorie-tracking"],
+  },
 ] as const;
 
 export type ToolKey = (typeof toolPages)[number]["key"];

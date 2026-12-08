@@ -28,6 +28,7 @@ export const LINK_TAGS: Record<string, string> = {
   protein: "/tools/protein-calculator",
   deficit: "/tools/calorie-deficit-calculator",
   bodyfat: "/tools/body-fat-calculator",
+  burned: "/tools/calories-burned-calculator",
   tools: "/tools",
   ifguide: "/blog/intermittent-fasting-16-8-guide",
   aiguide: "/blog/ai-photo-calorie-tracking",
