@@ -16,19 +16,19 @@ export function HomeHero({
   store: Messages["common"]["store"];
 }) {
   return (
-    <section className="bg-gradient-to-b from-accent-soft/70 to-canvas pt-24 pb-14 md:pt-32 md:pb-20">
-      <div className="container-page grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
+    <section className="bg-gradient-to-b from-accent-soft/70 to-canvas pt-24 pb-14 md:pt-32 md:pb-20 lg:pt-24 lg:pb-8">
+      <div className="container-page grid items-center gap-12 lg:grid-cols-[1.35fr_0.65fr] lg:items-start lg:gap-16">
         <div className="text-center lg:text-start">
           <p className="eyebrow mb-4">{t.eyebrow}</p>
           <h1 className="text-display text-ink">
             {rich(t.title, { hl: (c) => <span className="text-accent-strong">{c}</span> })}
           </h1>
-          <p className="mx-auto mt-6 max-w-xl text-lead text-ink-2 lg:mx-0">{t.lead}</p>
+          <p className="mx-auto mt-6 max-w-xl text-lead text-ink-2 lg:mx-0 lg:mt-5 lg:max-w-[42rem]">{t.lead}</p>
 
-          <StoreBadges lang={lang} t={store} className="mt-8 justify-center lg:justify-start" placement="hero" />
+          <StoreBadges lang={lang} t={store} className="mt-8 justify-center lg:mt-7 lg:justify-start" placement="hero" />
           <p className="mt-3 text-sm text-ink-3">{store.reassurance}</p>
 
-          <ul className="mt-8 flex flex-wrap justify-center gap-2 lg:justify-start">
+          <ul className="mt-8 flex flex-wrap justify-center gap-2 lg:mt-6 lg:justify-start">
             {t.facts.map((fact) => (
               <li
                 key={fact}
@@ -40,7 +40,7 @@ export function HomeHero({
             ))}
           </ul>
 
-          <p className="mt-6 text-sm">
+          <p className="mt-6 text-sm lg:mt-5">
             <Link
               href={localePath(lang, "/quiz")}
               className="rounded-sm font-semibold text-accent-strong underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-canvas"

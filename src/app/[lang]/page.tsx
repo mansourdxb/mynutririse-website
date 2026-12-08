@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { HomeHero } from "@/components/sections/HomeHero";
+import { HomeExplore } from "@/components/sections/HomeExplore";
 import { HomeFeatures } from "@/components/sections/HomeFeatures";
 import { HomeSteps } from "@/components/sections/HomeSteps";
 import { HomeCulture } from "@/components/sections/HomeCulture";
@@ -92,6 +93,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
       <HomeHero lang={lang} t={t.hero} store={m.common.store} />
+      <HomeExplore lang={lang} nav={m.common.nav} scanLabel={t.features.items.scan.title} />
       <HomeFeatures lang={lang} t={t.features} />
       <HomeSteps t={t.steps} />
       <HomeCulture lang={lang} t={t.culture} />
