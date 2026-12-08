@@ -87,37 +87,37 @@ not recorded: no free, credible per-keyword volume source was available, and non
 
 | Keyword | Lang/market | Target URL | Pos at baseline (3 mo) | Impr. | Next check |
 |---|---|---|---|---|---|
-| calorie deficit calculator | EN | /tools/calorie-calculator | 68.6 | 108 | Jan 2027 |
-| weight loss calculator | EN | /tools/calorie-calculator | 20.7 | 42 | Jan 2027 |
-| body fat calculator | EN | /tools/body-fat-calculator | 56.8 | 57 | Jan 2027 |
-| bmr | EN | /tools/bmr-calculator | 21.0 | 26 | Jan 2027 |
-| hummus calories | EN | /blog/calories-in-hummus | 17.5 | 22 | Jan 2027 |
-| kunafa calories | EN | /blog/calories-in-kunafa | 14.1 | 8 | Jan 2027 |
-| shawarma calories | EN | /blog/calories-in-shawarma | 19.5 | 6 | Jan 2027 |
-| photo calorie tracker | EN | /blog/ai-photo-calorie-tracking | 8.0 | 4 | Jan 2027 |
-| ramadan weight loss | EN | /blog/ramadan-weight-loss-without-losing-muscle | 23.3 | 17 | Feb 2027 (season) |
-| calories burned calculator | EN | /tools/calories-burned-calculator (new 2026-12-08) | — | — | Feb 2027 |
-| حاسبة السعرات الحرارية لإنقاص الوزن | AR | /ar/tools/calorie-calculator | 80.7 | 24 | Jan 2027 |
-| الوزن المثالي | AR | /ar/tools/ideal-weight-calculator | 58.2 | 44 | Jan 2027 |
-| calorie deficit calculator بالعربي | AR | /ar/arabic-calorie-counter | 7.7 | 9 | Jan 2027 |
-| kalorienrechner | DE | /de/tools/calorie-calculator | 73.6 | 67 | Jan 2027 |
-| proteinbedarf rechner | DE | /de/tools/protein-calculator | 73.3 | 16 | Jan 2027 |
-| hummus kalorien | DE | /de/blog/calories-in-hummus (new 2026-12-08) | — | — | Feb 2027 |
-| shawarma kalorien | DE | /de/blog/calories-in-shawarma (new) | — | — | Feb 2027 |
-| wie viele kalorien zum abnehmen | DE | /de/blog/how-many-calories-to-lose-weight (new) | — | — | Feb 2027 |
-| peso ideal por estatura | ES | /es/tools/ideal-weight-calculator | 78.9 | 47 | Jan 2027 |
-| metabolismo basal | ES | /es/tools/bmr-calculator | 13.8 | 16 | Jan 2027 |
-| calorías hummus | ES | /es/blog/calories-in-hummus (new) | — | — | Feb 2027 |
-| cuántas calorías debo comer para bajar de peso | ES | /es/blog/how-many-calories-to-lose-weight (new) | — | — | Feb 2027 |
-| calcul poids | FR | /fr/tools/ideal-weight-calculator | 84.4 | 47 | Jan 2027 |
-| calculateur macronutriment | FR | /fr/tools/macro-calculator | 48.8 | 22 | Jan 2027 |
-| calories houmous | FR | /fr/blog/calories-in-hummus (new) | — | — | Feb 2027 |
-| combien de calories pour maigrir | FR | /fr/blog/how-many-calories-to-lose-weight (new) | — | — | Feb 2027 |
-| калькулятор дефицита калорий | RU | /ru/tools/calorie-calculator | 61.3 | 17 | Jan 2027 |
-| калькулятор основного обмена | RU | /ru/tools/bmr-calculator | 15.8 | 4 | Jan 2027 |
-| идеальный вес | RU | /ru/tools/ideal-weight-calculator | 49.2 | 34 | Jan 2027 |
-| калорийность шаурмы | RU | /ru/blog/calories-in-shawarma (new) | — | — | Feb 2027 |
-| сколько калорий нужно чтобы похудеть | RU | /ru/blog/how-many-calories-to-lose-weight (new) | — | — | Feb 2027 |
+| calorie deficit calculator | EN | /tools/calorie-calculator | 68.6 | 108 | 2026-12-10 (D2) |
+| weight loss calculator | EN | /tools/calorie-calculator | 20.7 | 42 | 2026-12-10 (D2) |
+| body fat calculator | EN | /tools/body-fat-calculator | 56.8 | 57 | 2026-12-10 (D2) |
+| bmr | EN | /tools/bmr-calculator | 21.0 | 26 | 2026-12-10 (D2) |
+| hummus calories | EN | /blog/calories-in-hummus | 17.5 | 22 | 2026-12-10 (D2) |
+| kunafa calories | EN | /blog/calories-in-kunafa | 14.1 | 8 | 2026-12-10 (D2) |
+| shawarma calories | EN | /blog/calories-in-shawarma | 19.5 | 6 | 2026-12-10 (D2) |
+| photo calorie tracker | EN | /blog/ai-photo-calorie-tracking | 8.0 | 4 | 2026-12-10 (D2) |
+| ramadan weight loss | EN | /blog/ramadan-weight-loss-without-losing-muscle | 23.3 | 17 | 2026-12-10 (D2, seasonal) |
+| calories burned calculator | EN | /tools/calories-burned-calculator (new 2026-12-08) | — | — | 2026-12-18 (C4) |
+| حاسبة السعرات الحرارية لإنقاص الوزن | AR | /ar/tools/calorie-calculator | 80.7 | 24 | 2026-12-10 (D2) |
+| الوزن المثالي | AR | /ar/tools/ideal-weight-calculator | 58.2 | 44 | 2026-12-10 (D2) |
+| calorie deficit calculator بالعربي | AR | /ar/arabic-calorie-counter | 7.7 | 9 | 2026-12-10 (D2) |
+| kalorienrechner | DE | /de/tools/calorie-calculator | 73.6 | 67 | 2026-12-10 (D2) |
+| proteinbedarf rechner | DE | /de/tools/protein-calculator | 73.3 | 16 | 2026-12-10 (D2) |
+| hummus kalorien | DE | /de/blog/calories-in-hummus (new 2026-12-08) | — | — | 2026-12-18 (C4) |
+| shawarma kalorien | DE | /de/blog/calories-in-shawarma (new) | — | — | 2026-12-18 (C4) |
+| wie viele kalorien zum abnehmen | DE | /de/blog/how-many-calories-to-lose-weight (new) | — | — | 2026-12-18 (C4) |
+| peso ideal por estatura | ES | /es/tools/ideal-weight-calculator | 78.9 | 47 | 2026-12-10 (D2) |
+| metabolismo basal | ES | /es/tools/bmr-calculator | 13.8 | 16 | 2026-12-10 (D2) |
+| calorías hummus | ES | /es/blog/calories-in-hummus (new) | — | — | 2026-12-18 (C4) |
+| cuántas calorías debo comer para bajar de peso | ES | /es/blog/how-many-calories-to-lose-weight (new) | — | — | 2026-12-18 (C4) |
+| calcul poids | FR | /fr/tools/ideal-weight-calculator | 84.4 | 47 | 2026-12-10 (D2) |
+| calculateur macronutriment | FR | /fr/tools/macro-calculator | 48.8 | 22 | 2026-12-10 (D2) |
+| calories houmous | FR | /fr/blog/calories-in-hummus (new) | — | — | 2026-12-18 (C4) |
+| combien de calories pour maigrir | FR | /fr/blog/how-many-calories-to-lose-weight (new) | — | — | 2026-12-18 (C4) |
+| калькулятор дефицита калорий | RU | /ru/tools/calorie-calculator | 61.3 | 17 | 2026-12-10 (D2) |
+| калькулятор основного обмена | RU | /ru/tools/bmr-calculator | 15.8 | 4 | 2026-12-10 (D2) |
+| идеальный вес | RU | /ru/tools/ideal-weight-calculator | 49.2 | 34 | 2026-12-10 (D2) |
+| калорийность шаурмы | RU | /ru/blog/calories-in-shawarma (new) | — | — | 2026-12-18 (C4) |
+| сколько калорий нужно чтобы похудеть | RU | /ru/blog/how-many-calories-to-lose-weight (new) | — | — | 2026-12-18 (C4) |
 
 ## Change log
 
@@ -136,7 +136,7 @@ not recorded: no free, credible per-keyword volume source was available, and non
 | 2026-12-08 | Resubmitted `sitemap.xml`. Google read it the same day: 225 discovered URLs, up from 207. |
 | 2026-12-08 | Requested indexing for 6 URLs: `/tools/calories-burned-calculator`, `/ru/tools/calories-burned-calculator`, `/ru/blog/calories-in-shawarma`, `/ru/blog/how-many-calories-to-lose-weight`, `/de/blog/calories-in-hummus`, `/fr/blog/how-many-calories-to-lose-weight`. |
 
-Check these URLs in URL Inspection around 2026-12-22. Don't re-request them; resubmitting doesn't change queue priority.
+Check these URLs in URL Inspection on 2026-12-12 (sprint C2). Don't re-request them; resubmitting doesn't change queue priority.
 
 ## Monitoring baseline (read 2026-12-08, last 28 days, data through 2026-12-06)
 
@@ -210,53 +210,58 @@ Daily clicks, Dec 1–6: 6, 6, 8, 7, 1, 2. Too noisy to read alone; compare 28-d
 18 URLs: 12 guides + the calculator in 6 languages. "Indexed" means URL Inspection says
 **"URL is on Google"**, not sitemap discovery. "Requested" = indexing requested 2026-12-08.
 
-| URL | Requested | Status 2026-12-08 | 12-22 | 01-05 | 02-08 |
-|---|---|---|---|---|---|
-| /tools/calories-burned-calculator | yes | Indexed | | | |
-| /ar/tools/calories-burned-calculator | no | Discovered – not indexed | | | |
-| /de/tools/calories-burned-calculator | no | Unknown to Google | | | |
-| /es/tools/calories-burned-calculator | no | Discovered – not indexed | | | |
-| /fr/tools/calories-burned-calculator | no | Unknown to Google | | | |
-| /ru/tools/calories-burned-calculator | yes | Indexed | | | |
-| /de/blog/calories-in-hummus | yes | Indexed | | | |
-| /de/blog/calories-in-shawarma | no | Unknown to Google | | | |
-| /de/blog/how-many-calories-to-lose-weight | no | Discovered – not indexed | | | |
-| /es/blog/calories-in-hummus | no | Unknown to Google | | | |
-| /es/blog/calories-in-shawarma | no | Unknown to Google | | | |
-| /es/blog/how-many-calories-to-lose-weight | no | Unknown to Google | | | |
-| /fr/blog/calories-in-hummus | no | Unknown to Google | | | |
-| /fr/blog/calories-in-shawarma | no | Unknown to Google | | | |
-| /fr/blog/how-many-calories-to-lose-weight | yes | Indexed | | | |
-| /ru/blog/calories-in-hummus | no | Discovered – not indexed | | | |
-| /ru/blog/calories-in-shawarma | yes | Indexed | | | |
-| /ru/blog/how-many-calories-to-lose-weight | yes | Indexed | | | |
+| URL | Requested | Status 2026-12-08 | 12-12 | 12-18 |
+|---|---|---|---|---|
+| /tools/calories-burned-calculator | yes | Indexed | | |
+| /ar/tools/calories-burned-calculator | no | Discovered – not indexed | | |
+| /de/tools/calories-burned-calculator | no | Unknown to Google | | |
+| /es/tools/calories-burned-calculator | no | Discovered – not indexed | | |
+| /fr/tools/calories-burned-calculator | no | Unknown to Google | | |
+| /ru/tools/calories-burned-calculator | yes | Indexed | | |
+| /de/blog/calories-in-hummus | yes | Indexed | | |
+| /de/blog/calories-in-shawarma | no | Unknown to Google | | |
+| /de/blog/how-many-calories-to-lose-weight | no | Discovered – not indexed | | |
+| /es/blog/calories-in-hummus | no | Unknown to Google | | |
+| /es/blog/calories-in-shawarma | no | Unknown to Google | | |
+| /es/blog/how-many-calories-to-lose-weight | no | Unknown to Google | | |
+| /fr/blog/calories-in-hummus | no | Unknown to Google | | |
+| /fr/blog/calories-in-shawarma | no | Unknown to Google | | |
+| /fr/blog/how-many-calories-to-lose-weight | yes | Indexed | | |
+| /ru/blog/calories-in-hummus | no | Discovered – not indexed | | |
+| /ru/blog/calories-in-shawarma | yes | Indexed | | |
+| /ru/blog/how-many-calories-to-lose-weight | yes | Indexed | | |
 
 All 18 return 200 on production (checked 2026-12-08). Indexed: 6/18, and exactly the 6 that
 were requested. None of the 12 unrequested URLs is indexed yet.
 
-For each indexed URL, at 01-05 and 02-08 also record: impressions, clicks, avg position and top
+For each indexed URL, at 12-18 also record: impressions, clicks, avg position and top
 query (Performance → filter Page "exact URL", last 28 days).
 
-## Monitoring schedule
+## Monitoring schedule (10-day sprint)
 
-| Date | Check | Decision it feeds |
-|---|---|---|
-| 2026-12-22 | URL Inspection on the 18 URLs above. 28-day totals. | Request indexing for still-unindexed URLs (≤10/day quota) |
-| 2027-01-05 | First 28-day read covering the release: language table, device table, the 18 URLs, watch pages | Go/no-go on next release; Ramadan refresh scope |
-| 2027-01-15 | Ramadan refresh must be live by here (Ramadan 2027 begins around 8 Feb) | — |
-| 2027-02-08 | Full read: 8 weeks of new-page data; Ramadan pages weekly through the season | Which localizations to extend (protein, kunafa, meal planner, new dishes) |
-| Monthly after | First week of the month, per SEO_MAINTENANCE_GUIDE.md | |
+The long-term schedule (Dec 22, Jan 5, Jan 15, monthly from Feb 2027) was cancelled on 2026-12-08.
+Details per checkpoint are in `SEO_SCHEDULE_RUNBOOK.md`.
+
+| Date (09:00 GST) | Checkpoint | Check | Decision it feeds |
+|---|---|---|---|
+| 2026-12-09 | C1 (D1–D3) | Baseline, fresh 28-day totals, query opportunities, weak-CTR pages | Sprint priorities; metadata changes |
+| 2026-12-12 | C2 (D4–D6) | URL Inspection on the 18 URLs above; request indexing (≤10/day) | One page improvement; internal links |
+| 2026-12-16 | C3 (D7–D9) | Leftover indexing requests; localization review; technical verification | One content/implementation change |
+| 2026-12-18 | C4 (D10) | 28-day totals and the 18 URLs vs baseline (observed numbers only) | 10-day report; next sprint |
+
+New-page data lags ~2 days and ten days is too short to measure ranking effects. Effects of sprint
+changes are measured only after they are merged and deployed (2–4 weeks later).
 
 Do not re-request indexing for URLs already requested; it does not change queue priority.
 
-## Next-release plan (draft, gated on the 2027-01-05 read)
+## Next-release plan (draft, reviewed in the 2026-12-18 sprint report)
 
 No new pages until the first release has data, except to fix a critical indexing or technical problem.
 
 | # | Item | Evidence now | Gate |
 |---|---|---|---|
-| 1 | Ramadan refresh (existing EN/AR/RU pages: dates, title year, internal links) | EN guide 177 impr at 21.8; /ru/ramadan-diet-plan 5.1; season starts ~8 Feb | Fixed deadline 2027-01-15; refresh, not new pages |
+| 1 | Ramadan refresh (existing EN/AR/RU pages: dates, title year, internal links) | EN guide 177 impr at 21.8; /ru/ramadan-diet-plan 5.1; season starts ~8 Feb | Not in the sprint schedule; Ramadan 2027 starts ~8 Feb, so decide in the 12-18 report whether the next sprint must ship it by mid-January. Refresh, not new pages |
 | 2 | Meal planner: one-language pilot (ES suggested) | /ru/meal-planner is the best page (9.8); EN /meal-planner only 60.6, so the format does not carry automatically | Pilot one language; extend only if it gets impressions within 4–6 weeks |
-| 3 | Protein guide DE/ES/FR/RU | DE protein calculator 193 impr (49.3), ES 56; EN guide weak (54.4) | Ship DE first if DE hummus (indexed) shows impressions by 01-05 |
+| 3 | Protein guide DE/ES/FR/RU | DE protein calculator 193 impr (49.3), ES 56; EN guide weak (54.4) | Ship DE first if DE hummus (indexed) shows impressions by the 12-18 read |
 | 4 | Kunafa guide DE/ES/FR/RU | EN 9.2 and AR 7.0, but only 58 + 24 impr; no evidence of demand in DE/ES/FR/RU | Only after the hummus/shawarma localizations show impressions in that language |
 | 5 | Falafel, mandi, biryani (6 langs) | No Search Console evidence yet (one "سعرات الكبسة" impression) | Check autocomplete per language at planning time; start EN/AR, where dish guides already rank |
