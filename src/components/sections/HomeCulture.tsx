@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { DeviceFrame } from "@/components/ui/DeviceFrame";
+import Image from "next/image";
+import { PhoneMockup } from "@/components/ui/PhoneMockup";
 import { hasPage } from "@/data/pages";
 import { localePath, screenshot, type Locale } from "@/i18n/config";
 import type { Messages } from "@/i18n/messages";
@@ -61,18 +62,14 @@ export function HomeCulture({ lang, t }: { lang: Locale; t: Messages["home"]["cu
         </div>
 
         <div className="flex items-start justify-center gap-5 sm:gap-8">
-          <DeviceFrame
-            src={screenshot(lang, "home-cuisines")}
-            alt={t.screenshotAlt}
-            sizes="(min-width: 1024px) 230px, 42vw"
-            className="w-[44%] max-w-[230px]"
-          />
-          <DeviceFrame
-            src={screenshot("ar", "home-today")}
-            alt={t.rtlAlt}
-            sizes="(min-width: 1024px) 230px, 42vw"
-            className="mt-12 w-[44%] max-w-[230px]"
-          />
+          {[
+            { src: screenshot(lang, "home-cuisines"), alt: t.screenshotAlt, offset: "" },
+            { src: screenshot("ar", "home-today"), alt: t.rtlAlt, offset: "mt-12" },
+          ].map((s) => (
+            <PhoneMockup key={s.src} className={`w-[44%] max-w-[230px] ${s.offset}`} frameClassName="w-full">
+              <Image src={s.src} alt={s.alt} fill sizes="(min-width: 1024px) 230px, 42vw" className="object-cover" />
+            </PhoneMockup>
+          ))}
         </div>
       </div>
     </section>
