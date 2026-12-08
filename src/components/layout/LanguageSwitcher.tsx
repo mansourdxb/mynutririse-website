@@ -121,10 +121,10 @@ export function LanguageSwitcher({
       className={
         variant === "menu"
           ? `flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm transition-colors hover:bg-surface-2 ${l === lang ? "bg-accent-soft font-semibold text-accent-strong" : "text-ink-2"}`
-          : `text-sm transition-colors hover:text-accent-strong ${l === lang ? "font-semibold text-ink" : ""}`
+          : `inline-flex items-center gap-2 text-sm transition-colors hover:text-accent-strong ${l === lang ? "font-semibold text-ink" : ""}`
       }
     >
-      {variant === "menu" && <Flag lang={l} />}
+      <Flag lang={l} />
       {localeNames[l]}
     </Link>
   ));
