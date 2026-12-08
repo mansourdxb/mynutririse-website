@@ -57,6 +57,8 @@ pages 5–7.
 
 ## Top landing pages at baseline (3 months)
 
+> Re-read 2026-12-08: every row below is identical to the 28-day window (data to 2026-12-06), so treat this table as "last 28 days". For comparisons use the **Monitoring baseline** section, which states its window explicitly.
+
 | Page | Clicks | Impressions | Avg position | Note |
 |---|---|---|---|---|
 | /fr/tools/ideal-weight-calculator | 2 | 1,150 | 60.7 | |
@@ -135,3 +137,126 @@ not recorded: no free, credible per-keyword volume source was available, and non
 | 2026-12-08 | Requested indexing for 6 URLs: `/tools/calories-burned-calculator`, `/ru/tools/calories-burned-calculator`, `/ru/blog/calories-in-shawarma`, `/ru/blog/how-many-calories-to-lose-weight`, `/de/blog/calories-in-hummus`, `/fr/blog/how-many-calories-to-lose-weight`. |
 
 Check these URLs in URL Inspection around 2026-12-22. Don't re-request them; resubmitting doesn't change queue priority.
+
+## Monitoring baseline (read 2026-12-08, last 28 days, data through 2026-12-06)
+
+Repeat this exact read at each review. Same window (Last 28 days), Web search, read by hand in
+Performance. Language = URL prefix (`/ar/`, `/de/`, `/es/`, `/fr/`, `/ru/`; EN = no prefix).
+EN is summed from the Pages table; per-language page sums can differ slightly from property totals.
+
+The release went live 2026-12-08 and Search Console data lags ~2 days, so **no new-page
+performance exists in this baseline**. Every number here is existing pages only.
+
+### By language
+
+| Lang | Clicks | Impressions | CTR | Avg pos | Share of clicks |
+|---|---|---|---|---|---|
+| RU | 43 | 2,550 | 1.7% | 28.8 | 70% |
+| EN | 7 | 2,998 | 0.2% | 33.3 | 11% |
+| ES | 5 | 1,319 | 0.4% | 53.2 | 8% |
+| AR | 2 | 1,045 | 0.2% | 34.5 | 3% |
+| DE | 2 | 484 | 0.4% | 37.2 | 3% |
+| FR | 2 | 1,430 | 0.1% | 50.2 | 3% |
+| **All** | **61** | **9,740** | **0.6%** | **37.7** | |
+
+### By device
+
+| Device | Clicks | Impressions | CTR | Avg pos |
+|---|---|---|---|---|
+| Mobile | 45 | 3,170 | 1.4% | 25.0 |
+| Desktop | 16 | 6,532 | 0.2% | 43.9 |
+| Tablet | 0 | 38 | 0% | 18.4 |
+
+### Top countries (28 days)
+
+| Country | Clicks | Impressions | CTR | Avg pos |
+|---|---|---|---|---|
+| Russia | 29 | 1,068 | 2.7% | 26.1 |
+| Belarus | 5 | 124 | 4.0% | 13.1 |
+| Ukraine | 4 | 874 | 0.5% | 41.0 |
+| France | 2 | 888 | 0.2% | 51.6 |
+| Spain | 2 | 613 | 0.3% | 52.3 |
+| Germany | 2 | 502 | 0.4% | 35.6 |
+| UAE | 2 | 225 | 0.9% | 29.0 |
+| Canada | 1 | 307 | 0.3% | 43.3 |
+| United Kingdom | 1 | 287 | 0.3% | 52.5 |
+| Egypt | 1 | 246 | 0.4% | 33.3 |
+
+### Existing pages to watch (28 days)
+
+| Page | Clicks | Impr. | Avg pos | Why |
+|---|---|---|---|---|
+| /ru/meal-planner | 22 | 437 | 9.8 | Best page. Queries at pos 5–10: "составить меню на неделю онлайн для похудения" (5.6), "составить рацион питания на неделю онлайн" (6.6), "планировщик питания" (7.3), "расчет продуктов на неделю онлайн" (9.5) |
+| /ru/ramadan-diet-plan | 0 | 37 | 5.1 | Top 5 already; seasonal |
+| /ru/recipes | 0 | 43 | 7.4 | |
+| /blog/ai-photo-calorie-tracking | 0 | 541 | 10.0 | Page 1, zero clicks: snippet/CTR problem |
+| /blog/calories-in-kunafa | 0 | 58 | 9.2 | |
+| /ar/blog/calories-in-kunafa | 0 | 24 | 7.0 | |
+| /blog/calories-in-gulf-arabic-dishes | 1 | 105 | 8.8 | |
+| /blog/calories-in-hummus | 0 | 48 | 28.0 | "hummus calories" 17.5 (3 mo) |
+| /blog/calories-in-shawarma | 0 | 33 | 27.9 | |
+| /ar/blog/calories-in-shawarma | 0 | 18 | 12.3 | |
+| /blog/ramadan-weight-loss-without-losing-muscle | 0 | 177 | 21.8 | Seasonal; AR edition has no impressions |
+| /ramadan-diet-plan | 0 | 27 | 16.4 | |
+| /de/tools/protein-calculator | 0 | 193 | 49.3 | Demand signal for a DE protein guide |
+| /es/tools/protein-calculator | 0 | 56 | 59.8 | |
+| /tools/protein-calculator | 0 | 89 | 63.7 | |
+| /meal-planner | 0 | 116 | 60.6 | EN edition of the meal planner does not rank like RU |
+
+Daily clicks, Dec 1–6: 6, 6, 8, 7, 1, 2. Too noisy to read alone; compare 28-day windows.
+
+## New-page monitoring list (release #18)
+
+18 URLs: 12 guides + the calculator in 6 languages. "Indexed" means URL Inspection says
+**"URL is on Google"**, not sitemap discovery. "Requested" = indexing requested 2026-12-08.
+
+| URL | Requested | Status 2026-12-08 | 12-22 | 01-05 | 02-08 |
+|---|---|---|---|---|---|
+| /tools/calories-burned-calculator | yes | Indexed | | | |
+| /ar/tools/calories-burned-calculator | no | Discovered – not indexed | | | |
+| /de/tools/calories-burned-calculator | no | Unknown to Google | | | |
+| /es/tools/calories-burned-calculator | no | Discovered – not indexed | | | |
+| /fr/tools/calories-burned-calculator | no | Unknown to Google | | | |
+| /ru/tools/calories-burned-calculator | yes | Indexed | | | |
+| /de/blog/calories-in-hummus | yes | Indexed | | | |
+| /de/blog/calories-in-shawarma | no | Unknown to Google | | | |
+| /de/blog/how-many-calories-to-lose-weight | no | Discovered – not indexed | | | |
+| /es/blog/calories-in-hummus | no | Unknown to Google | | | |
+| /es/blog/calories-in-shawarma | no | Unknown to Google | | | |
+| /es/blog/how-many-calories-to-lose-weight | no | Unknown to Google | | | |
+| /fr/blog/calories-in-hummus | no | Unknown to Google | | | |
+| /fr/blog/calories-in-shawarma | no | Unknown to Google | | | |
+| /fr/blog/how-many-calories-to-lose-weight | yes | Indexed | | | |
+| /ru/blog/calories-in-hummus | no | Discovered – not indexed | | | |
+| /ru/blog/calories-in-shawarma | yes | Indexed | | | |
+| /ru/blog/how-many-calories-to-lose-weight | yes | Indexed | | | |
+
+All 18 return 200 on production (checked 2026-12-08). Indexed: 6/18, and exactly the 6 that
+were requested. None of the 12 unrequested URLs is indexed yet.
+
+For each indexed URL, at 01-05 and 02-08 also record: impressions, clicks, avg position and top
+query (Performance → filter Page "exact URL", last 28 days).
+
+## Monitoring schedule
+
+| Date | Check | Decision it feeds |
+|---|---|---|
+| 2026-12-22 | URL Inspection on the 18 URLs above. 28-day totals. | Request indexing for still-unindexed URLs (≤10/day quota) |
+| 2027-01-05 | First 28-day read covering the release: language table, device table, the 18 URLs, watch pages | Go/no-go on next release; Ramadan refresh scope |
+| 2027-01-15 | Ramadan refresh must be live by here (Ramadan 2027 begins around 8 Feb) | — |
+| 2027-02-08 | Full read: 8 weeks of new-page data; Ramadan pages weekly through the season | Which localizations to extend (protein, kunafa, meal planner, new dishes) |
+| Monthly after | First week of the month, per SEO_MAINTENANCE_GUIDE.md | |
+
+Do not re-request indexing for URLs already requested; it does not change queue priority.
+
+## Next-release plan (draft, gated on the 2027-01-05 read)
+
+No new pages until the first release has data, except to fix a critical indexing or technical problem.
+
+| # | Item | Evidence now | Gate |
+|---|---|---|---|
+| 1 | Ramadan refresh (existing EN/AR/RU pages: dates, title year, internal links) | EN guide 177 impr at 21.8; /ru/ramadan-diet-plan 5.1; season starts ~8 Feb | Fixed deadline 2027-01-15; refresh, not new pages |
+| 2 | Meal planner: one-language pilot (ES suggested) | /ru/meal-planner is the best page (9.8); EN /meal-planner only 60.6, so the format does not carry automatically | Pilot one language; extend only if it gets impressions within 4–6 weeks |
+| 3 | Protein guide DE/ES/FR/RU | DE protein calculator 193 impr (49.3), ES 56; EN guide weak (54.4) | Ship DE first if DE hummus (indexed) shows impressions by 01-05 |
+| 4 | Kunafa guide DE/ES/FR/RU | EN 9.2 and AR 7.0, but only 58 + 24 impr; no evidence of demand in DE/ES/FR/RU | Only after the hummus/shawarma localizations show impressions in that language |
+| 5 | Falafel, mandi, biryani (6 langs) | No Search Console evidence yet (one "سعرات الكبسة" impression) | Check autocomplete per language at planning time; start EN/AR, where dish guides already rank |
