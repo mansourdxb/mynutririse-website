@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { DeviceFrame } from "@/components/ui/DeviceFrame";
+import Image from "next/image";
+import { PhoneMockup } from "@/components/ui/PhoneMockup";
 import { StoreBadges } from "@/components/ui/StoreBadges";
 import { localePath, screenshot, type Locale } from "@/i18n/config";
 import type { Messages } from "@/i18n/messages";
@@ -50,13 +51,17 @@ export function HomeHero({
           </p>
         </div>
 
-        <DeviceFrame
-          src={screenshot(lang, "home-today")}
-          alt={t.screenshotAlt}
-          sizes="(min-width: 1024px) 300px, 240px"
-          eager
-          className="mx-auto w-[240px] lg:w-[300px]"
-        />
+        <PhoneMockup className="mx-auto" frameClassName="w-[240px] lg:w-[300px]">
+          <Image
+            src={screenshot(lang, "home-today")}
+            alt={t.screenshotAlt}
+            fill
+            sizes="(min-width: 1024px) 300px, 240px"
+            loading="eager"
+            fetchPriority="high"
+            className="object-cover"
+          />
+        </PhoneMockup>
       </div>
     </section>
   );

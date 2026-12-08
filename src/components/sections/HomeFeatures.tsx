@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { DeviceFrame } from "@/components/ui/DeviceFrame";
+import Image from "next/image";
+import { PhoneMockup } from "@/components/ui/PhoneMockup";
 import { hasPage } from "@/data/pages";
 import { localePath, screenshot, type Locale } from "@/i18n/config";
 import type { Messages } from "@/i18n/messages";
@@ -37,12 +38,15 @@ export function HomeFeatures({ lang, t }: { lang: Locale; t: Messages["home"]["f
             const item = t.items[key];
             return (
               <li key={key} className="w-[68%] shrink-0 snap-start sm:w-[40%] lg:w-auto">
-                <DeviceFrame
-                  src={screenshot(lang, shot)}
-                  alt={item.alt}
-                  sizes="(min-width: 1024px) 200px, 60vw"
-                  className="mx-auto w-full max-w-[220px]"
-                />
+                <PhoneMockup className="mx-auto w-full max-w-[220px]" frameClassName="w-full">
+                  <Image
+                    src={screenshot(lang, shot)}
+                    alt={item.alt}
+                    fill
+                    sizes="(min-width: 1024px) 200px, 60vw"
+                    className="object-cover"
+                  />
+                </PhoneMockup>
                 <h3 className="mt-5 font-display text-lg font-bold text-ink">{item.title}</h3>
                 <p className="mt-1.5 text-[0.9375rem] leading-relaxed text-ink-2">{item.description}</p>
                 {hasPage(lang, href) && (

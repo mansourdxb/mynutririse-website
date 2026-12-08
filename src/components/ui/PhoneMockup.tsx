@@ -9,9 +9,12 @@ const pct = (v: number, of: number) => `${(v / of) * 100}%`;
 export function PhoneMockup({
   className = "",
   priority = false,
+  frameClassName = "w-[248px] sm:w-[290px]",
   children,
 }: {
   className?: string;
+  /** Width of the device itself; the default is the original mockup size. */
+  frameClassName?: string;
   /** Set when the mockup is above the fold: the frame is then the LCP image. */
   priority?: boolean;
   children: React.ReactNode;
@@ -19,7 +22,7 @@ export function PhoneMockup({
   return (
     <div className={`relative ${className}`}>
       <div
-        className="relative mx-auto w-[248px] drop-shadow-[0_30px_40px_rgb(14_26_21/0.25)] sm:w-[290px] dark:drop-shadow-[0_30px_50px_rgb(0_0_0/0.6)]"
+        className={`relative mx-auto rounded-[17%/8.3%] shadow-[0_30px_60px_-28px_rgb(14_26_21/0.4)] dark:shadow-[0_30px_60px_-24px_rgb(0_0_0/0.8)] ${frameClassName}`}
         style={{ aspectRatio: `${FRAME.w} / ${FRAME.h}` }}
       >
         {/* Device frame (its screen area is opaque black) */}
