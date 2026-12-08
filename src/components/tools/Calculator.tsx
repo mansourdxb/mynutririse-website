@@ -4,6 +4,7 @@ import { getMessages } from "@/i18n/messages";
 import { BmiCalculator } from "./BmiCalculator";
 import { BmrCalculator } from "./BmrCalculator";
 import { BodyFatCalculator } from "./BodyFatCalculator";
+import { BurnedCalculator } from "./BurnedCalculator";
 import { CalorieCalculator } from "./CalorieCalculator";
 import { DeficitCalculator } from "./DeficitCalculator";
 import { IdealWeightCalculator } from "./IdealWeightCalculator";
@@ -42,5 +43,7 @@ export function Calculator({ toolKey, lang }: { toolKey: ToolKey; lang: Locale }
       );
     case "bodyFat":
       return <BodyFatCalculator lang={lang} t={tools.bodyFat.calc} s={s} />;
+    case "burned":
+      return <BurnedCalculator lang={lang} t={tools.burned.calc} s={s} />;
   }
 }
