@@ -24,7 +24,8 @@ const linkClass =
  */
 export function HomeFeatures({ lang, t }: { lang: Locale; t: Messages["home"]["features"] }) {
   return (
-    <section className="section-y">
+    // Follows the Explore strip, so it needs less top space than a standalone section.
+    <section className="pt-12 pb-[clamp(4.5rem,2.75rem+7vw,8.5rem)] md:pt-16">
       <div className="container-page">
         <div className="max-w-2xl">
           <p className="eyebrow mb-3">{t.eyebrow}</p>
