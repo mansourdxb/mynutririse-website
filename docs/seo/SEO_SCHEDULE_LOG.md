@@ -1,28 +1,24 @@
 # SEO schedule execution log
 
-Source of truth for the scheduled SEO tasks (see `SEO_SCHEDULE_RUNBOOK.md`). Every run reads this first
-and updates its own row. Statuses: `pending`, `running`, `completed`, `missed`, `failed`, `blocked`,
-`skipped`. "Timing" is `on time` or `recovered`. Times are GST (Asia/Dubai).
+Source of truth for the scheduled SEO sprint checkpoints (see `SEO_SCHEDULE_RUNBOOK.md`). Every run reads
+this first and updates its own row. Statuses: `pending`, `running`, `completed`, `missed`, `failed`,
+`blocked`, `skipped`. "Timing" is `on time` or `recovered`. Times are GST (Asia/Dubai).
 
-## Status
+## Status (10-day sprint, 2026-12-09 → 2026-12-18)
 
-| Run ID | Scheduled | Started | Completed | Status | Timing | PR / commits | Deploy |
-|---|---|---|---|---|---|---|---|
-| SEO-T1-2026-12-22-indexing | 2026-12-22 09:00 | | | pending | | | not applicable |
-| SEO-T2-2026-12-28-ramadan-prep | 2026-12-28 09:00 | | | pending | | | needs approval |
-| SEO-T3-2027-01-05-release-review | 2027-01-05 09:00 | | | pending | | | not applicable |
-| SEO-T4-2027-01-15-ramadan-publication | 2027-01-15 09:00 | | | pending | | | not applicable |
-| SEO-T5-monthly-2027-01 | 2027-01-08 09:00 | | | pending (guard: skip) | | | not applicable |
-| SEO-T5-monthly-2027-02 | 2027-02-08 09:00 | | | pending | | | not applicable |
-
-Add a `SEO-T5-monthly-YYYY-MM` row each month.
+| Checkpoint | Days | Scheduled | Started | Completed | Status | Timing | PR / commits | Deploy |
+|---|---|---|---|---|---|---|---|---|
+| SPRINT-C1-2026-12-09-start | D1–D3 | 2026-12-09 09:00 | | | pending | | | not deployed |
+| SPRINT-C2-2026-12-12-indexing | D4–D6 | 2026-12-12 09:00 | | | pending | | | not deployed |
+| SPRINT-C3-2026-12-16-content | D7–D9 | 2026-12-16 09:00 | | | pending | | | not deployed |
+| SPRINT-C4-2026-12-18-final | D10 | 2026-12-18 09:00 | | | pending | | | not deployed |
 
 ## Run details
 
-One section per run, newest last. Each section has:
-- Work performed
+One section per checkpoint, newest last. Each section has:
+- Work performed, per day (D1–D10), with the evidence used
 - Files changed
-- Tests
+- Tests and verification
 - Indexing requests made (URLs)
 - Remaining blockers
 
@@ -30,5 +26,6 @@ One section per run, newest last. Each section has:
 
 | Date | Event |
 |---|---|
-| 2026-12-08 | Runbook, log and setup file created (branch `docs/seo-schedule`). Desktop scheduled tasks are created from `docs/seo/schedule/SETUP.md` in a Claude Desktop Code session. |
-| 2026-12-08 | Five Desktop scheduled tasks created and verified (folder `/Users/mansour/Dev/mynutririse-website`, permission mode `auto`, Chrome allowed, all enabled, Mac timezone Asia/Dubai). Task IDs: `mnr-seo-t1-indexing-review` (one-time 2026-12-22 09:00), `mnr-seo-t2-ramadan-prep` (one-time 2026-12-28 09:00), `mnr-seo-t3-release-review` (one-time 2027-01-05 09:00), `mnr-seo-t4-ramadan-publication` (one-time 2027-01-15 09:00), `mnr-seo-t5-monthly-review` (cron `0 9 8 * *`, first fire 2027-01-08, skipped by the runbook guard until 2027-02-08). No task was run at setup. |
+| 2026-12-08 | Runbook, log and setup file created (PR #20, merged 704c5da) for a long-term schedule (Dec 22 → monthly from Feb 2027). |
+| 2026-12-08 | Five Desktop tasks created for that schedule: `mnr-seo-t1-indexing-review`, `mnr-seo-t2-ramadan-prep`, `mnr-seo-t3-release-review`, `mnr-seo-t4-ramadan-publication`, `mnr-seo-t5-monthly-review`. None ran. |
+| 2026-12-08 | Long-term schedule cancelled by the owner and replaced by the 10-day sprint (2026-12-09 → 2026-12-18). Runbook, setup, log and tracker rewritten on branch `docs/seo-10-day-sprint`. |
