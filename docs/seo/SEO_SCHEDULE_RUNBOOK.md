@@ -66,6 +66,10 @@ T5's run ID includes the month, for example `SEO-T5-monthly-2027-02`. It is one 
   updating SEO docs, drafting content, tests and builds, branches, commits, PRs for review.
 - Preserve all six languages and existing URLs. No low-value mass content. Follow Google's spam policies.
   Don't claim success until verified.
+- Search Console access: the owner has authorised Search Console use in Chrome for these tasks. If Google
+  shows an account chooser, pick the already signed-in owner account. Never type a password, verification code
+  or recovery detail. If Google asks for one, stop the Search Console steps, record
+  `blocked: Search Console sign-in needs the owner`, and finish the other checks.
 - Search Console indexing requests: about 10 per day; never re-request a URL the log or tracker shows was
   already requested or is indexed.
 
