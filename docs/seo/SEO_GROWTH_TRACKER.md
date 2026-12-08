@@ -125,4 +125,13 @@ not recorded: no free, credible per-keyword volume source was available, and non
 | 2026-12-01 | CTR titles/descriptions on 7 ranking pages; weeks 2–3 content | see commits 958eea3, d27322a | — |
 | 2026-12-03 | Brand alias fix | site-wide | #12 |
 | 2026-12-08 | Homepage explore strip, hero CLS fix | / (6 langs) | #13–#15 |
-| 2026-12-08 | International growth release: 12 new localized articles (DE/ES/FR/RU editions of hummus, shawarma, calories-to-lose-weight) and a new calories-burned calculator in 6 languages | see SEO_CONTENT_INVENTORY.md | see below |
+| 2026-12-08 | International growth release: 12 new localized articles (DE/ES/FR/RU editions of hummus, shawarma, calories-to-lose-weight) and a new calories-burned calculator in 6 languages | see SEO_CONTENT_INVENTORY.md | #18 (merge 499f6ab), Worker version e276beda-766c-491b-b957-150d5dcf976d |
+
+## Search Console actions log
+
+| Date | Action |
+|---|---|
+| 2026-12-08 | Resubmitted `sitemap.xml`. Google read it the same day: 225 discovered URLs, up from 207. |
+| 2026-12-08 | Requested indexing for 6 URLs: `/tools/calories-burned-calculator`, `/ru/tools/calories-burned-calculator`, `/ru/blog/calories-in-shawarma`, `/ru/blog/how-many-calories-to-lose-weight`, `/de/blog/calories-in-hummus`, `/fr/blog/how-many-calories-to-lose-weight`. |
+
+Check these URLs in URL Inspection around 2026-12-22. Don't re-request them; resubmitting doesn't change queue priority.
