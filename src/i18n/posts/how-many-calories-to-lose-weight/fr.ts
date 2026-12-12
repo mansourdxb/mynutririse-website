@@ -35,7 +35,7 @@ export default (f: Facts): PostContent => ({
     },
     {
       type: "p",
-      text: "Inutile de faire le calcul à la main : le <tdee>calculateur de DEJ</tdee> affiche vos besoins d’entretien pour chaque niveau d’activité, et le <calorie>calculateur de calories</calorie> propose aussi des objectifs pour perdre, maintenir ou prendre du poids.",
+      text: "Inutile de faire le calcul à la main : le <tdee>calculateur de DEJ</tdee> affiche vos besoins d’entretien pour chaque niveau d’activité, et le <calorie>calculateur de calories</calorie> propose aussi des objectifs pour perdre, maintenir ou prendre du poids. Pour estimer ce que vous dépensez en marchant ou en faisant du sport, utilisez le <burned>calcul des calories brûlées</burned>.",
     },
     { type: "h2", text: "Étape 2 : choisir votre déficit calorique" },
     {

@@ -19,6 +19,7 @@ swing a lot.
 | 2026-12-08 | Last 7 days | 32 | 4,230 | 0.8% | 27.5 | 188 | |
 | 2026-12-08 | Last 28 days | 61 | 9,740 | 0.6% | 37.7 | 188 | |
 | 2026-12-08 | Last 3 months | 79 | 13,600 | 0.6% | 42.9 | 188 | Data starts early Oct 2026 |
+| 2026-12-09 | Last 28 days | 61 | 9,740 | 0.6% | 37.7 | not read | Sprint C1. Data still ends 2026-12-06 (window 2026-11-09 → 2026-12-06), so identical to the 12-08 read: no movement measurable yet |
 
 12-month comparison is not possible yet: the property has data from early October 2026 only.
 
@@ -80,6 +81,18 @@ pages 5–7.
 | /fr/tools/calorie-calculator | 0 | 100 | 9.5 | |
 | /blog/calories-in-kunafa | 0 | 58 | 9.2 | |
 
+## Sprint priorities (C1, 2026-12-09)
+
+Ranked by evidence. Search Console, Web, last 28 days = 2026-11-09 → 2026-12-06 (no newer data on 12-09).
+
+| # | Priority | Evidence | Sprint step |
+|---|---|---|---|
+| 1 | `/ru/meal-planner`: answer the weekly-menu queries better | Best page: 22 clicks, 437 impr, pos 9.8, CTR 5%. Menu queries at pos 5–10: "составить меню на неделю онлайн для похудения" 5.6, "составить рацион питания на неделю онлайн" 6.6, "планировщик питания" 7.3, "рассчитать рацион на неделю" 7.7 (1 click), "расчет продуктов на неделю онлайн" 9.5. Queries containing "меню": 24 impr at 13.7, all on this page | C2 D5 page candidate |
+| 2 | EN Ramadan guide `/blog/ramadan-weight-loss-without-losing-muscle` | 150 impr from "ramadan" queries at 24.2, 0 clicks; question queries at 13–19 ("can you lose weight during ramadan" 13.3, "how to maintain weight during ramadan" 15.2, "best way to lose weight in ramadan" 18.6). Season starts ~8 Feb. Title already rewritten 2026-12-01 | C2 D5 alternative / C3 D8 (content, not title) |
+| 3 | `/blog/ai-photo-calorie-tracking` CTR | 541 impr, pos 10.0, 0 clicks. Only ~29 of the 541 impressions show a query (photo calorie counter 25.1, photo calorie tracker 8.0, food calorie estimator from photo 6.7, ai food photo calorie estimator 9.0). Title/description were rewritten 2026-12-01 (958eea3); ≤5 days of post-change data exist, so not rewritten again | Re-read in C4; judge the 12-01 title only with ≥4 weeks of data |
+| 4 | `/ar/tools/calorie-calculator` CTR | 130 impr, pos 10.6, 0 clicks; queries use "حساب السعرات الحرارية … لإنقاص/لخسارة الوزن", "حاسبة السعرات اليومية" | Done in C1 D3 (metadata) |
+| 5 | Metadata length defects on 4 pages | `verify-seo.mjs` on 12-09: `/ru/recipes` title 64, `/blog/ramadan-weight-loss-without-losing-muscle` title 65, `/blog/calories-in-gulf-arabic-dishes` title 68, `/ru/meal-planner` description 162 (limits 60 / 160). Pre-existing on `main` | C3 D9 (or with D5 if the page is chosen) |
+
 ## Priority keywords
 
 "Pos" is average position over the stated window. "—" means no impressions yet. Volumes are
@@ -119,6 +132,92 @@ not recorded: no free, credible per-keyword volume source was available, and non
 | калорийность шаурмы | RU | /ru/blog/calories-in-shawarma (new) | — | — | 2026-12-18 (C4) |
 | сколько калорий нужно чтобы похудеть | RU | /ru/blog/how-many-calories-to-lose-weight (new) | — | — | 2026-12-18 (C4) |
 
+### Sprint shortlist (C1 D2, 2026-12-09)
+
+Positions 5–20, last 28 days (2026-11-09 → 2026-12-06), Web. Page = the URL Search Console shows for the query
+(Pages tab with the query filter).
+
+| Query | Lang | Page | Pos | Impr. | Realistic? |
+|---|---|---|---|---|---|
+| составить меню на неделю онлайн для похудения | RU | /ru/meal-planner | 5.6 | 5 | Yes: page ranks, intent is a weekly menu planner |
+| составить рацион питания на неделю онлайн | RU | /ru/meal-planner | 6.6 | 5 | Yes |
+| рассчитать рацион на неделю | RU | /ru/meal-planner | 7.7 | 3 (1 click) | Yes |
+| планировщик питания | RU | /ru/meal-planner | 7.3 | 3 | Yes |
+| can you lose weight during ramadan | EN | /blog/ramadan-weight-loss-without-losing-muscle | 13.3 | 6 | Yes: guide answers it; seasonal |
+| how to maintain weight during ramadan | EN | /blog/ramadan-weight-loss-without-losing-muscle | 15.2 | 9 | Yes, if the guide covers maintenance explicitly |
+| best way to lose weight in ramadan | EN | /blog/ramadan-weight-loss-without-losing-muscle | 18.6 | 10 | Yes |
+| metabolismo basal | ES | /es/tools/bmr-calculator | 11.8 | 15 | Yes: tool + definition already on page (title changed 12-01) |
+| hummus calories | EN | /blog/calories-in-hummus | 17.5 | 22 | Yes: exact-match guide |
+| kunafa calories | EN | /blog/calories-in-kunafa | 14.1 | 8 | Yes, low impressions (title set 12-01) |
+
+Not shortlisted: `poids santé` (FR, 17.3, 10 impr) goes to
+`/fr/tools/ideal-weight-calculator`, whose other queries rank at ~52, so the page is not competitive yet;
+"их вес" (RU, 15.1) is ambiguous; "халяльные блюда" (RU, 5.0, 5) and "ingerdientes halal" (ES, 7.2, 6)
+page not checked this run. DE: no query at positions 5–20 with ≥3 impressions. AR: only
+"اختبار السمنة" (7.2, 4) and "حساب سعرات العرب" (7.0, 3, `/ar/arabic-calorie-counter`).
+
+**Cannibalization check.** RU queries containing "дефицит": `/ru/tools/calorie-deficit-calculator` 157 impr at
+55.2 and `/ru/tools/calorie-calculator` 56 impr at 52.0. This differs from the intent split in
+`KEYWORD_MAP.md` (calorie calculator owns generic deficit queries; in EN it does: 219 impr vs 5). Both RU
+pages rank ~50+, so no change now; revisit if either reaches the top 20. No two-URL overlap found in the
+shortlist above.
+
+### Metadata changes (C1 D3, 2026-12-09)
+
+| Page | Old | New | Evidence |
+|---|---|---|---|
+| /ar/tools/calorie-calculator | T: حاسبة السعرات الحرارية لإنقاص الوزن (مجانية) · D: حاسبة سعرات مجانية لإنقاص الوزن: اعرف سعرات الثبات لديك وهدفاً يومياً آمناً للسعرات وفق معادلة ميفلين-سانت جيور. احسب هدفك اليومي الآن. | T (57): حساب السعرات الحرارية اليومية لإنقاص الوزن – حاسبة مجانية · D (146): احسب السعرات الحرارية التي يحتاجها جسمك يومياً لإنقاص الوزن أو تثبيته أو بناء العضلات، وفق معادلة ميفلين-سانت جيور. حاسبة سعرات مجانية ودون تسجيل. | 130 impr, pos 10.6, 0 clicks (28 d to 12-06). Queries: حساب السعرات الحرارية للجسم لإنقاص الوزن (14.0), حساب السعرات الحرارية لخسارة الوزن (4.0), حاسبة السعرات اليومية (3.0) |
+
+Considered and not changed (D3 allows up to 5):
+- `/blog/ai-photo-calorie-tracking`, `/blog/calories-in-gulf-arabic-dishes`, `/ar/arabic-calorie-counter`,
+  `/blog/ramadan-weight-loss-without-losing-muscle`, RU/ES BMR calculators: titles rewritten 2026-12-01
+  (958eea3); the 28-day window has at most 5 days after that change, so there is no evidence against
+  the new titles yet.
+- `/blog/calories-in-kunafa` (58 impr, 9.2): title set 2026-12-01 (a4ff99d) and already contains
+  "kunafa calories" wording.
+- `/fr/tools/calorie-calculator` (76 impr, 8.9, 0 clicks): no query rows (all anonymised), so no
+  query wording to match. Re-check in C4.
+- `/de/tools/calorie-deficit-calculator` (150 impr, 14.0): visible queries rank 34–96; page average
+  comes from anonymised queries. Not a CTR problem we can target.
+
+### D5 page improvement (C2, 2026-12-12)
+
+**Page:** `/ru/meal-planner`. **Why:** sprint priority 1; best page on the site and the only one with a
+cluster of queries at positions 3–10. `/blog/ai-photo-calorie-tracking` was not chosen: its title
+changed 2026-12-01, so there is still too little post-change data.
+
+Search Console, Web, page = exact URL, last 28 days = 2026-11-13 → 2026-12-10: 29 clicks, 560 impr,
+CTR 5.2%, pos 9.3 (C1 read to 12-06: 22 / 437 / 9.8 — overlapping windows, not a sprint effect). 34 queries;
+wording that repeats: free ("бесплатно": "составить меню на неделю онлайн бесплатно" 14.5, 1 click;
+"составить план питания бесплатно" 8.0; a conversational "…сервис бесплатный где составляется рацион на
+неделю" 19 impr at 2.9, 0 clicks), weekly menu online ("составить рацион питания на неделю онлайн" 7.2,
+"составить меню на неделю онлайн для похудения" 5.6), groceries ("расчет продуктов на неделю онлайн" 9.5,
+"приложение для расчета продуктов на неделю" 7.0, "рассчитать рацион на неделю" 7.7, 1 click), app
+("рацион на неделю приложение" 4.3).
+
+Changes (RU only: no DE/ES/FR edition of this page exists, EN `/meal-planner` ranks ~60 and AR has no
+query evidence):
+- New section "Как рассчитать продукты на неделю": 5 steps and a worked example; says the Premium prep
+  planner does this automatically.
+- FAQ 1 reworded to the query wording ("Можно ли составить меню на неделю онлайн бесплатно?"), stating
+  exactly what is free (site calculators, templates, first week of guided plans) and what is Premium.
+- Meta description rewritten to the query wording: 162 → 153 chars (fixes the C1 length defect).
+  Title unchanged (50 chars, CTR 5.2%).
+
+### D6 internal links (C2, 2026-12-12)
+
+- `/ru/meal-planner` had one in-body link from RU pages (the calories-to-lose-weight guide). Added:
+  `/ru/weight-loss-app` ("меню на неделю", existing sentence) and `/ru/muscle-gain-app` (one new
+  sentence). Now 3.
+- Release-#18 check on the built site (in-body links inside `<main>`, nav/footer/aside excluded): all
+  12 guides have in-body links from their language edition (blog index, sibling guide, tool pages).
+  The calories-burned calculator in AR/DE/ES/FR/RU had in-body links only from the `/tools` hub, so the
+  calories-to-lose-weight guide now links it in those five languages. EN calculator already linked
+  widely.
+- EN Ramadan guide (priority 2) is already linked from 4 content files; no change.
+- AR sentence added to the guide is short and plain; flag for native review in C3 D7 with the other
+  localization items.
+
 ## Change log
 
 | Date | Change | Pages | PR |
@@ -128,6 +227,9 @@ not recorded: no free, credible per-keyword volume source was available, and non
 | 2026-12-03 | Brand alias fix | site-wide | #12 |
 | 2026-12-08 | Homepage explore strip, hero CLS fix | / (6 langs) | #13–#15 |
 | 2026-12-08 | International growth release: 12 new localized articles (DE/ES/FR/RU editions of hummus, shawarma, calories-to-lose-weight) and a new calories-burned calculator in 6 languages | see SEO_CONTENT_INVENTORY.md | #18 (merge 499f6ab), Worker version e276beda-766c-491b-b957-150d5dcf976d |
+| 2026-12-09 | AR calorie calculator title/description matched to observed queries (sprint C1 D3). On sprint branch, not deployed | /ar/tools/calorie-calculator | sprint PR (seo-sprint/2026-12) |
+| 2026-12-12 | RU meal planner: grocery-calculation section, free-planner FAQ reworded, description 162 → 153 chars (sprint C2 D5). On sprint branch, not deployed | /ru/meal-planner | sprint PR (seo-sprint/2026-12) |
+| 2026-12-12 | Contextual links: RU weight-loss and muscle-gain pages → meal planner; calories-to-lose-weight guide → calories-burned calculator (AR/DE/ES/FR/RU) (sprint C2 D6). Not deployed | 7 pages | sprint PR (seo-sprint/2026-12) |
 
 ## Search Console actions log
 
@@ -135,6 +237,7 @@ not recorded: no free, credible per-keyword volume source was available, and non
 |---|---|
 | 2026-12-08 | Resubmitted `sitemap.xml`. Google read it the same day: 225 discovered URLs, up from 207. |
 | 2026-12-08 | Requested indexing for 6 URLs: `/tools/calories-burned-calculator`, `/ru/tools/calories-burned-calculator`, `/ru/blog/calories-in-shawarma`, `/ru/blog/how-many-calories-to-lose-weight`, `/de/blog/calories-in-hummus`, `/fr/blog/how-many-calories-to-lose-weight`. |
+| 2026-12-12 | URL Inspection of the 12 release-#18 URLs not indexed on 12-08: all 12 "URL is on Google". No indexing requests made (none needed). Overview card on 12-12: 198 indexed, 34 not indexed (was 188 / 29 on 12-08; the not-indexed list was not opened this run). |
 
 Check these URLs in URL Inspection on 2026-12-12 (sprint C2). Don't re-request them; resubmitting doesn't change queue priority.
 
@@ -212,27 +315,32 @@ Daily clicks, Dec 1–6: 6, 6, 8, 7, 1, 2. Too noisy to read alone; compare 28-d
 
 | URL | Requested | Status 2026-12-08 | 12-12 | 12-18 |
 |---|---|---|---|---|
-| /tools/calories-burned-calculator | yes | Indexed | | |
-| /ar/tools/calories-burned-calculator | no | Discovered – not indexed | | |
-| /de/tools/calories-burned-calculator | no | Unknown to Google | | |
-| /es/tools/calories-burned-calculator | no | Discovered – not indexed | | |
-| /fr/tools/calories-burned-calculator | no | Unknown to Google | | |
-| /ru/tools/calories-burned-calculator | yes | Indexed | | |
-| /de/blog/calories-in-hummus | yes | Indexed | | |
-| /de/blog/calories-in-shawarma | no | Unknown to Google | | |
-| /de/blog/how-many-calories-to-lose-weight | no | Discovered – not indexed | | |
-| /es/blog/calories-in-hummus | no | Unknown to Google | | |
-| /es/blog/calories-in-shawarma | no | Unknown to Google | | |
-| /es/blog/how-many-calories-to-lose-weight | no | Unknown to Google | | |
-| /fr/blog/calories-in-hummus | no | Unknown to Google | | |
-| /fr/blog/calories-in-shawarma | no | Unknown to Google | | |
-| /fr/blog/how-many-calories-to-lose-weight | yes | Indexed | | |
-| /ru/blog/calories-in-hummus | no | Discovered – not indexed | | |
-| /ru/blog/calories-in-shawarma | yes | Indexed | | |
-| /ru/blog/how-many-calories-to-lose-weight | yes | Indexed | | |
+| /tools/calories-burned-calculator | yes | Indexed | Not re-checked (indexed 12-08) | |
+| /ar/tools/calories-burned-calculator | no | Discovered – not indexed | URL is on Google | |
+| /de/tools/calories-burned-calculator | no | Unknown to Google | URL is on Google | |
+| /es/tools/calories-burned-calculator | no | Discovered – not indexed | URL is on Google | |
+| /fr/tools/calories-burned-calculator | no | Unknown to Google | URL is on Google | |
+| /ru/tools/calories-burned-calculator | yes | Indexed | Not re-checked (indexed 12-08) | |
+| /de/blog/calories-in-hummus | yes | Indexed | Not re-checked (indexed 12-08) | |
+| /de/blog/calories-in-shawarma | no | Unknown to Google | URL is on Google | |
+| /de/blog/how-many-calories-to-lose-weight | no | Discovered – not indexed | URL is on Google | |
+| /es/blog/calories-in-hummus | no | Unknown to Google | URL is on Google | |
+| /es/blog/calories-in-shawarma | no | Unknown to Google | URL is on Google | |
+| /es/blog/how-many-calories-to-lose-weight | no | Unknown to Google | URL is on Google | |
+| /fr/blog/calories-in-hummus | no | Unknown to Google | URL is on Google | |
+| /fr/blog/calories-in-shawarma | no | Unknown to Google | URL is on Google | |
+| /fr/blog/how-many-calories-to-lose-weight | yes | Indexed | Not re-checked (indexed 12-08) | |
+| /ru/blog/calories-in-hummus | no | Discovered – not indexed | URL is on Google | |
+| /ru/blog/calories-in-shawarma | yes | Indexed | Not re-checked (indexed 12-08) | |
+| /ru/blog/how-many-calories-to-lose-weight | yes | Indexed | Not re-checked (indexed 12-08) | |
 
 All 18 return 200 on production (checked 2026-12-08). Indexed: 6/18, and exactly the 6 that
 were requested. None of the 12 unrequested URLs is indexed yet.
+
+**2026-12-12 (C2 D4):** URL Inspection on the 12 URLs not indexed on 12-08: all 12 show "URL is on
+Google" / "Page is indexed", without any indexing request. Indexed: 18/18. No indexing requests were
+needed, so none were made and nothing carries over to C3. The 6 URLs indexed on 12-08 were not
+re-inspected (runbook: only URLs whose last status is not "URL is on Google").
 
 For each indexed URL, at 12-18 also record: impressions, clicks, avg position and top
 query (Performance → filter Page "exact URL", last 28 days).
