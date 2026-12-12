@@ -9,7 +9,7 @@ this first and updates its own row. Statuses: `pending`, `running`, `completed`,
 | Checkpoint | Days | Scheduled | Started | Completed | Status | Timing | PR / commits | Deploy |
 |---|---|---|---|---|---|---|---|---|
 | SPRINT-C1-2026-12-09-start | D1–D3 | 2026-12-09 09:00 | 2026-12-09 09:12 | 2026-12-09 09:21 | completed | on time | #23 (draft): 5343247, docs commits | not deployed |
-| SPRINT-C2-2026-12-12-indexing | D4–D6 | 2026-12-12 09:00 | | | pending | | | not deployed |
+| SPRINT-C2-2026-12-12-indexing | D4–D6 | 2026-12-12 09:00 | 2026-12-12 09:30 | 2026-12-12 11:09 | completed | on time | #23 (draft): fe43ba9, 7279ec9, docs commit | not deployed |
 | SPRINT-C3-2026-12-16-content | D7–D9 | 2026-12-16 09:00 | | | pending | | | not deployed |
 | SPRINT-C4-2026-12-18-final | D10 | 2026-12-18 09:00 | | | pending | | | not deployed |
 
@@ -49,6 +49,37 @@ in Chrome (signed in, property `sc-domain:mynutririse.com`).
 - **Indexing requests:** none (C1 has no indexing step).
 - **Blockers / notes:** `npm ci` in the new worktree skipped install scripts (allow-scripts policy). The
   build and wrangler still worked. The 4 metadata-length failures were left for C3 D9.
+- **Deployment:** not deployed. PR #23 is a draft, not merged.
+
+### SPRINT-C2-2026-12-12-indexing (started 2026-12-12 09:30, completed 2026-12-12 11:09, on time)
+
+Startup: C1 `completed`, C2 `pending`, no overdue checkpoint. Worktree `../mnr-seo-sprint` reused (clean,
+up to date). The "running" row could not be committed at start (the tool permission check gave no verdict
+twice), so the row went straight from `pending` to `completed`. `gh pr list` failed once with a network
+reset. Search Console read through Claude in Chrome (signed in, property `sc-domain:mynutririse.com`).
+
+- **D4:** URL Inspection of the 12 release-#18 URLs not indexed on 12-08: all 12 "URL is on Google" /
+  "Page is indexed". 18/18 indexed. No indexing requests needed or made; nothing carries to C3. Overview
+  card: 198 indexed / 34 not indexed (12-08: 188 / 29); the not-indexed list was not opened.
+- **D5:** `/ru/meal-planner` (priority 1). Evidence: page-filtered queries, last 28 days 2026-11-13 →
+  2026-12-10, 29 clicks / 560 impr / pos 9.3; free / weekly-menu-online / grocery-calculation queries at
+  pos 3–10. Added a grocery-calculation section, reworded the free-planner FAQ, rewrote the description
+  (162 → 153 chars). RU only (no other edition with evidence).
+- **D6:** `/ru/weight-loss-app` and `/ru/muscle-gain-app` now link `/ru/meal-planner` in body text (1 → 3
+  in-body RU links). Release-#18 check on the built site: all 12 guides have in-body links in their
+  language; the calories-burned calculator (AR/DE/ES/FR/RU) had them only from `/tools`, so the
+  calories-to-lose-weight guide now links it in those five languages.
+- **Files changed:** `src/i18n/landing/meal-planner/ru.ts`, `src/i18n/landing/weight-loss-app/ru.ts`,
+  `src/i18n/landing/muscle-gain-app/ru.ts`, `src/i18n/posts/how-many-calories-to-lose-weight/{ar,de,es,fr,ru}.ts`,
+  `docs/seo/SEO_GROWTH_TRACKER.md`, `docs/seo/SEO_SCHEDULE_LOG.md`.
+- **Tests:** lint ✅, `tsc --noEmit` ✅ (after build), `npm test` 56/56 ✅, `build:cloudflare` ✅,
+  `verify-seo.mjs --base http://localhost:8788` (wrangler dev): 225 sitemap URLs, 226 internal links all 200;
+  3 failures, all pre-existing title lengths (`/ru/recipes` 64, Ramadan guide 65, Gulf-dishes guide 68) left
+  for C3 D9; the `/ru/meal-planner` description failure is fixed. Mobile 390 px: `/ru/meal-planner` new
+  section renders, no horizontal overflow; `/ar/blog/how-many-calories-to-lose-weight` `dir="rtl"`, no overflow.
+- **Indexing requests:** none (all 18 already indexed).
+- **Blockers / notes:** the new AR sentence (calories-burned link) should get a native check in C3 D7.
+  Effects not measurable: changes are not deployed.
 - **Deployment:** not deployed. PR #23 is a draft, not merged.
 
 ## Setup record
