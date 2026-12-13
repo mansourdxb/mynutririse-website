@@ -272,5 +272,5 @@ Window 2026-11-13 → 2026-12-10. All 34 visible queries (99 impr, 2 clicks) lan
 which has 29 clicks / 560 impr / 5.2% / pos 9.3 in total; 27 of its clicks come from anonymised queries.
 Main finding: the "онлайн / бесплатно / сервис / калькулятор" queries (58 impr) want an in-browser tool;
 the page is an app landing page and the weekly plan is Premium, so the gap is intent, not wording.
-Recommendations (not applied): link `/ru/quiz` from the page; reword PR #23's new description so it does
+Recommendations (implemented in draft PR #23 on 2026-12-13, not deployed): link `/ru/quiz` from the page; reword PR #23's new description so it does
 not imply an online weekly-menu tool. Full report: `docs/seo/GSC_INVESTIGATION_2026-12-13.md`.

@@ -118,7 +118,10 @@ impressions in the window. `/ru/quiz`: 0 / 12, pos 21.6. DE/ES/FR have no meal-p
 | /de/tools/calorie-deficit-calculator | 0 / 183 | 13.5 | Visible queries rank 34–96; the average comes from anonymised queries | Not targetable |
 | FR/ES/AR/EN ideal-weight, EN/RU calorie, RU BMI/body-fat calculators | 0–6 / 434–1,011 each | 23.7–53.7 | Ranked on pages 3–6. Low CTR is position, not wording | No title/description changes; these need ranking work |
 
-## 6. Recommended next steps (none applied)
+## 6. Recommended next steps
+
+Status 2026-12-13: steps 1 and 2 implemented on the sprint branch (draft PR #23, commits fa21b34, 9697159;
+not merged or deployed).
 
 1. Review PR #23 before merging: reword the new `/ru/meal-planner` description so it does not imply an
    in-browser weekly-menu tool (finding 1b).
