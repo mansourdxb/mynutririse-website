@@ -103,8 +103,8 @@ checked here). The App Store link has no campaign token.
 | DE | 2 | 771 | 0.3% | 20 |
 
 Property total in the window: 77 clicks / 13.9K impressions / 0.6% / pos 35.6. `/ru/meal-planner` alone
-has 29 of the 77 clicks. EN `/meal-planner`: 0 clicks / 117 impr / pos 60.6. AR `/ar/meal-planner`
-is under 60 impressions. DE/ES/FR have no meal-planner page.
+has 29 of the 77 clicks. EN `/meal-planner`: 0 clicks / 117 impr / pos 60.6. AR `/ar/meal-planner` has no
+impressions in the window. `/ru/quiz`: 0 / 12, pos 21.6. DE/ES/FR have no meal-planner page.
 
 ## 5. Other existing pages with many impressions and low CTR
 
