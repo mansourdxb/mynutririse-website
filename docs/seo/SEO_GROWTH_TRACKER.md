@@ -202,6 +202,11 @@ query evidence):
 - FAQ 1 reworded to the query wording ("Можно ли составить меню на неделю онлайн бесплатно?"), stating
   exactly what is free (site calculators, templates, first week of guided plans) and what is Premium.
 - Meta description rewritten to the query wording: 162 → 153 chars (fixes the C1 length defect).
+- 2026-12-13 follow-up (owner-approved, from the Search Console investigation in PR #24): description
+  reworded again (154 chars) so it no longer implies an in-browser weekly-menu tool: the weekly menu and
+  shopping list are in the app with Premium; the free online part is the quiz. Intro now says "приложение
+  для планирования питания". FAQ 1 states there is no menu builder on the site. New callout under the
+  store buttons links `/ru/quiz` (free, 4 questions, no sign-up, daily kcal and БЖУ). Title unchanged.
   Title unchanged (50 chars, CTR 5.2%).
 
 ### D6 internal links (C2, 2026-12-12)
