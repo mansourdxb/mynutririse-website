@@ -265,3 +265,12 @@ No new pages until the first release has data, except to fix a critical indexing
 | 3 | Protein guide DE/ES/FR/RU | DE protein calculator 193 impr (49.3), ES 56; EN guide weak (54.4) | Ship DE first if DE hummus (indexed) shows impressions by the 12-18 read |
 | 4 | Kunafa guide DE/ES/FR/RU | EN 9.2 and AR 7.0, but only 58 + 24 impr; no evidence of demand in DE/ES/FR/RU | Only after the hummus/shawarma localizations show impressions in that language |
 | 5 | Falafel, mandi, biryani (6 langs) | No Search Console evidence yet (one "سعرات الكبسة" impression) | Check autocomplete per language at planning time; start EN/AR, where dish guides already rank |
+
+## Search Console investigation, RU weekly meal-planning queries (2026-12-13)
+
+Window 2026-11-13 → 2026-12-10. All 34 visible queries (99 impr, 2 clicks) land on `/ru/meal-planner`,
+which has 29 clicks / 560 impr / 5.2% / pos 9.3 in total; 27 of its clicks come from anonymised queries.
+Main finding: the "онлайн / бесплатно / сервис / калькулятор" queries (58 impr) want an in-browser tool;
+the page is an app landing page and the weekly plan is Premium, so the gap is intent, not wording.
+Recommendations (not applied): link `/ru/quiz` from the page; reword PR #23's new description so it does
+not imply an online weekly-menu tool. Full report: `docs/seo/GSC_INVESTIGATION_2026-12-13.md`.
