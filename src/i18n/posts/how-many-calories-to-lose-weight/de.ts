@@ -35,7 +35,7 @@ export default (f: Facts): PostContent => ({
     },
     {
       type: "p",
-      text: "Von Hand rechnen musst du das nicht: Der <tdee>TDEE-Rechner</tdee> zeigt dir deinen Erhaltungsbedarf für jedes Aktivitätslevel, und der <calorie>Kalorienrechner</calorie> schlägt dir zusätzlich Ziele zum Abnehmen, Halten und Zunehmen vor.",
+      text: "Von Hand rechnen musst du das nicht: Der <tdee>TDEE-Rechner</tdee> zeigt dir deinen Erhaltungsbedarf für jedes Aktivitätslevel, und der <calorie>Kalorienrechner</calorie> schlägt dir zusätzlich Ziele zum Abnehmen, Halten und Zunehmen vor. Wie viel du zusätzlich beim Gehen oder beim Sport verbrennst, schätzt der <burned>Kalorienverbrauch-Rechner</burned>.",
     },
     { type: "h2", text: "Schritt 2: Kaloriendefizit wählen" },
     {

@@ -72,6 +72,20 @@ export function LandingPage({ lang, config }: { lang: Locale; config: LandingCon
         <h1 className="mt-6 text-center text-h1 text-ink">{t.title}</h1>
         <p className="mx-auto mt-5 max-w-2xl text-center text-lead text-ink-3">{richText(lang, t.intro)}</p>
         <StoreButtons lang={lang} t={common.store} reassurance className="mt-8" placement="landing" />
+        {t.quiz && (
+          <div className="card mx-auto mt-8 max-w-xl p-5 text-center">
+            <p className="text-sm leading-6 text-ink-2">{t.quiz.text}</p>
+            <Link
+              href={localePath(lang, "/quiz")}
+              className="mt-3 inline-flex items-center gap-1.5 rounded-sm font-semibold text-accent-strong underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-canvas"
+            >
+              {t.quiz.link}
+              <span aria-hidden="true" className="rtl:-scale-x-100">
+                →
+              </span>
+            </Link>
+          </div>
+        )}
       </div>
 
       <div className="mx-auto mt-12 grid max-w-4xl grid-cols-1 gap-8 px-6 sm:grid-cols-3">

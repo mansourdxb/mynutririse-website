@@ -35,7 +35,7 @@ export default (f: Facts): PostContent => ({
     },
     {
       type: "p",
-      text: "No hace falta que lo calcules a mano: la <tdee>calculadora de TDEE</tdee> te muestra tu mantenimiento para cada nivel de actividad, y la <calorie>calculadora de calorías</calorie> te sugiere además objetivos para perder, mantener y ganar peso.",
+      text: "No hace falta que lo calcules a mano: la <tdee>calculadora de TDEE</tdee> te muestra tu mantenimiento para cada nivel de actividad, y la <calorie>calculadora de calorías</calorie> te sugiere además objetivos para perder, mantener y ganar peso. Para saber cuánto gastas al caminar o entrenar, usa la <burned>calculadora de calorías quemadas</burned>.",
     },
     { type: "h2", text: "Paso 2: elige tu déficit calórico" },
     {
