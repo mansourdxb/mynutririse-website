@@ -10,7 +10,7 @@ this first and updates its own row. Statuses: `pending`, `running`, `completed`,
 |---|---|---|---|---|---|---|---|---|
 | SPRINT-C1-2026-12-09-start | D1–D3 | 2026-12-09 09:00 | 2026-12-09 09:12 | 2026-12-09 09:21 | completed | on time | #23 (draft): 5343247, docs commits | not deployed |
 | SPRINT-C2-2026-12-12-indexing | D4–D6 | 2026-12-12 09:00 | 2026-12-12 09:30 | 2026-12-12 11:09 | completed | on time | #23 (draft): fe43ba9, 7279ec9, docs commit | not deployed |
-| SPRINT-C3-2026-12-16-content | D7–D9 | 2026-12-16 09:00 | 2026-12-16 09:17 | | running | on time | | not deployed |
+| SPRINT-C3-2026-12-16-content | D7–D9 | 2026-12-16 09:00 | 2026-12-16 09:17 | 2026-12-16 16:44 | completed | on time | no open PR (#23 merged 12-13): 9e38bd1, ae68079, docs commits | not deployed |
 | SPRINT-C4-2026-12-18-final | D10 | 2026-12-18 09:00 | | | pending | | | not deployed |
 
 ## Run details
@@ -81,6 +81,34 @@ reset. Search Console read through Claude in Chrome (signed in, property `sc-dom
 - **Blockers / notes:** the new AR sentence (calories-burned link) should get a native check in C3 D7.
   Effects not measurable: changes are not deployed.
 - **Deployment:** not deployed. PR #23 is a draft, not merged.
+
+### SPRINT-C3-2026-12-16-content (started 2026-12-16 09:17, completed 2026-12-16 16:44, on time)
+
+Startup: C1 and C2 `completed`, C3 `pending`, no overdue checkpoint. Worktree `../mnr-seo-sprint` reused
+(clean, at `origin/seo-sprint/2026-12`; `git pull` failed once with a network reset, the earlier
+`git fetch` had succeeded). **PR #23 was merged into `main` by the owner on 2026-12-13** (ece96ec), so
+there is no open sprint PR to update. Per the runbook no second PR was opened: C3 commits are pushed to
+`seo-sprint/2026-12` only and need the owner's decision (new PR into `main`, or wait for C4). Long run time
+is mostly slow shell/build steps. No Search Console read in C3 (not needed: no indexing leftovers).
+
+- **Step 0:** no indexing leftovers (C2: 18/18 indexed). No requests.
+- **D7:** localization review of the priority pages and the D5 page on the built site (hreflang sets,
+  canonicals, `lang`/`dir`, wrong-language links, untranslated strings, metadata). No defect found;
+  nothing changed. Native-speaker items listed in the tracker (AR C2 sentence, RU titles/copy).
+- **D8:** EN Ramadan guide (priority 2): FAQ worded to the observed question queries ("can you lose
+  weight during ramadan" 13.3, "best way to lose weight in ramadan" 18.6; C1 window to 12-06). One FAQ
+  reworded, one added from the guide's existing rules. Commit 9e38bd1.
+- **D9:** fixed the three title-length failures open since C1 (`/ru/recipes` 64 → 51, Ramadan guide
+  65 → 58, Gulf-dishes guide 68 → 58), commit ae68079. Full verification passed (below).
+- **Files changed:** `src/i18n/posts/ramadan-weight-loss-without-losing-muscle/en.ts`,
+  `src/i18n/posts/calories-in-gulf-arabic-dishes/en.ts`, `src/i18n/messages/ru/recipes.ts`,
+  `docs/seo/SEO_GROWTH_TRACKER.md`, `docs/seo/SEO_SCHEDULE_LOG.md`.
+- **Tests:** lint ✅, `tsc --noEmit` ✅, `npm test` 56/56 ✅, `build:cloudflare` ✅,
+  `verify-seo.mjs --base http://localhost:8788` (wrangler dev): 225 sitemap URLs 0 failing, 226 internal
+  links all 200. Mobile 390 px: Ramadan guide FAQ renders, no overflow.
+- **Indexing requests:** none.
+- **Blockers / notes:** no open PR for the C3 commits (see startup). Effects not measurable: not deployed.
+- **Deployment:** not deployed.
 
 ## Setup record
 
