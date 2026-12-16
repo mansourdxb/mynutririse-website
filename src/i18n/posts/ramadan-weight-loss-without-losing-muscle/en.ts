@@ -96,10 +96,15 @@ export default (f: Facts): PostContent => ({
       text: `MyNutriRise includes a Ramadan fasting schedule among ${f.FASTING_PLAN_COUNT} fasting plans, logs iftar dishes from a photo and shows your protein for the day across all three eating moments. It is fully available in Arabic. See the <weightloss>weight loss app</weightloss> page for how it works.`,
     },
     { type: "h2", text: "Frequently asked questions" },
-    { type: "h3", text: "Do you lose weight during Ramadan?" },
+    { type: "h3", text: "Can you lose weight during Ramadan?" },
     {
       type: "p",
-      text: "Usually a little. The reviews cited below found small reductions in weight and fat mass in healthy adults, larger in people with overweight or obesity, and found that most of the weight came back within a few weeks after Ramadan. Part of what is lost can be muscle, which is why protein and training matter.",
+      text: "Yes, but usually only a little. The reviews cited below found small reductions in weight and fat mass in healthy adults, larger in people with overweight or obesity, and found that most of the weight came back within a few weeks after Ramadan. Part of what is lost can be muscle, which is why protein and training matter.",
+    },
+    { type: "h3", text: "What is the best way to lose weight in Ramadan?" },
+    {
+      type: "p",
+      text: "Combine the four rules above: eat about 300–500 kcal below your maintenance calories across iftar, the evening and suhoor; split enough protein over those three eating moments; keep two or three strength sessions a week; and protect water and sleep. Then keep the same habits after Eid, because weight lost during Ramadan often returns when old routines come back.",
     },
     { type: "h3", text: "How can I lose weight fast in Ramadan?" },
     {
