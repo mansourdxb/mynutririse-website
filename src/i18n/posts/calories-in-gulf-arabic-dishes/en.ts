@@ -14,7 +14,7 @@ const head = ["Dish", "Serving", "kcal (approx.)", "Protein", "Carbs", "Fat"];
 
 export default (f: Facts): PostContent => ({
   title: "Calories in popular Gulf and Arabic dishes",
-  metaTitle: "Calories in Machboos, Harees, Shawarma & Arabic Dishes",
+  metaTitle: "Calories in Machboos, Harees & Arabic Dishes",
   description:
     "Approximate calories and macros per serving for machboos, harees, shawarma, knafeh, luqaimat, koshari and more Arabic dishes, with the source of each number.",
   breadcrumb: "Calories in Arabic dishes",

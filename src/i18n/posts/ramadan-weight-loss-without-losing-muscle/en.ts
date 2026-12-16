@@ -5,7 +5,7 @@ import type { PostContent } from "../types";
 // such as <ramadan>…</ramadan> are listed in LINK_TAGS there.
 export default (f: Facts): PostContent => ({
   title: "Losing weight during Ramadan without losing muscle",
-  metaTitle: "How to Lose Weight in Ramadan Without Losing Muscle",
+  metaTitle: "Lose Weight in Ramadan Without Losing Muscle",
   description:
     "Ramadan weight loss without losing muscle: what research shows, the right calorie deficit, protein at iftar and suhoor, when to train, and what to do after Eid.",
   breadcrumb: "Ramadan weight loss",
