@@ -223,6 +223,57 @@ query evidence):
 - AR sentence added to the guide is short and plain; flag for native review in C3 D7 with the other
   localization items.
 
+### D7 localization review (C3, 2026-12-16)
+
+Checked on the built site (`out/`) for the priority pages and the D5 page, every language edition:
+`/meal-planner` (EN/AR/RU), `/blog/ramadan-weight-loss-without-losing-muscle` (EN/AR),
+`/blog/ai-photo-calorie-tracking` (6 langs), `/tools/calorie-calculator` (6 langs), plus the C2-touched
+`/ru/weight-loss-app`, `/ru/muscle-gain-app`, `/ar|ru/blog/how-many-calories-to-lose-weight`.
+
+- `hreflang`: 6-language pages list all six + `x-default`; partial-language pages list only their own
+  languages + `x-default` (by design, see `src/data/pages.ts`). Canonicals self-referencing. No defect.
+- `<html lang dir>`: correct on every page; AR pages `dir="rtl"`.
+- In-body links (`<main>`): no link to another language edition on any checked page.
+- Untranslated strings: English text in AR/RU pages is only source/citation titles (original paper titles,
+  intended) and a code comment inside the calculator embed snippet. No defect.
+- Titles/descriptions in each page's language; lengths within limits except the EN Ramadan guide title
+  (65, fixed in D9).
+- Result: no localization defect found; nothing changed in D7.
+
+Needs a native speaker (not guessed):
+- AR: sentence added in C2 D6 to `/ar/blog/how-many-calories-to-lose-weight` ("وتقدّر حاسبة حرق السعرات
+  الحرارية ما تحرقه في المشي والتمارين"). Reads grammatical to a non-native check; confirm tone.
+- RU: `/ru/recipes` new title "Рецепты халяль без свинины и алкоголя" (D9) and the C2/12-13 `/ru/meal-planner`
+  copy.
+
+### D8 content improvement (C3, 2026-12-16)
+
+**Page:** `/blog/ramadan-weight-loss-without-losing-muscle` (EN). **Why:** sprint priority 2, assigned
+to C3 D8 as content (not title). Evidence (C1, 28 days 2026-11-09 → 2026-12-06): 150 impr from
+"ramadan" queries at 24.2, 0 clicks; question queries "can you lose weight during ramadan" 13.3,
+"how to maintain weight during ramadan" 15.2, "best way to lose weight in ramadan" 18.6.
+No fresh Search Console read in C3.
+
+- FAQ "Do you lose weight during Ramadan?" → "Can you lose weight during Ramadan?", answer now starts
+  "Yes, but usually only a little."
+- New FAQ "What is the best way to lose weight in Ramadan?": one-paragraph answer that combines the
+  guide's four existing rules and the after-Eid point. No new claims or numbers.
+- "How do I maintain my weight during Ramadan?" already matches the maintain query; unchanged.
+- AR edition: no query evidence, unchanged. Ramadan refresh (Next-release plan item 1) not started: its
+  gate is the 12-18 report.
+
+### D9 technical verification (C3, 2026-12-16)
+
+- Titles shortened (verified defect since C1, `verify-seo.mjs`): `/ru/recipes` 64 → 51
+  ("Рецепты халяль без свинины и алкоголя"), Ramadan guide 65 → 58 ("Lose Weight in Ramadan Without
+  Losing Muscle"), Gulf-dishes guide 68 → 58 ("Calories in Machboos, Harees & Arabic Dishes";
+  "Shawarma" dropped, it has its own guide). Lengths include " — MyNutriRise".
+- Whole sprint branch: lint ✅, `tsc --noEmit` ✅, `npm test` 56/56 ✅, `build:cloudflare` ✅,
+  `verify-seo.mjs --base http://localhost:8788` (wrangler dev): 225 sitemap URLs, 0 failing; 226 internal
+  links, 0 not 200. Sitemap still lists 225 URLs (same as C1/C2).
+- Mobile 390 px: Ramadan guide FAQ renders, no horizontal overflow (scrollWidth 390). Title-only
+  changes have no visual effect.
+
 ## Change log
 
 | Date | Change | Pages | PR |
@@ -235,6 +286,8 @@ query evidence):
 | 2026-12-09 | AR calorie calculator title/description matched to observed queries (sprint C1 D3). On sprint branch, not deployed | /ar/tools/calorie-calculator | sprint PR (seo-sprint/2026-12) |
 | 2026-12-12 | RU meal planner: grocery-calculation section, free-planner FAQ reworded, description 162 → 153 chars (sprint C2 D5). On sprint branch, not deployed | /ru/meal-planner | sprint PR (seo-sprint/2026-12) |
 | 2026-12-12 | Contextual links: RU weight-loss and muscle-gain pages → meal planner; calories-to-lose-weight guide → calories-burned calculator (AR/DE/ES/FR/RU) (sprint C2 D6). Not deployed | 7 pages | sprint PR (seo-sprint/2026-12) |
+| 2026-12-16 | EN Ramadan guide FAQ answers "can you" / "best way to lose weight in Ramadan" (sprint C3 D8). Not deployed | /blog/ramadan-weight-loss-without-losing-muscle | seo-sprint/2026-12 (PR #23 already merged; no open PR) |
+| 2026-12-16 | Three titles shortened to ≤60 with brand (sprint C3 D9). Not deployed | /ru/recipes, Ramadan guide, Gulf-dishes guide | seo-sprint/2026-12 (no open PR) |
 
 ## Search Console actions log
 
