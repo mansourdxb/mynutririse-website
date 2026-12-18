@@ -11,7 +11,7 @@ this first and updates its own row. Statuses: `pending`, `running`, `completed`,
 | SPRINT-C1-2026-12-09-start | D1–D3 | 2026-12-09 09:00 | 2026-12-09 09:12 | 2026-12-09 09:21 | completed | on time | #23 (draft): 5343247, docs commits | not deployed |
 | SPRINT-C2-2026-12-12-indexing | D4–D6 | 2026-12-12 09:00 | 2026-12-12 09:30 | 2026-12-12 11:09 | completed | on time | #23 (draft): fe43ba9, 7279ec9, docs commit | not deployed |
 | SPRINT-C3-2026-12-16-content | D7–D9 | 2026-12-16 09:00 | 2026-12-16 09:17 | 2026-12-16 16:44 | completed | on time | no open PR (#23 merged 12-13): 9e38bd1, ae68079, docs commits | not deployed |
-| SPRINT-C4-2026-12-18-final | D10 | 2026-12-18 09:00 | 2026-12-19 00:14 | | running | recovered | no open PR (#23 merged 12-13) | not deployed |
+| SPRINT-C4-2026-12-18-final | D10 | 2026-12-18 09:00 | 2026-12-19 00:14 | 2026-12-19 00:17 | blocked: Search Console unavailable | recovered | no open PR (#23 merged 12-13): b6ed5ff, docs commits | not deployed |
 
 ## Run details
 
@@ -109,6 +109,31 @@ is mostly slow shell/build steps. No Search Console read in C3 (not needed: no i
 - **Indexing requests:** none.
 - **Blockers / notes:** no open PR for the C3 commits (see startup). Effects not measurable: not deployed.
 - **Deployment:** not deployed.
+
+### SPRINT-C4-2026-12-18-final (started 2026-12-19 00:14, completed 2026-12-19 00:17, recovered)
+
+Startup: C1–C3 `completed`, C4 `pending` and overdue (scheduled 2026-12-18 09:00; the Desktop task fired
+2026-12-19 00:13), so run as `recovered`. Worktree `../mnr-seo-sprint` reused (clean, up to date).
+`running` row committed and pushed (831fdc2). PR #23 is `MERGED` (2026-12-13); no open sprint PR.
+
+- **D10 step 1, verification:** lint ✅, `tsc --noEmit` ✅, `npm test` 56/56 ✅, `build:cloudflare` ✅
+  (360 static pages), `verify-seo.mjs --base http://localhost:8788` (wrangler dev): 225 sitemap URLs,
+  0 failing; 226 internal links, 0 not 200.
+- **D10 step 2, Search Console: blocked.** Claude in Chrome was not connected (two tries); the built-in
+  browser showed the Google sign-in page and no one was present to sign in. Totals and the 18 URLs'
+  12-18 status recorded as "not read". Instead: all 18 release-#18 URLs return 200 on production
+  (curl, 2026-12-19). Live metadata check: the #23 changes (AR calculator title, RU meal-planner
+  description) are on production; the C3 title fixes are not (`/ru/recipes` 64, Ramadan guide 65).
+- **D10 steps 3–4:** "10-day sprint report" and "Next sprint recommendation" written to the tracker,
+  observed numbers only.
+- **D10 step 5, PR ready for review: not possible.** #23 was merged by the owner; per the runbook no
+  second PR was opened. The C3 commits (9e38bd1, ae68079) and the C3/C4 docs are on
+  `seo-sprint/2026-12` only and need the owner's decision (new PR into `main`).
+- **Files changed:** `docs/seo/SEO_GROWTH_TRACKER.md`, `docs/seo/SEO_SCHEDULE_LOG.md`. No site files.
+- **Indexing requests:** none.
+- **Blockers:** Search Console unavailable; no open sprint PR. No later checkpoint is scheduled, so the
+  missed read needs a manual or newly scheduled run.
+- **Deployment:** not deployed by this run.
 
 ## Setup record
 
