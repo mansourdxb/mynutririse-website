@@ -11,7 +11,7 @@ this first and updates its own row. Statuses: `pending`, `running`, `completed`,
 | SPRINT-C1-2026-12-09-start | D1–D3 | 2026-12-09 09:00 | 2026-12-09 09:12 | 2026-12-09 09:21 | completed | on time | #23 (draft): 5343247, docs commits | not deployed |
 | SPRINT-C2-2026-12-12-indexing | D4–D6 | 2026-12-12 09:00 | 2026-12-12 09:30 | 2026-12-12 11:09 | completed | on time | #23 (draft): fe43ba9, 7279ec9, docs commit | not deployed |
 | SPRINT-C3-2026-12-16-content | D7–D9 | 2026-12-16 09:00 | 2026-12-16 09:17 | 2026-12-16 16:44 | completed | on time | no open PR (#23 merged 12-13): 9e38bd1, ae68079, docs commits | not deployed |
-| SPRINT-C4-2026-12-18-final | D10 | 2026-12-18 09:00 | | | pending | | | not deployed |
+| SPRINT-C4-2026-12-18-final | D10 | 2026-12-18 09:00 | 2026-12-19 00:14 | | running | recovered | no open PR (#23 merged 12-13) | not deployed |
 
 ## Run details
 
