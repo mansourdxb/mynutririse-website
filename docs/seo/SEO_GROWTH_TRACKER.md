@@ -21,6 +21,7 @@ swing a lot.
 | 2026-12-08 | Last 3 months | 79 | 13,600 | 0.6% | 42.9 | 188 | Data starts early Oct 2026 |
 | 2026-12-09 | Last 28 days | 61 | 9,740 | 0.6% | 37.7 | not read | Sprint C1. Data still ends 2026-12-06 (window 2026-11-09 → 2026-12-06), so identical to the 12-08 read: no movement measurable yet |
 | 2026-12-19 | Last 28 days | not read | not read | not read | not read | not read | Sprint C4: blocked, Search Console unavailable (Chrome extension not connected; built-in browser not signed in). No number invented |
+| 2026-12-21 | Last 28 days | 100 | 23.6K (as shown) | 0.4% | 28 | 214 | Sprint C4 resume. Window 2026-11-22 → 2026-12-19. Page indexing overview: 214 indexed / 40 not indexed |
 
 12-month comparison is not possible yet: the property has data from early October 2026 only.
 
@@ -311,15 +312,49 @@ indexing read (18/18 "URL is on Google"; overview 198 indexed / 34 not indexed).
 **Awaiting the owner's approval:** a PR from `seo-sprint/2026-12` into `main` for the C3 commits (Ramadan
 FAQ, three titles) plus these docs, then a deploy. Effects of the sprint are not measurable yet.
 
+#### C4 resume: Search Console read (2026-12-21 22:13 GST)
+
+The step blocked on 12-19 was done in a manual run of the C4 task through Claude in Chrome (signed in).
+Window: last 28 days = 2026-11-22 → 2026-12-19. Observed numbers only; the windows overlap the baseline
+(11-22 → 12-06), and the #23 changes went live ~12-13 to 12-19, so **no effect of this sprint is
+measurable yet** and none is claimed.
+
+| Metric | Baseline (28 d to 2026-12-06, read 12-08) | 2026-12-21 (28 d to 2026-12-19) |
+|---|---|---|
+| Clicks | 61 | 100 |
+| Impressions | 9,740 | 23.6K (Search Console's rounding) |
+| CTR | 0.6% | 0.4% |
+| Avg position | 37.7 | 28 |
+| Indexed pages (Page indexing) | 188 (12-08); 198 (12-12) | 214 |
+| Not indexed | 29 (12-08); 34 (12-12) | 40: noindex 18, 404 8, redirect 8, discovered 3, crawled 3 |
+
+The 8 "Not found (404)" URLs are all assets, not pages: one old `/opengraph-image?…` hash and seven
+`/screenshots/…` image variants (last crawled Jul–Dec 2026). No content URL is affected; no action taken.
+
+**Release #18 URLs:** 18/18 with impressions in the window (see the monitoring list, 12-18 column).
+Largest: AR calories-burned calculator 596 impr at 7.9 (1 click), RU calories-burned calculator 484 at
+10.0 (0 clicks), ES calculator 315 at 17.0, FR shawarma 134 at 9.2, DE shawarma 107 at 8.9.
+
+**Sprint pages (28 d to 12-19 vs the earlier read):**
+
+| Page | Earlier read | 2026-12-21 |
+|---|---|---|
+| `/ru/meal-planner` (C2 D5) | 29 clicks / 560 impr / 9.3 (11-13 → 12-10) | 30 / 673 / 9.5, CTR 4.5% |
+| `/ar/tools/calorie-calculator` (C1 D3) | 0 / 130 / 10.6 (to 12-06) | 0 / 468 / 8.9 |
+| `/blog/ai-photo-calorie-tracking` | 0 / 541 / 10.0 (to 12-06) | 0 / 616 / 11.6 |
+| `/blog/ramadan-weight-loss-without-losing-muscle` (C3 D8, not deployed) | 177 impr / 21.8 (to 12-06) | 0 / 187 / 24.2 |
+| `/ru/ramadan-diet-plan` | pos 5.1 (to 12-06) | 0 / 80 / 5.1 |
+| `/de/tools/protein-calculator` | 193 impr / 49.3 (to 12-06) | 0 / 248 / 47.6 |
+
 ### Next sprint recommendation (C4)
 
 | # | Item | Evidence | Gate |
 |---|---|---|---|
 | 1 | Merge and deploy the C3 commits (Ramadan FAQ, three titles ≤60) | Ramadan question queries at 13–19; title-length defects verified; Ramadan ~8 Feb, so before mid-January | Owner opens/approves a PR into `main` and deploys |
-| 2 | Redo the missed C4 Search Console read: 28-day totals, the 18 URLs (status + impressions/clicks/position/top query), `/ru/meal-planner` and AR calorie calculator after the #23 changes | Last data ends 2026-12-06; nothing read since 12-12 | Search Console signed in (Chrome extension connected) |
+| 2 | ~~Redo the missed C4 Search Console read~~ Done 2026-12-21 (see "C4 resume" above). New item: snippet review of the AR and RU calories-burned calculators | AR 596 impr at 7.9 with 1 click; RU 484 at 10.0 with 0 clicks (28 d to 12-19) | Pages are ~2 weeks live: judge with ≥4 weeks of data (on/after ~2027-01-05) |
 | 3 | Ramadan refresh of existing EN/AR/RU pages (dates, year in titles, internal links) | EN guide 177 impr at 21.8; `/ru/ramadan-diet-plan` pos 5.1 (28 d to 12-06) | Ship by ~2027-01-15; refresh only, no new pages |
 | 4 | `/blog/ai-photo-calorie-tracking` snippet decision | 541 impr, pos 10.0, 0 clicks (to 12-06); title changed 2026-12-01 | Judge only with ≥4 weeks of post-change data (read on/after ~2027-01-02) |
-| 5 | DE protein guide (Next-release plan #3) | DE protein calculator 193 impr at 49.3 | Only if DE hummus (indexed 12-08) shows impressions in the item-2 read |
+| 5 | DE protein guide (Next-release plan #3) | DE protein calculator 193 impr at 49.3 (to 12-06); 248 at 47.6 (to 12-19) | Gate met on 12-21: DE hummus 80 impr at 23.0. Still needs owner approval: it is a new page, outside this sprint's no-new-pages rule |
 
 **When to measure:** #23 changes (AR calculator metadata, RU meal planner, links) appear live on
 2026-12-19; measure them 2–4 weeks after their deploy, i.e. from about 2027-01-02 to 2027-01-16, with
@@ -347,6 +382,7 @@ FAQ, three titles) plus these docs, then a deploy. Effects of the sprint are not
 | 2026-12-08 | Resubmitted `sitemap.xml`. Google read it the same day: 225 discovered URLs, up from 207. |
 | 2026-12-08 | Requested indexing for 6 URLs: `/tools/calories-burned-calculator`, `/ru/tools/calories-burned-calculator`, `/ru/blog/calories-in-shawarma`, `/ru/blog/how-many-calories-to-lose-weight`, `/de/blog/calories-in-hummus`, `/fr/blog/how-many-calories-to-lose-weight`. |
 | 2026-12-12 | URL Inspection of the 12 release-#18 URLs not indexed on 12-08: all 12 "URL is on Google". No indexing requests made (none needed). Overview card on 12-12: 198 indexed, 34 not indexed (was 188 / 29 on 12-08; the not-indexed list was not opened this run). |
+| 2026-12-21 | C4 resume: read Performance (28 d to 12-19, totals + Pages) and Page indexing (214 / 40, 404 drilldown). No URL Inspection, no indexing requests (18/18 on Google since 12-12). |
 
 Check these URLs in URL Inspection on 2026-12-12 (sprint C2). Don't re-request them; resubmitting doesn't change queue priority.
 
@@ -424,24 +460,24 @@ Daily clicks, Dec 1–6: 6, 6, 8, 7, 1, 2. Too noisy to read alone; compare 28-d
 
 | URL | Requested | Status 2026-12-08 | 12-12 | 12-18 |
 |---|---|---|---|---|
-| /tools/calories-burned-calculator | yes | Indexed | Not re-checked (indexed 12-08) || Not read (SC unavailable); live 200 on 2026-12-19 |
-| /ar/tools/calories-burned-calculator | no | Discovered – not indexed | URL is on Google || Not read (SC unavailable); live 200 on 2026-12-19 |
-| /de/tools/calories-burned-calculator | no | Unknown to Google | URL is on Google || Not read (SC unavailable); live 200 on 2026-12-19 |
-| /es/tools/calories-burned-calculator | no | Discovered – not indexed | URL is on Google || Not read (SC unavailable); live 200 on 2026-12-19 |
-| /fr/tools/calories-burned-calculator | no | Unknown to Google | URL is on Google || Not read (SC unavailable); live 200 on 2026-12-19 |
-| /ru/tools/calories-burned-calculator | yes | Indexed | Not re-checked (indexed 12-08) || Not read (SC unavailable); live 200 on 2026-12-19 |
-| /de/blog/calories-in-hummus | yes | Indexed | Not re-checked (indexed 12-08) || Not read (SC unavailable); live 200 on 2026-12-19 |
-| /de/blog/calories-in-shawarma | no | Unknown to Google | URL is on Google || Not read (SC unavailable); live 200 on 2026-12-19 |
-| /de/blog/how-many-calories-to-lose-weight | no | Discovered – not indexed | URL is on Google || Not read (SC unavailable); live 200 on 2026-12-19 |
-| /es/blog/calories-in-hummus | no | Unknown to Google | URL is on Google || Not read (SC unavailable); live 200 on 2026-12-19 |
-| /es/blog/calories-in-shawarma | no | Unknown to Google | URL is on Google || Not read (SC unavailable); live 200 on 2026-12-19 |
-| /es/blog/how-many-calories-to-lose-weight | no | Unknown to Google | URL is on Google || Not read (SC unavailable); live 200 on 2026-12-19 |
-| /fr/blog/calories-in-hummus | no | Unknown to Google | URL is on Google || Not read (SC unavailable); live 200 on 2026-12-19 |
-| /fr/blog/calories-in-shawarma | no | Unknown to Google | URL is on Google || Not read (SC unavailable); live 200 on 2026-12-19 |
-| /fr/blog/how-many-calories-to-lose-weight | yes | Indexed | Not re-checked (indexed 12-08) || Not read (SC unavailable); live 200 on 2026-12-19 |
-| /ru/blog/calories-in-hummus | no | Discovered – not indexed | URL is on Google || Not read (SC unavailable); live 200 on 2026-12-19 |
-| /ru/blog/calories-in-shawarma | yes | Indexed | Not re-checked (indexed 12-08) || Not read (SC unavailable); live 200 on 2026-12-19 |
-| /ru/blog/how-many-calories-to-lose-weight | yes | Indexed | Not re-checked (indexed 12-08) || Not read (SC unavailable); live 200 on 2026-12-19 |
+| /tools/calories-burned-calculator | yes | Indexed | Not re-checked (indexed 12-08) | Read 12-21: 0 / 166 / 23.4 (clicks / impr / pos, 28 d to 12-19); not re-inspected (on Google 12-12) |
+| /ar/tools/calories-burned-calculator | no | Discovered – not indexed | URL is on Google | Read 12-21: 1 / 596 / 7.9 (clicks / impr / pos, 28 d to 12-19); not re-inspected (on Google 12-12) |
+| /de/tools/calories-burned-calculator | no | Unknown to Google | URL is on Google | Read 12-21: 0 / 133 / 33.5 (clicks / impr / pos, 28 d to 12-19); not re-inspected (on Google 12-12) |
+| /es/tools/calories-burned-calculator | no | Discovered – not indexed | URL is on Google | Read 12-21: 1 / 315 / 17.0 (clicks / impr / pos, 28 d to 12-19); not re-inspected (on Google 12-12) |
+| /fr/tools/calories-burned-calculator | no | Unknown to Google | URL is on Google | Read 12-21: 0 / 193 / 23.8 (clicks / impr / pos, 28 d to 12-19); not re-inspected (on Google 12-12) |
+| /ru/tools/calories-burned-calculator | yes | Indexed | Not re-checked (indexed 12-08) | Read 12-21: 0 / 484 / 10.0 (clicks / impr / pos, 28 d to 12-19); not re-inspected (on Google 12-12) |
+| /de/blog/calories-in-hummus | yes | Indexed | Not re-checked (indexed 12-08) | Read 12-21: 0 / 80 / 23.0 (clicks / impr / pos, 28 d to 12-19); not re-inspected (on Google 12-12) |
+| /de/blog/calories-in-shawarma | no | Unknown to Google | URL is on Google | Read 12-21: 0 / 107 / 8.9 (clicks / impr / pos, 28 d to 12-19); not re-inspected (on Google 12-12) |
+| /de/blog/how-many-calories-to-lose-weight | no | Discovered – not indexed | URL is on Google | Read 12-21: 0 / 103 / 58.5 (clicks / impr / pos, 28 d to 12-19); not re-inspected (on Google 12-12) |
+| /es/blog/calories-in-hummus | no | Unknown to Google | URL is on Google | Read 12-21: 0 / 23 / 23.2 (clicks / impr / pos, 28 d to 12-19); not re-inspected (on Google 12-12) |
+| /es/blog/calories-in-shawarma | no | Unknown to Google | URL is on Google | Read 12-21: 0 / 22 / 12.2 (clicks / impr / pos, 28 d to 12-19); not re-inspected (on Google 12-12) |
+| /es/blog/how-many-calories-to-lose-weight | no | Unknown to Google | URL is on Google | Read 12-21: 0 / 38 / 40.1 (clicks / impr / pos, 28 d to 12-19); not re-inspected (on Google 12-12) |
+| /fr/blog/calories-in-hummus | no | Unknown to Google | URL is on Google | Read 12-21: 0 / 23 / 11.2 (clicks / impr / pos, 28 d to 12-19); not re-inspected (on Google 12-12) |
+| /fr/blog/calories-in-shawarma | no | Unknown to Google | URL is on Google | Read 12-21: 0 / 134 / 9.2 (clicks / impr / pos, 28 d to 12-19); not re-inspected (on Google 12-12) |
+| /fr/blog/how-many-calories-to-lose-weight | yes | Indexed | Not re-checked (indexed 12-08) | Read 12-21: 0 / 22 / 53.8 (clicks / impr / pos, 28 d to 12-19); not re-inspected (on Google 12-12) |
+| /ru/blog/calories-in-hummus | no | Discovered – not indexed | URL is on Google | Read 12-21: 0 / 34 / 13.1 (clicks / impr / pos, 28 d to 12-19); not re-inspected (on Google 12-12) |
+| /ru/blog/calories-in-shawarma | yes | Indexed | Not re-checked (indexed 12-08) | Read 12-21: 0 / 47 / 16.9 (clicks / impr / pos, 28 d to 12-19); not re-inspected (on Google 12-12) |
+| /ru/blog/how-many-calories-to-lose-weight | yes | Indexed | Not re-checked (indexed 12-08) | Read 12-21: 0 / 27 / 32.6 (clicks / impr / pos, 28 d to 12-19); not re-inspected (on Google 12-12) |
 
 All 18 return 200 on production (checked 2026-12-08). Indexed: 6/18, and exactly the 6 that
 were requested. None of the 12 unrequested URLs is indexed yet.
@@ -453,6 +489,11 @@ re-inspected (runbook: only URLs whose last status is not "URL is on Google").
 
 For each indexed URL, at 12-18 also record: impressions, clicks, avg position and top
 query (Performance → filter Page "exact URL", last 28 days).
+
+**2026-12-21 (C4 resume):** read from Performance → Pages (last 28 days, 2026-11-22 → 2026-12-19).
+All 18 URLs have impressions (22–596 each, 2,547 in total) and 2 clicks in total. URL Inspection was not
+repeated: all 18 were "URL is on Google" on 12-12 (runbook: inspect only URLs not on Google). Top query per
+URL was not read (would need 18 filtered reads; not needed for any decision this sprint).
 
 ## Monitoring schedule (10-day sprint)
 
