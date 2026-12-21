@@ -11,7 +11,7 @@ this first and updates its own row. Statuses: `pending`, `running`, `completed`,
 | SPRINT-C1-2026-12-09-start | D1–D3 | 2026-12-09 09:00 | 2026-12-09 09:12 | 2026-12-09 09:21 | completed | on time | #23 (draft): 5343247, docs commits | not deployed |
 | SPRINT-C2-2026-12-12-indexing | D4–D6 | 2026-12-12 09:00 | 2026-12-12 09:30 | 2026-12-12 11:09 | completed | on time | #23 (draft): fe43ba9, 7279ec9, docs commit | not deployed |
 | SPRINT-C3-2026-12-16-content | D7–D9 | 2026-12-16 09:00 | 2026-12-16 09:17 | 2026-12-16 16:44 | completed | on time | no open PR (#23 merged 12-13): 9e38bd1, ae68079, docs commits | not deployed |
-| SPRINT-C4-2026-12-18-final | D10 | 2026-12-18 09:00 | 2026-12-19 00:14; resumed 2026-12-21 22:13 | — | running (resume of blocked Search Console step) | recovered | no open PR (#23 merged 12-13): b6ed5ff, docs commits | not deployed |
+| SPRINT-C4-2026-12-18-final | D10 | 2026-12-18 09:00 | 2026-12-19 00:14; resumed 2026-12-21 22:13 | 2026-12-19 00:17; resume 2026-12-21 22:15 | completed (Search Console read done in resume) | recovered | no open PR (#23 merged 12-13): b6ed5ff, docs commits | not deployed |
 
 ## Run details
 
@@ -134,6 +134,28 @@ Startup: C1–C3 `completed`, C4 `pending` and overdue (scheduled 2026-12-18 09:
 - **Blockers:** Search Console unavailable; no open sprint PR. No later checkpoint is scheduled, so the
   missed read needs a manual or newly scheduled run.
 - **Deployment:** not deployed by this run.
+
+#### C4 resume (manual run of `mnr-seo-sprint-c4-final`, started 2026-12-21 22:13, completed 2026-12-21 22:15)
+
+Startup: C1–C3 `completed`; C4 was `blocked: Search Console unavailable`, not `completed`, so the run
+resumed C4 at its unverified step (D10 step 2) instead of stopping. Worktree `../mnr-seo-sprint` reused
+(clean, up to date). `running` row committed and pushed (f6a046a). PR #23 still `MERGED`; no open sprint PR.
+
+- **D10 step 1, verification:** not re-run. No site file changed since the full verification of
+  2026-12-19 (only `docs/seo/` commits since b6ed5ff); that result stands.
+- **D10 step 2, Search Console: done** through Claude in Chrome (signed in). Last 28 days
+  (2026-11-22 → 2026-12-19): 100 clicks, 23.6K impressions, CTR 0.4%, position 28 (baseline to 12-06: 61 /
+  9,740 / 0.6% / 37.7). Page indexing 214 indexed / 40 not indexed; the 8 "Not found (404)" are asset URLs
+  only. All 18 release-#18 URLs have impressions (2,547 in total, 2 clicks). No URL Inspection (all 18 on
+  Google since 12-12), no indexing requests. Top query per URL not read.
+- **D10 steps 3–4:** tracker report extended with a "C4 resume" section; next-sprint items 2 and 5
+  updated with the new evidence. No ranking claims; sprint effects not yet measurable.
+- **D10 step 5, PR ready for review:** still not possible (no open sprint PR; #23 merged 12-13). The C3
+  commits (9e38bd1, ae68079) and the C3/C4 docs remain on `seo-sprint/2026-12` only, awaiting the owner.
+- **Files changed:** `docs/seo/SEO_GROWTH_TRACKER.md`, `docs/seo/SEO_SCHEDULE_LOG.md`. No site files.
+- **Indexing requests:** none.
+- **Blockers:** none for C4. Owner decision needed: PR from `seo-sprint/2026-12` into `main`, then deploy.
+- **Deployment:** not deployed.
 
 ## Setup record
 
