@@ -18,8 +18,10 @@ export function HomeHero({
 }) {
   return (
     <section className="bg-gradient-to-b from-accent-soft/70 to-canvas pt-24 pb-14 md:pt-32 md:pb-20 lg:pt-24 lg:pb-8">
-      <div className="container-page grid items-center gap-12 lg:grid-cols-[1.35fr_0.65fr] lg:items-start lg:gap-16">
-        <div className="text-center lg:text-start">
+      {/* Phones: the app screenshot comes right after the store badges, so its top shows at the
+          bottom of the first screen and tells visitors the page goes on. Desktop: screenshot on the right. */}
+      <div className="container-page grid items-center gap-x-16 lg:grid-cols-[1.35fr_0.65fr] lg:items-start">
+        <div className="text-center lg:col-start-1 lg:row-start-1 lg:text-start">
           <p className="eyebrow mb-4">{t.eyebrow}</p>
           <h1 className="text-display text-ink">
             {rich(t.title, { hl: (c) => <span className="text-accent-strong">{c}</span> })}
@@ -28,7 +30,9 @@ export function HomeHero({
 
           <StoreBadges lang={lang} t={store} className="mt-8 justify-center lg:mt-7 lg:justify-start" placement="hero" />
           <p className="mt-3 text-sm text-ink-3">{store.reassurance}</p>
+        </div>
 
+        <div className="text-center lg:col-start-1 lg:row-start-2 lg:text-start">
           <ul className="mt-8 flex flex-wrap justify-center gap-2 lg:mt-6 lg:justify-start">
             {t.facts.map((fact) => (
               <li
@@ -51,7 +55,7 @@ export function HomeHero({
           </p>
         </div>
 
-        <PhoneMockup className="mx-auto" frameClassName="w-[240px] lg:w-[300px]">
+        <PhoneMockup className="row-start-2 mx-auto mt-8 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:mt-0" frameClassName="w-[240px] lg:w-[300px]">
           <Image
             src={screenshot(lang, "home-today")}
             alt={t.screenshotAlt}
