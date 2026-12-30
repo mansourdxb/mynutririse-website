@@ -14,6 +14,11 @@ const tools = (f: Facts): ReturnType<typeof en> => ({
     relatedTools: "حاسبات ذات صلة",
     relatedGuides: "أدلة ذات صلة",
     ctaButton: "حمّل التطبيق مجاناً",
+    /** Card right under the calculator: one store button for the visitor's phone. */
+    resultCta: {
+      title: "تابع هذا الرقم كل يوم في التطبيق",
+      body: "احفظ نتيجتك وسجّل وجباتك بصورة. تطبيق MyNutriRise مجاني على iPhone وAndroid.",
+    },
     embed: {
       button: "تضمين هذه الحاسبة",
       title: "أضف هذه الحاسبة إلى موقعك",

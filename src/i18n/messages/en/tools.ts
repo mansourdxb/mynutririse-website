@@ -13,6 +13,11 @@ const tools = (f: Facts) => ({
     relatedTools: "Related calculators",
     relatedGuides: "Related guides",
     ctaButton: "Get the free app",
+    /** Card right under the calculator: one store button for the visitor's phone. */
+    resultCta: {
+      title: "Track this every day in the app",
+      body: "Save your result and log meals with a photo. MyNutriRise is free on iPhone and Android.",
+    },
     embed: {
       button: "Embed this calculator",
       title: "Add this calculator to your website",
