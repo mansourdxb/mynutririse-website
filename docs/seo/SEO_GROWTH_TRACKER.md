@@ -391,3 +391,5 @@ Baseline (Search Console, 28 days to 2026-12-28): 167 clicks, 44.7K impressions,
 | Ramadan 2027 refresh (EN/AR/RU landing, EN/AR guides) | Ramadan starts ~8 Feb 2027 | impressions from mid-January |
 
 Umami click counting stays OFF (owner decision 2026-12-01, needs privacy policy section).
+
+**Deployed 2026-12-30** (owner OK): production Worker version 92fe4bba (main 741452a, PR #25). Rollback: `npx wrangler rollback e8b3a902-d253-4e68-940c-d2a6e7c41b76 -c wrangler.production.jsonc` (previous version, 2026-12-13). Live check: titles, RU/AR tables, result card, Apple pt tag present; verify-seo on production 225 URLs 0 failing, 226 links 200. Re-index requests not made (Chrome extension disconnected).
