@@ -11,6 +11,16 @@ const kcal = (key: ActivityKey, kg: number, min: number) => Math.round(caloriesB
 const net = (key: ActivityKey, kg: number, min: number) => Math.round(caloriesBurned(activityMet(key), kg, min).net);
 const row = (label: string, key: ActivityKey) => [label, String(activityMet(key)), `${kcal(key, 60, 30)}`, `${kcal(key, 75, 30)}`, `${kcal(key, 90, 30)}`];
 
+// Ready answers for distance, step and time searches. Walking at 5 km/h (the
+// calculator's moderate pace) and an average step of 75 cm; running at 10 km/h.
+const WALK_KMH = 5;
+const STEP_M = 0.75;
+const walkKm = (km: number, kg: number) => kcal("walkModerate", kg, (km / WALK_KMH) * 60);
+const byWeight = (f: (kg: number) => number) => [60, 75, 90].map((kg) => `${f(kg)}`);
+const kmRow = (km: number) => [`${km} كم`, ...byWeight((kg) => walkKm(km, kg))];
+const stepRow = (steps: number) => [`${steps.toLocaleString("en-US")} خطوة (≈${(steps * STEP_M) / 1000} كم)`, ...byWeight((kg) => walkKm((steps * STEP_M) / 1000, kg))];
+const timeRow = (label: string, key: ActivityKey, min: number) => [label, ...byWeight((kg) => kcal(key, kg, min))];
+
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
 export default (f: Facts): ReturnType<typeof en> => ({
   blocks: [
@@ -62,6 +72,40 @@ export default (f: Facts): ReturnType<typeof en> => ({
     {
       type: "p",
       text: `في الدقيقة الواحدة يحرق الجري أكثر بكثير. أما لكل كيلومتر فالفرق أصغر: عند وزن 70 كغ، يحرق كيلومتر واحد من المشي السريع (نحو 10 دقائق) قرابة ${kcal("walkBrisk", 70, 10)} سعرة، بينما يحرق كيلومتر من الجري بسرعة 10 كم/ساعة (6 دقائق) قرابة ${kcal("run10", 70, 6)} سعرة. فإن كان لديك وقت أكثر من الطاقة، فالمشي لمسافة أطول يعطيك نتيجة مشابهة.`,
+    },
+    { type: "h2", text: "كم يحرق المشي من السعرات؟ حسب الكيلومترات والخطوات" },
+    {
+      type: "table",
+      head: ["المسافة", "60 كغ", "75 كغ", "90 كغ"],
+      rows: [
+        kmRow(1),
+        kmRow(2),
+        kmRow(3),
+        kmRow(5),
+        kmRow(7),
+        kmRow(10),
+        stepRow(1000),
+        stepRow(5000),
+        stepRow(8000),
+        stepRow(10000),
+      ],
+    },
+    {
+      type: "p",
+      text: "المشي بوتيرة عادية نحو 5 كم/ساعة، وطول الخطوة نحو 75 سم (خطوة الشخص الأطول أكبر، فيحتاج خطوات أقل للكيلومتر نفسه). الأرقام تشمل ما يحرقه الجسم في الراحة.",
+    },
+    { type: "h2", text: "كم يحرق المشي والجري في 15 و30 و60 دقيقة؟" },
+    {
+      type: "table",
+      head: ["النشاط والمدة", "60 كغ", "75 كغ", "90 كغ"],
+      rows: [
+        timeRow("المشي، 15 دقيقة", "walkModerate", 15),
+        timeRow("المشي، 30 دقيقة", "walkModerate", 30),
+        timeRow("المشي، ساعة", "walkModerate", 60),
+        timeRow("الجري 10 كم/ساعة، 15 دقيقة", "run10", 15),
+        timeRow("الجري 10 كم/ساعة، 30 دقيقة", "run10", 30),
+        timeRow("الجري 10 كم/ساعة، ساعة", "run10", 60),
+      ],
     },
     { type: "h2", text: "هل تأكل السعرات التي أحرقتها في التمرين؟" },
     {
