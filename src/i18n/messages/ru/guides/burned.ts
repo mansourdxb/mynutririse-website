@@ -13,6 +13,17 @@ const net = (key: ActivityKey, kg: number, min: number) => Math.round(caloriesBu
 const met = (key: ActivityKey) => String(activityMet(key)).replace(".", ",");
 const row = (label: string, key: ActivityKey) => [label, met(key), `${kcal(key, 60, 30)}`, `${kcal(key, 75, 30)}`, `${kcal(key, 90, 30)}`];
 
+// Ready answers for distance, step and time searches. Walking at 5 km/h (the
+// calculator's moderate pace) and an average step of 75 cm; running at 10 km/h.
+const WALK_KMH = 5;
+const STEP_M = 0.75;
+const walkKm = (km: number, kg: number) => kcal("walkModerate", kg, (km / WALK_KMH) * 60);
+const byWeight = (f: (kg: number) => number) => [60, 75, 90].map((kg) => `${f(kg)}`);
+const ruNum = (x: number) => String(x).replace(".", ",");
+const kmRow = (km: number) => [`${ruNum(km)} км`, ...byWeight((kg) => walkKm(km, kg))];
+const stepRow = (steps: number) => [`${steps.toLocaleString("ru-RU")} шагов (≈${ruNum((steps * STEP_M) / 1000)} км)`, ...byWeight((kg) => walkKm((steps * STEP_M) / 1000, kg))];
+const timeRow = (label: string, key: ActivityKey, min: number) => [label, ...byWeight((kg) => kcal(key, kg, min))];
+
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
 export default (f: Facts): ReturnType<typeof en> => ({
   blocks: [
@@ -64,6 +75,40 @@ export default (f: Facts): ReturnType<typeof en> => ({
     {
       type: "p",
       text: `За минуту бег сжигает гораздо больше. На километр разница меньше: при весе 70 кг 1 км быстрой ходьбы (около 10 минут) — это примерно ${kcal("walkBrisk", 70, 10)} ккал, а 1 км бега со скоростью 10 км/ч (6 минут) — примерно ${kcal("run10", 70, 6)} ккал. Если времени у тебя больше, чем сил, можно просто пройти больше — результат будет похожим.`,
+    },
+    { type: "h2", text: "Сколько калорий сжигается при ходьбе: км и шаги" },
+    {
+      type: "table",
+      head: ["Расстояние", "60 кг", "75 кг", "90 кг"],
+      rows: [
+        kmRow(1),
+        kmRow(2),
+        kmRow(3),
+        kmRow(5),
+        kmRow(7),
+        kmRow(10),
+        stepRow(1000),
+        stepRow(5000),
+        stepRow(8000),
+        stepRow(10000),
+      ],
+    },
+    {
+      type: "p",
+      text: "Ходьба в обычном темпе, около 5 км/ч; длина шага около 75 см (у высоких людей шаг длиннее, поэтому на тот же километр уходит меньше шагов). Цифры включают расход в покое.",
+    },
+    { type: "h2", text: "Сколько калорий сжигается за 15, 30 и 60 минут" },
+    {
+      type: "table",
+      head: ["Активность и время", "60 кг", "75 кг", "90 кг"],
+      rows: [
+        timeRow("Ходьба, 15 минут", "walkModerate", 15),
+        timeRow("Ходьба, 30 минут", "walkModerate", 30),
+        timeRow("Ходьба, 1 час", "walkModerate", 60),
+        timeRow("Бег 10 км/ч, 15 минут", "run10", 15),
+        timeRow("Бег 10 км/ч, 30 минут", "run10", 30),
+        timeRow("Бег 10 км/ч, 1 час", "run10", 60),
+      ],
     },
     { type: "h2", text: "Нужно ли «съедать» сожжённые калории?" },
     {

@@ -9,7 +9,7 @@ import { DISH_LABELS, dishSources, dishTable } from "../dishTable";
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
 export default (f: Facts): PostContent => ({
   title: "Calories in shawarma: chicken and meat, filling and sandwich",
-  metaTitle: "Calories in Shawarma: Filling and Sandwich",
+  metaTitle: "Shawarma Calories: Chicken, Meat and Sandwich",
   description:
     "Calories in chicken and meat shawarma from lab-analysed filling values, what the bread, sauce and fries add, and how to log a sandwich or plate.",
   breadcrumb: "Calories in shawarma",

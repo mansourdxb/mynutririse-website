@@ -5,7 +5,7 @@ import type { LandingContent } from "../types";
 // AR "رجيم رمضان", RU "питание в Рамадан". Blocks render through
 // src/components/content/ContentBlocks.tsx; link tags are listed in LINK_TAGS there.
 export default (f: Facts): LandingContent => ({
-  metaTitle: "Питание в Рамадан: меню на сухур и ифтар | MyNutriRise",
+  metaTitle: "Питание в Рамадан 2027: сухур и ифтар | MyNutriRise",
   metaDescription:
     "Питание в Рамадан на практике: что есть на сухур и ифтар, как избежать жажды, безопасно худеть и сохранить мышцы во время поста. Спланируй свой Рамадан.",
   breadcrumb: "Питание в Рамадан",
@@ -30,6 +30,7 @@ export default (f: Facts): LandingContent => ({
     },
   ],
   blocks: [
+    { type: "p", text: "Рамадан 2027 ожидается примерно с 8 февраля по 9 марта; точные даты зависят от наблюдения луны в твоей стране." },
     { type: "h2", text: "Что происходит с организмом в Рамадан" },
     {
       type: "p",

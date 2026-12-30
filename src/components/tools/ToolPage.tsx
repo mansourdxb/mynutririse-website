@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Calculator } from "./Calculator";
 import { EmbedButton } from "./EmbedButton";
+import { ResultDownloadCard } from "./ResultDownloadCard";
 import { embedSnippet } from "@/lib/embed";
 import { fill } from "@/i18n/rich";
 import { articles, type ArticleInfo } from "@/app/[lang]/blog/articles";
@@ -78,6 +79,7 @@ export function ToolPage({ lang, toolKey }: { lang: Locale; toolKey: GuideKey })
 
         <div className="mt-10">
           <Calculator toolKey={toolKey} lang={lang} />
+          <ResultDownloadCard lang={lang} t={s.resultCta} store={common.store} />
           <EmbedButton
             snippet={embedSnippet(lang, page.href, fill(s.embed.iframeTitle, { tool: t.title }))}
             t={s.embed}

@@ -14,6 +14,11 @@ const tools = (f: Facts): ReturnType<typeof en> => ({
     relatedTools: "Похожие калькуляторы",
     relatedGuides: "Полезные руководства",
     ctaButton: "Скачать бесплатное приложение",
+    /** Card right under the calculator: one store button for the visitor's phone. */
+    resultCta: {
+      title: "Отслеживай это каждый день в приложении",
+      body: "Сохрани результат и записывай еду по фото. MyNutriRise бесплатно на iPhone и Android.",
+    },
     embed: {
       button: "Встроить калькулятор",
       title: "Добавь этот калькулятор на свой сайт",
@@ -171,7 +176,7 @@ const tools = (f: Facts): ReturnType<typeof en> => ({
   },
 
   idealWeight: {
-    metaTitle: "Калькулятор идеального веса по росту и полу",
+    metaTitle: "Идеальный вес: калькулятор по формуле Робинсона",
     metaDescription:
       "Бесплатный калькулятор идеального веса по росту и полу: формулы Девайна и Робинсона и диапазон здорового веса по ИМТ. Узнай свой целевой вес за пару секунд.",
     breadcrumb: "Идеальный вес",

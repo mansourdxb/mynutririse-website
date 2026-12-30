@@ -8,7 +8,7 @@ import { DISH_LABELS, dishSources, dishTable } from "../dishTable";
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
 export default (f: Facts): PostContent => ({
   title: "Calories in hummus: per spoon, per 100 g and per plate",
-  metaTitle: "Calories in Hummus: per Spoon, 100 g and Plate",
+  metaTitle: "Hummus Calories: per Spoon, 100 g and Plate",
   description:
     "How many calories are in hummus, from Lebanese, Saudi, US and UK food data, why one hummus can have twice the calories of another, and how to log it properly.",
   breadcrumb: "Calories in hummus",

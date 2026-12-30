@@ -18,10 +18,10 @@ import { APP_STORE_URL, PLAY_STORE_URL } from "@/i18n/config";
 
 /**
  * App Store Connect provider token (the `pt=` value of a campaign link it
- * generates). Not a secret: it appears in every public campaign link. Empty
- * until the owner copies it from App Store Connect.
+ * generates). Not a secret: it appears in every public campaign link. Read
+ * from App Store Connect > Analytics > Campaigns on 2026-12-30.
  */
-export const APP_STORE_PROVIDER_TOKEN = "";
+export const APP_STORE_PROVIDER_TOKEN = "127769291";
 
 export const UTM_SOURCE = "mynutririse_web";
 

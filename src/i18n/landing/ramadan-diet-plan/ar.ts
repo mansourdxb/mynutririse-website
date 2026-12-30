@@ -5,7 +5,7 @@ import type { LandingContent } from "../types";
 // AR "رجيم رمضان", RU "питание в Рамадан". Blocks render through
 // src/components/content/ContentBlocks.tsx; link tags are listed in LINK_TAGS there.
 export default (f: Facts): LandingContent => ({
-  metaTitle: "رجيم رمضان: دليل السحور والإفطار الصحي | MyNutriRise",
+  metaTitle: "رجيم رمضان 2027: دليل السحور والإفطار الصحي | MyNutriRise",
   metaDescription:
     "رجيم رمضان عملي: ماذا تأكل في السحور والإفطار، وكيف تحافظ على ترطيب جسمك، وتنقص وزنك بأمان، وتحمي عضلاتك أثناء الصيام. خطّط لنظامك الغذائي في رمضان الآن.",
   breadcrumb: "رجيم رمضان",
@@ -30,6 +30,7 @@ export default (f: Facts): LandingContent => ({
     },
   ],
   blocks: [
+    { type: "p", text: "يُتوقع أن يبدأ رمضان 2027 نحو 8 فبراير وينتهي نحو 9 مارس، وتحدد رؤية الهلال في بلدك الموعد الدقيق. وللتفاصيل اقرأ <ramadannutrition>دليل التغذية في رمضان</ramadannutrition> ومقال <ramadanguide>إنقاص الوزن في رمضان دون خسارة العضلات</ramadanguide>." },
     { type: "h2", text: "ماذا يحدث لجسمك في رمضان" },
     {
       type: "p",

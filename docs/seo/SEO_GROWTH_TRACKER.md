@@ -378,3 +378,16 @@ No new pages until the first release has data, except to fix a critical indexing
 | 3 | Protein guide DE/ES/FR/RU | DE protein calculator 193 impr (49.3), ES 56; EN guide weak (54.4) | Ship DE first if DE hummus (indexed) shows impressions by the 12-18 read |
 | 4 | Kunafa guide DE/ES/FR/RU | EN 9.2 and AR 7.0, but only 58 + 24 impr; no evidence of demand in DE/ES/FR/RU | Only after the hummus/shawarma localizations show impressions in that language |
 | 5 | Falafel, mandi, biryani (6 langs) | No Search Console evidence yet (one "سعرات الكبسة" impression) | Check autocomplete per language at planning time; start EN/AR, where dish guides already rank |
+
+## 2026-12-30 release: titles, answer tables, result card, Ramadan 2027 (branch feat/seo-downloads-2026-12)
+
+Baseline (Search Console, 28 days to 2026-12-28): 167 clicks, 44.7K impressions, CTR 0.4%, position 21.7.
+
+| Change | Evidence | Measure after deploy (2–4 weeks) |
+|---|---|---|
+| EN titles: BMI (men/women), ideal weight ("how much should i weigh"), calorie ("weight loss calculator"), hummus/shawarma calories; RU ideal weight (Robinson) | 0 clicks at pos 7–12: "bmi calculator" 405 impr, "hummus calories" 289, "how much should i weigh" 172, "weight loss calculator" 54, "индекс робинсона калькулятор" 54, "shawarma calories" 34 | CTR of those queries |
+| RU/AR calories-burned: km, steps and 15/30/60 min tables | /ru page 3,715 impr pos 9.0 CTR 0.2%; /ar page 2,289 impr pos 7.9 CTR 0.1%; queries are km/steps/minutes questions | page CTR and clicks |
+| Download card under every calculator, placement `tool_result` | bottom CTA sits under ~4,000 words | Play Console UTM campaign `web_<lang>_tool_result`; App Store Connect campaigns (pt 127769291, needs ≥5 installs to show) |
+| Ramadan 2027 refresh (EN/AR/RU landing, EN/AR guides) | Ramadan starts ~8 Feb 2027 | impressions from mid-January |
+
+Umami click counting stays OFF (owner decision 2026-12-01, needs privacy policy section).
