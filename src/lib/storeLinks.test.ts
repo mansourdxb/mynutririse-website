@@ -29,7 +29,7 @@ describe("store campaign links", () => {
 
   it("App Store stays untagged until the provider token is set (Apple needs both pt and ct)", () => {
     const url = storeUrl("apple", "ar", "hero");
-    if (APP_STORE_PROVIDER_TOKEN === "") {
+    if ((APP_STORE_PROVIDER_TOKEN as string) === "") {
       expect(url).toBe(APP_STORE_URL);
     } else {
       const u = new URL(url);
