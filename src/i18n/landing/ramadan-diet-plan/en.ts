@@ -5,7 +5,7 @@ import type { LandingContent } from "../types";
 // AR "رجيم رمضان", RU "питание в Рамадан". Blocks render through
 // src/components/content/ContentBlocks.tsx; link tags are listed in LINK_TAGS there.
 export default (f: Facts): LandingContent => ({
-  metaTitle: "Ramadan Diet Plan: Suhoor & Iftar Guide | MyNutriRise",
+  metaTitle: "Ramadan Diet Plan 2027: Suhoor & Iftar Guide | MyNutriRise",
   metaDescription:
     "A practical Ramadan diet plan: what to eat at suhoor and iftar, staying hydrated, losing weight safely and keeping muscle while fasting. Plan your Ramadan.",
   breadcrumb: "Ramadan Diet Plan",
@@ -30,6 +30,7 @@ export default (f: Facts): LandingContent => ({
     },
   ],
   blocks: [
+    { type: "p", text: "Ramadan 2027 is expected to begin around 8 February and end around 9 March; the exact dates depend on the moon sighting in your country. For more detail, read the <ramadannutrition>Ramadan nutrition guide</ramadannutrition> and how to <ramadanguide>lose weight in Ramadan without losing muscle</ramadanguide>." },
     { type: "h2", text: "What happens to your body in Ramadan" },
     {
       type: "p",

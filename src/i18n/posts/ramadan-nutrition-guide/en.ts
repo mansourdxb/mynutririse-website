@@ -7,12 +7,13 @@ import type { PostContent } from "../types";
 // does NOT calculate prayer times; the user enters Suhoor and Iftar times.
 export default (f: Facts): PostContent => ({
   title: "Ramadan nutrition guide: suhoor, iftar, water and calories",
-  metaTitle: "Ramadan Nutrition Guide: Suhoor, Iftar & Water",
+  metaTitle: "Ramadan 2027 Nutrition Guide: Suhoor & Iftar",
   description:
     "A practical Ramadan eating guide: how to plan suhoor and iftar, how much water to drink and when, how to handle sweets, and how to track calories while fasting.",
   breadcrumb: "Ramadan nutrition guide",
   readTime: "9 min read",
   blocks: [
+    { type: "p", text: "Ramadan 2027 is expected to begin around 8 February and end around 9 March; the exact dates depend on the moon sighting in your country." },
     {
       type: "p",
       text: "Ramadan changes when you eat, not how much your body needs. You still need roughly the same energy, protein and water, but you have to fit them into the hours between sunset and dawn. This guide covers the practical side: building suhoor and iftar, spreading water across the night, handling sweets and fried food, and keeping an eye on calories. If your goal is fat loss while keeping muscle, our <ramadanguide>Ramadan weight loss guide</ramadanguide> goes deeper.",

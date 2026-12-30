@@ -5,12 +5,13 @@ import type { PostContent } from "../types";
 // such as <ramadan>…</ramadan> are listed in LINK_TAGS there.
 export default (f: Facts): PostContent => ({
   title: "Losing weight during Ramadan without losing muscle",
-  metaTitle: "How to Lose Weight in Ramadan Without Losing Muscle",
+  metaTitle: "Ramadan Weight Loss 2027: Keep Your Muscle",
   description:
     "Ramadan weight loss without losing muscle: what research shows, the right calorie deficit, protein at iftar and suhoor, when to train, and what to do after Eid.",
   breadcrumb: "Ramadan weight loss",
   readTime: "9 min read",
   blocks: [
+    { type: "p", text: "Ramadan 2027 is expected to begin around 8 February and end around 9 March; the exact dates depend on the moon sighting in your country." },
     {
       type: "p",
       text: "Many people see Ramadan as a chance to lose weight. It can be, but the scale does not tell the whole story: some of the weight lost during the month can be muscle, and much of it often comes back after Eid. This guide explains what research shows and how to set up your eating and training so that what you lose is mostly fat.",
