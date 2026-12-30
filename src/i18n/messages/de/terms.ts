@@ -36,7 +36,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
             "Erfassung von Mahlzeiten sowie Kalorien- und Makro-Tracking",
             "Timer und Tracking für Intervallfasten",
             "KI-gestütztes Ernährungscoaching",
-            `Datenbank kultureller Ernährungsweisen mit ${f.DISHES} Gerichten`,
+            `Datenbank kultureller Ernährungsweisen mit ${f.CATALOGUE_DISHES} Lebensmitteln, davon ${f.DISHES} mit vollständigen Rezepten`,
             "Erstellung von Einkaufslisten",
             "Tracking der Trinkmenge",
             "Tracking des körperlichen Fortschritts mit Fotos",

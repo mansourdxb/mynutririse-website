@@ -18,7 +18,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
       key: "Rezepte",
       value: `${f.RECIPES} mit echten Zutatenmengen und Zubereitungsschritten, verteilt auf ${f.DISHES} Gerichte`,
     },
-    { key: "Küchen", value: `${f.CUISINES} Küchen der Welt, Halal-Filter für jedes Gericht geprüft` },
+    { key: "Küchen", value: `${f.CUISINES} Küchen der Welt, Gerichtekatalog auf Schweinefleisch und Alkohol geprüft` },
     {
       key: "Fastenpläne",
       value: `${f.FASTING_PLAN_COUNT} Pläne, darunter 16:8, 5:2, OMAD und ein Ramadan-Zeitplan`,

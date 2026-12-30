@@ -1,4 +1,6 @@
 import type { Facts } from "@/data/facts";
+import { PRIVACY_ANALYTICS_SECTION } from "@/lib/analytics";
+import { analyticsLastUpdated, analyticsSection } from "./privacyAnalytics";
 
 // Inline tags: <b>…</b> bold, <email>…</email> support mailto link,
 // <site>…</site> website link, <fatsecretPrivacy>…</fatsecretPrivacy> external link.
@@ -8,7 +10,7 @@ export default (f: Facts) => ({
   metaDescription:
     "Learn how MyNutriRise collects, uses, stores and protects your personal and health information, who we share it with, and the rights you have over your data.",
   title: "Privacy Policy",
-  lastUpdated: "Last updated: May 29, 2026",
+  lastUpdated: PRIVACY_ANALYTICS_SECTION ? analyticsLastUpdated : "Last updated: May 29, 2026",
   // Translations: note that the English version is the legally binding one. Empty in English.
   bindingNote: "",
   sections: [
@@ -180,5 +182,7 @@ export default (f: Facts) => ({
         { type: "p", variant: "tight", text: "Website: <site>https://mynutririse.com</site>" },
       ],
     },
+    // §11 Website analytics: unpublished until Umami is enabled (see privacyAnalytics.ts).
+    ...(PRIVACY_ANALYTICS_SECTION ? [analyticsSection] : []),
   ],
 });

@@ -17,15 +17,15 @@ export default (f: Facts) => ({
   nav: {
     logoAlt: "MyNutriRise logo",
     features: "Features",
-    tools: "Tools",
-    customPlan: "Custom Plan",
-    premium: "Premium",
+    mealPlans: "Meal plans",
     recipes: "Recipes",
-    blog: "Blog",
+    calculators: "Calculators",
+    guides: "Guides",
     support: "Support",
     download: "Download App",
     openMenu: "Open menu",
     closeMenu: "Close menu",
+    menuLabel: "Main menu",
     language: "Language",
   },
   footer: {
@@ -58,6 +58,11 @@ export default (f: Facts) => ({
     madeWith: "Made with {heart} for healthier living",
     heartLabel: "green heart",
     languages: "Languages",
+  },
+  downloadBar: {
+    title: "Download MyNutriRise",
+    subtitle: "Free on iPhone and Android",
+    close: "Close",
   },
   store: {
     appleSmall: "Download on the",

@@ -15,4 +15,6 @@ export type LandingContent = {
   disclaimer: string;
   ctaTitle: string;
   ctaBody: string;
+  /** Optional callout under the store buttons that links the free web quiz (/quiz). */
+  quiz?: { text: string; link: string };
 };

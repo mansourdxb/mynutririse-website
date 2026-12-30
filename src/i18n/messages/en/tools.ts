@@ -13,6 +13,11 @@ const tools = (f: Facts) => ({
     relatedTools: "Related calculators",
     relatedGuides: "Related guides",
     ctaButton: "Get the free app",
+    /** Card right under the calculator: one store button for the visitor's phone. */
+    resultCta: {
+      title: "Track this every day in the app",
+      body: "Save your result and log meals with a photo. MyNutriRise is free on iPhone and Android.",
+    },
     embed: {
       button: "Embed this calculator",
       title: "Add this calculator to your website",
@@ -45,7 +50,7 @@ const tools = (f: Facts) => ({
   index: {
     metaTitle: "Free Nutrition Tools",
     metaDescription:
-      "Free calculators for calories, calorie deficit, TDEE, macros, protein, BMI, BMR, body fat and ideal weight. Instant results, no sign-up. Try them now.",
+      "Free calculators for calories, calorie deficit, TDEE, calories burned, macros, protein, BMI, BMR, body fat and ideal weight. Instant results, no sign-up.",
     title: "Free Nutrition Tools",
     subtitle: "Free calculators, zero sign-up. The same math MyNutriRise uses to build your plan.",
     cards: {
@@ -85,6 +90,10 @@ const tools = (f: Facts) => ({
         title: "Body Fat Calculator",
         description: "Body fat percentage from a tape measure, U.S. Navy method.",
       },
+      burned: {
+        title: "Calories Burned Calculator",
+        description: "Calories burned walking, running, cycling, at the gym and in sport.",
+      },
     },
     quiz: {
       title: "Custom Plan Quiz",
@@ -93,7 +102,7 @@ const tools = (f: Facts) => ({
   },
 
   bmi: {
-    metaTitle: "BMI Calculator for Adults (Free, Accurate)",
+    metaTitle: "BMI Calculator for Men & Women: Free Adult BMI Check",
     metaDescription:
       "Free BMI calculator for adults: enter height and weight in metric or imperial units to get your body mass index and WHO weight category. Check your BMI now.",
     breadcrumb: "BMI Calculator",
@@ -138,7 +147,7 @@ const tools = (f: Facts) => ({
   },
 
   calorie: {
-    metaTitle: "Calorie Deficit Calculator for Weight Loss (Free)",
+    metaTitle: "Weight Loss & Calorie Deficit Calculator (Free)",
     metaDescription:
       "Free calorie deficit calculator: find your maintenance calories and a safe daily target to lose weight with the Mifflin-St Jeor equation. Get your number now.",
     breadcrumb: "Calorie Calculator",
@@ -166,9 +175,9 @@ const tools = (f: Facts) => ({
   },
 
   idealWeight: {
-    metaTitle: "Ideal Weight Calculator by Height & Gender (Free)",
+    metaTitle: "How Much Should I Weigh? Ideal Weight Calculator",
     metaDescription:
-      "Free ideal weight calculator by height and sex, using the Devine and Robinson formulas plus your healthy BMI weight range. Find your target weight in seconds.",
+      "How much should you weigh for your height and sex? Free ideal weight calculator with the Devine and Robinson formulas and your healthy BMI range.",
     breadcrumb: "Ideal Weight",
     title: "Ideal Weight Calculator",
     subtitle: "Estimate a healthy weight range for your height — free, no sign-up needed.",
@@ -320,6 +329,77 @@ const tools = (f: Facts) => ({
       },
       empty: "Enter your height, neck and waist (and hips for women) to estimate your body fat.",
       invalid: "Check your measurements: your waist (plus hips for women) must be larger than your neck.",
+    },
+  },
+
+  burned: {
+    metaTitle: "Calories Burned Calculator: Walking, Running & Gym",
+    metaDescription:
+      "Free calories burned calculator for walking, running, cycling, gym workouts and sport, from your weight and time, using 2024 Compendium MET values.",
+    breadcrumb: "Calories Burned Calculator",
+    title: "Calories Burned Calculator",
+    subtitle: "Estimate the calories you burn walking, running, cycling, at the gym or playing sport — free, no sign-up needed.",
+    ctaTitle: "Log workouts next to your meals",
+    ctaBody: "MyNutriRise tracks your exercise alongside what you eat, so your daily calorie budget stays honest.",
+    calc: {
+      unitsAria: "Units",
+      weightLb: "Weight (lb)",
+      activityLabel: "Activity",
+      minutesLabel: "Duration (minutes)",
+      minutesUnit: "min",
+      groups: {
+        walking: "Walking & stairs",
+        running: "Running",
+        cycling: "Cycling",
+        gym: "Gym & fitness classes",
+        sports: "Sports & swimming",
+        daily: "Daily activities",
+      },
+      activities: {
+        walkSlow: "Walking, slow (3.2–3.9 km/h)",
+        walkModerate: "Walking, moderate (4.5–5.5 km/h)",
+        walkBrisk: "Walking, brisk (5.6–6.3 km/h)",
+        walkVeryBrisk: "Walking, very brisk (6.4–7.1 km/h)",
+        hiking: "Hiking, normal pace, no load",
+        stairs: "Climbing stairs, up and down",
+        jogging: "Jogging, self-selected pace",
+        run8: "Running, 8–8.4 km/h (about 7:30 min/km)",
+        run10: "Running, about 10 km/h (6:00 min/km)",
+        run11: "Running, 11.3 km/h (5:20 min/km)",
+        run12: "Running, 12 km/h (5:00 min/km)",
+        run16: "Running, 16 km/h (3:45 min/km)",
+        bikeLeisure: "Cycling, leisure (under 16 km/h)",
+        bikeModerate: "Cycling, moderate (19–22 km/h)",
+        bikeFast: "Cycling, fast (22–26 km/h)",
+        bikeStationary: "Stationary bike, general",
+        spinClass: "Spin class",
+        weightsModerate: "Weight training, 8–15 reps",
+        weightsVigorous: "Weight training, vigorous",
+        circuit: "Circuit training, vigorous",
+        hiit: "HIIT, vigorous (burpees, Tabata)",
+        elliptical: "Elliptical trainer, moderate",
+        rowing: "Rowing machine, moderate",
+        jumpRope: "Jumping rope",
+        aerobicDance: "Aerobics, low impact",
+        yoga: "Yoga, general",
+        pilates: "Pilates, general",
+        football: "Football (soccer), casual",
+        basketball: "Basketball, general",
+        tennis: "Tennis, moderate",
+        badminton: "Badminton, social",
+        martialArts: "Martial arts, moderate pace",
+        boxingBag: "Boxing, punching bag",
+        swimSlow: "Swimming laps, slow freestyle",
+        swimFast: "Swimming laps, fast freestyle",
+        housework: "Cleaning the house",
+        cooking: "Cooking, moderate effort",
+      },
+      total: "Calories burned",
+      totalNote: "in {min} minutes, including resting calories",
+      net: "Extra calories from exercise",
+      netNote: "above what you would burn resting",
+      metNote: "This activity is {met} METs: about {perHour} kcal per hour at your weight.",
+      empty: "Choose an activity and enter your weight and time to see the calories burned.",
     },
   },
 });

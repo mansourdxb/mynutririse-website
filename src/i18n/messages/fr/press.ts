@@ -18,7 +18,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
       key: "Recettes",
       value: `${f.RECIPES}, avec de vraies quantités d’ingrédients et les étapes de préparation, réparties sur ${f.DISHES} plats`,
     },
-    { key: "Cuisines", value: `${f.CUISINES} cuisines du monde, filtrage halal vérifié sur chaque plat` },
+    { key: "Cuisines", value: `${f.CUISINES} cuisines du monde, catalogue de plats contrôlé pour exclure porc et alcool` },
     {
       key: "Programmes de jeûne",
       value: `${f.FASTING_PLAN_COUNT} programmes, dont 16:8, 5:2, OMAD et un programme pour le Ramadan`,

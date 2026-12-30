@@ -34,7 +34,7 @@ export default (f: Facts) => ({
             "Meal logging and calorie/macro tracking",
             "Intermittent fasting timer and tracking",
             "AI-powered nutrition coaching",
-            `Cultural diet database with ${f.DISHES} dishes`,
+            `Cultural diet database with ${f.CATALOGUE_DISHES} foods, including ${f.DISHES} with full recipes`,
             "Grocery list generation",
             "Water intake tracking",
             "Body progress tracking with photos",

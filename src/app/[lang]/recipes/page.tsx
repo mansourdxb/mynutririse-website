@@ -136,8 +136,8 @@ export default async function RecipesPage({ params }: PageProps<"/[lang]/recipes
           <h2 className="text-h3 text-white">{t.cta.title}</h2>
           <p className="mx-auto mt-3 max-w-md text-white/85">{t.cta.body}</p>
           <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
-            <AppStoreButton store="apple" t={common.store} />
-            <AppStoreButton store="google" t={common.store} />
+            <AppStoreButton lang={lang} store="apple" t={common.store} />
+            <AppStoreButton lang={lang} store="google" t={common.store} />
           </div>
         </div>
       </div>

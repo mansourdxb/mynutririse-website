@@ -81,7 +81,7 @@ export default (f: Facts): LandingContent => ({
     { type: "h2", text: "Lose weight without giving up your food" },
     {
       type: "p",
-      text: `Most calorie counters were built around Western menus. MyNutriRise covers ${f.CUISINES} cuisines, including Gulf and Emirati, Turkish, Moroccan, Persian and Pakistani food, with halal filtering checked across every dish. You do not have to replace your family's cooking with diet food: you can log it, adjust portions and fit it into your target. See our guide to <macroguide>tracking macros in cultural meals</macroguide> and the <halal>halal nutrition app</halal> page.`,
+      text: `Most calorie counters were built around Western menus. MyNutriRise covers ${f.CUISINES} cuisines, including Gulf and Emirati, Turkish, Moroccan, Persian and Pakistani food, with a dish catalogue screened for pork and alcohol. You do not have to replace your family's cooking with diet food: you can log it, adjust portions and fit it into your target. See our guide to <macroguide>tracking macros in cultural meals</macroguide> and the <halal>halal nutrition app</halal> page.`,
     },
     { type: "h2", text: "Intermittent fasting, if it suits you" },
     {

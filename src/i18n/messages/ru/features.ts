@@ -65,7 +65,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
     body: "От турецкого кебаба до афганского плова — у каждого рецепта есть полная пищевая ценность, а еда твоей культуры здесь полноправная, а не пропущенная запись в базе.",
     bullets: [
       `${f.RECIPES} рецептов с точным количеством ингредиентов и шагами приготовления`,
-      `${f.CUISINES} кухонь мира — всё с проверкой на халяль`,
+      `${f.CUISINES} кухонь мира — каталог блюд проверен на свинину и алкоголь`,
       "Умные фильтры: вегетарианское, кето, много белка и без глютена",
       "Импорт рецептов с AllRecipes, BBC Good Food и других кулинарных сайтов",
       "Поиск по категориям — завтраки, супы, десерты и ещё десятки",
@@ -103,7 +103,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
   // Floating mock cards. {placeholders} are filled with demo values in code;
   // <count></count> marks where the animated number goes.
   cards: {
-    nutritionAlt: "Результат ИИ-скана блюда в MyNutriRise: калории, БЖУ и оценка пользы",
+    nutritionAlt: "Проверка ИИ-скана блюда в MyNutriRise: калории, БЖУ и распознанные продукты",
     calories: "Калории",
     caloriesOf: "/ {n} ккал",
     kcalRemaining: "Осталось {n} ккал",
@@ -113,14 +113,14 @@ export default (f: Facts): ReturnType<typeof en> => ({
     fat: "Жиры",
     gramUnit: "г",
 
-    wellnessAlt: "Главный экран MyNutriRise с учётом калорий, воды, активности и сна",
+    wellnessAlt: "Экран «Сегодня» в MyNutriRise: оставшиеся, съеденные и сожжённые калории, БЖУ и приёмы пищи за день",
     fasting: "Голодание",
     remaining: "осталось",
     protocol: "Схема 16:8",
     sleep: "Сон: {h} ч {m} мин",
     goodQuality: "Хорошее качество",
 
-    coachingAlt: "Чат с ИИ-коучем MyNutriRise с советами по питанию, тренировкам и весу",
+    coachingAlt: "Чат с ИИ-коучем MyNutriRise, который предлагает блюдо с высоким содержанием белка под оставшиеся калории",
     weeklyReport: "Недельный отчёт",
     consistency: "Регулярность",
     avgKcal: "Ккал в среднем",
@@ -140,7 +140,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
     cuisineChips: ["Турецкая", "Марокканская", "Пакистанская", "Афганская", "Залив"],
     cultureIncluded: "Еда твоей культуры — уже здесь",
 
-    workoutsAlt: "Программы тренировок MyNutriRise — «Всё тело», «День жима» и «День тяги» с кнопками старта",
+    workoutsAlt: "Экран тренировок MyNutriRise с сохранённой программой, её упражнениями и кнопкой старта",
     cardioAlt: "Кардиотрекер MyNutriRise: ходьба, бег, велосипед и плавание",
     cardioTracker: "Кардиотрекер",
     exercisesCount: `Упражнений: ${f.STRENGTH_EXERCISE_COUNT}`,

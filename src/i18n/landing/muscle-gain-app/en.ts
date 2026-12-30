@@ -15,17 +15,17 @@ export default (f: Facts): LandingContent => ({
   screenshots: [
     {
       name: "routines",
-      alt: "MyNutriRise workout routines screen with Full Body and Push Day routines and their exercises",
+      alt: "MyNutriRise workouts screen with a saved routine and its exercises",
       caption: "Follow ready-made routines or build your own.",
     },
     {
       name: "diet-plans",
-      alt: "MyNutriRise diet plans screen with the High Protein four-week plan selected",
+      alt: "MyNutriRise diet plans screen listing four-week plans, including High Protein",
       caption: "A four-week High Protein plan built for muscle and satiety.",
     },
     {
       name: "food-detail",
-      alt: "MyNutriRise food detail showing Greek yogurt with granola and its protein, carbs and fat",
+      alt: "MyNutriRise scan review showing a chicken shawarma wrap with its calories, protein, carbs and fat",
       caption: "Every food shows protein, carbs and fat at a glance.",
     },
   ],
@@ -88,7 +88,7 @@ export default (f: Facts): LandingContent => ({
     { type: "h2", text: "High-protein foods, including Middle Eastern favourites" },
     {
       type: "p",
-      text: `You do not need special products to eat a high-protein diet. Grilled chicken, shish tawook, kebabs, fish, eggs, Greek yogurt, labneh, lentils, chickpeas and ful medames are all good sources, and the app covers ${f.CUISINES} cuisines with halal filtering checked across every dish. Our guide to <macroguide>tracking macros in cultural meals</macroguide> shows how to log mixed dishes.`,
+      text: `You do not need special products to eat a high-protein diet. Grilled chicken, shish tawook, kebabs, fish, eggs, Greek yogurt, labneh, lentils, chickpeas and ful medames are all good sources, and the app covers ${f.CUISINES} cuisines, with a dish catalogue screened for pork and alcohol. Our guide to <macroguide>tracking macros in cultural meals</macroguide> shows how to log mixed dishes.`,
     },
     { type: "h2", text: "Building muscle while losing fat" },
     {

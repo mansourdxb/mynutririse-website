@@ -17,7 +17,7 @@ export default (f: Facts) => ({
       key: "Recipes",
       value: `${f.RECIPES} with real ingredient amounts and cooking steps, across ${f.DISHES} dishes`,
     },
-    { key: "Cuisines", value: `${f.CUISINES} world cuisines, halal filtering checked across every dish` },
+    { key: "Cuisines", value: `${f.CUISINES} world cuisines, dish catalogue screened for pork and alcohol` },
     {
       key: "Fasting plans",
       value: `${f.FASTING_PLAN_COUNT} plans including 16:8, 5:2, OMAD, and a Ramadan schedule`,

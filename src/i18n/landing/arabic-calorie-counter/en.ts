@@ -73,7 +73,7 @@ export default (f: Facts): LandingContent => ({
       items: [
         `<b>Snap your meal:</b> the AI identifies the food and estimates portion, calories and macros. Photo scanning is free with ${f.FREE_PHOTO_SCANS_PER_DAY} scans a day; Premium raises it to ${f.PREMIUM_PHOTO_SCANS_PER_DAY}.`,
         "<b>Search in Arabic or English:</b> type the dish as you say it, scan a barcode for packaged food, or log by voice.",
-        `<b>A large recipe library:</b> ${f.RECIPES} recipes from ${f.CUISINES} cuisines, including Gulf and Emirati, Yemeni, Lebanese and Egyptian, with halal filtering checked across every dish.`,
+        `<b>A large recipe library:</b> ${f.RECIPES} recipes from ${f.CUISINES} cuisines, including Gulf and Emirati, Yemeni, Lebanese and Egyptian, with the dish catalogue screened for pork and alcohol.`,
         "<b>A clear daily target:</b> the app sets calorie and protein targets from your body, activity and goal and shows how each meal fits.",
         `<b>Ramadan and fasting:</b> ${f.FASTING_PLAN_COUNT} fasting plans, including a Ramadan schedule.`,
       ],
@@ -111,7 +111,7 @@ export default (f: Facts): LandingContent => ({
     {
       question: "Are the dishes in the app halal?",
       answer:
-        "Halal filtering is checked across every dish in the recipe library, and you can filter recipes by diet.",
+        "The dish and recipe catalogue is screened for pork and alcohol, and dishes that contain either are removed. You can also filter recipes by diet. This is not a halal certification.",
     },
     {
       question: "How accurate are the calorie values?",

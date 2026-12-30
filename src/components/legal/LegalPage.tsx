@@ -43,6 +43,8 @@ const tags = {
   site: plain("https://mynutririse.com"),
   fatsecret: external("https://platform.fatsecret.com"),
   fatsecretPrivacy: external("https://platform.fatsecret.com/privacy"),
+  umamiPrivacy: external("https://umami.is/privacy"),
+  umamiDpa: external("https://umami.is/dpa"),
 };
 
 const pClass: Record<string, string> = {

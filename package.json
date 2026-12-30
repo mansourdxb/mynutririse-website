@@ -8,7 +8,10 @@
     "start": "next start",
     "lint": "eslint",
     "verify:seo": "node scripts/verify-seo.mjs",
-    "test": "vitest run"
+    "test": "vitest run",
+    "build:cloudflare": "STATIC_EXPORT=1 next build && node scripts/cloudflare/postbuild.mjs",
+    "build:cloudflare-preview": "STATIC_EXPORT=1 next build && CF_PREVIEW=1 node scripts/cloudflare/postbuild.mjs",
+    "dev:cloudflare": "wrangler dev --local"
   },
   "dependencies": {
     "framer-motion": "^12.40.0",
@@ -23,8 +26,10 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.6",
+    "sharp": "0.34.5",
     "tailwindcss": "^4",
     "typescript": "^5",
-    "vitest": "4.1.12"
+    "vitest": "4.1.12",
+    "wrangler": "4.162.0"
   }
 }

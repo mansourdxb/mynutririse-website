@@ -189,3 +189,30 @@ describe("navyBodyFat", () => {
     expect(bodyFatCategory("female", 32)).toBe("obese");
   });
 });
+
+describe("caloriesBurned", async () => {
+  const { ACTIVITIES, activityMet, caloriesBurned } = await import("./calc");
+
+  it("is MET × kg × hours, with net excluding the resting 1 MET", () => {
+    // 70 kg, brisk walk (4.8 MET), 30 min: 4.8 × 70 × 0.5 = 168 kcal total, 3.8 × 70 × 0.5 = 133 net.
+    const r = caloriesBurned(activityMet("walkBrisk"), 70, 30);
+    expect(r.total).toBeCloseTo(168);
+    expect(r.net).toBeCloseTo(133);
+  });
+
+  it("scales linearly with weight and time", () => {
+    const a = caloriesBurned(9.3, 60, 60).total;
+    expect(caloriesBurned(9.3, 120, 60).total).toBeCloseTo(a * 2);
+    expect(caloriesBurned(9.3, 60, 30).total).toBeCloseTo(a / 2);
+  });
+
+  it("uses unique keys and Compendium MET values in a plausible range", () => {
+    const keys = ACTIVITIES.map((a) => a.key);
+    expect(new Set(keys).size).toBe(keys.length);
+    for (const a of ACTIVITIES) {
+      expect(a.met).toBeGreaterThan(1);
+      expect(a.met).toBeLessThan(20);
+      expect(a.code).toMatch(/^\d{5}$/);
+    }
+  });
+});

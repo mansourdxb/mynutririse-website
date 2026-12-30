@@ -31,7 +31,7 @@ export default (f: Facts): CompareContent => ({
     },
     {
       feature: "Halal and cultural food",
-      ours: `${f.CUISINES} cuisines incl. Gulf, Middle Eastern and South Asian; halal filtering checked across every dish`,
+      ours: `${f.CUISINES} cuisines incl. Gulf, Middle Eastern and South Asian; dish catalogue screened for pork and alcohol`,
       theirs: "Not mentioned in its store listing",
     },
     {

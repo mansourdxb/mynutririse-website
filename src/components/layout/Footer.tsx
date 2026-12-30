@@ -92,8 +92,8 @@ export function Footer({
               {f.tagline}
             </p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-              <AppStoreButton store="apple" t={t.store} />
-              <AppStoreButton store="google" t={t.store} />
+              <AppStoreButton lang={lang} store="apple" t={t.store} placement="footer" />
+              <AppStoreButton lang={lang} store="google" t={t.store} placement="footer" />
             </div>
             <ul className="mt-6 flex items-center gap-3">
               {SOCIAL_LINKS.map(({ key, url }) => (

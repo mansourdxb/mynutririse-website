@@ -8,7 +8,7 @@ export default (f: Facts) => ({
   intro:
     "Most calorie apps were built around Western menus — search for biryani, mandi, or kabuli pulao and you get a shrug. MyNutriRise is different: halal food tracking is a first-class feature, not an afterthought.",
   library: {
-    title: `Halal-checked across ${f.DISHES} dishes and ${f.CUISINES} cuisines`,
+    title: `${f.CATALOGUE_DISHES} dishes from ${f.CUISINES} cuisines, screened for pork and alcohol`,
     body: "Every dish comes with calories, protein, carbs, and fat per serving — from Adana kebab (380 kcal) to chicken tagine (380 kcal) to kabuli pulao (480 kcal). Browse the libraries your family actually cooks from:",
     cuisines: [
       "Turkish",
@@ -48,7 +48,7 @@ export default (f: Facts) => ({
   faqs: [
     {
       question: "Is MyNutriRise halal-friendly?",
-      answer: `Yes. Halal filtering is checked across every one of the ${f.DISHES} dishes in the catalogue, spanning ${f.CUISINES} world cuisines, with halal-friendly recipes and meal plans — including a dedicated Middle Eastern Healthy plan.`,
+      answer: `Yes. The wider catalogue of ${f.CATALOGUE_DISHES} dishes from ${f.CUISINES} world cuisines is screened for pork and alcohol, and dishes that contain either are removed. That includes the ${f.DISHES} dishes that come with full recipes. There are halal-friendly recipes and meal plans too — including a dedicated Middle Eastern Healthy plan. This is not a halal certification.`,
     },
     {
       question: "Does it have a Ramadan mode?",

@@ -5,7 +5,7 @@ import type { LandingContent } from "../types";
 // AR "رجيم رمضان", RU "питание в Рамадан". Blocks render through
 // src/components/content/ContentBlocks.tsx; link tags are listed in LINK_TAGS there.
 export default (f: Facts): LandingContent => ({
-  metaTitle: "Ramadan Diet Plan: Suhoor & Iftar Guide | MyNutriRise",
+  metaTitle: "Ramadan Diet Plan 2027: Suhoor & Iftar Guide | MyNutriRise",
   metaDescription:
     "A practical Ramadan diet plan: what to eat at suhoor and iftar, staying hydrated, losing weight safely and keeping muscle while fasting. Plan your Ramadan.",
   breadcrumb: "Ramadan Diet Plan",
@@ -25,11 +25,12 @@ export default (f: Facts): LandingContent => ({
     },
     {
       name: "today",
-      alt: "MyNutriRise Today screen showing calories left, macronutrients and steps",
+      alt: "MyNutriRise Today screen showing calories left, macronutrients and today's meals",
       caption: "See calories and protein for the day across both meals.",
     },
   ],
   blocks: [
+    { type: "p", text: "Ramadan 2027 is expected to begin around 8 February and end around 9 March; the exact dates depend on the moon sighting in your country. For more detail, read the <ramadannutrition>Ramadan nutrition guide</ramadannutrition> and how to <ramadanguide>lose weight in Ramadan without losing muscle</ramadanguide>." },
     { type: "h2", text: "What happens to your body in Ramadan" },
     {
       type: "p",
@@ -106,7 +107,7 @@ export default (f: Facts): LandingContent => ({
       items: [
         `A Ramadan schedule is one of ${f.FASTING_PLAN_COUNT} fasting plans in the app, with a timer for your fast.`,
         "Snap a photo of your iftar plate and the AI logs calories and macros, so you can see how the whole evening adds up.",
-        `Halal filtering is checked across every dish, and the library covers ${f.CUISINES} cuisines, including Gulf and Middle Eastern recipes.`,
+        `The dish catalogue is screened for pork and alcohol, and the library covers ${f.CUISINES} cuisines, including Gulf and Middle Eastern recipes.`,
         "The app is fully available in Arabic.",
       ],
     },

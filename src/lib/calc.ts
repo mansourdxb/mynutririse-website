@@ -216,3 +216,90 @@ export function bodyFatCategory(sex: Sex, bf: number): BodyFatCategory {
   if (bf < d) return "average";
   return "obese";
 }
+
+/* ------------------------------------------------------------------ */
+/*  Exercise                                                           */
+/* ------------------------------------------------------------------ */
+
+/**
+ * Activities for the calories-burned calculator, with MET values from the
+ * 2024 Adult Compendium of Physical Activities (Herrmann SD et al., J Sport
+ * Health Sci 2024;13(1):6–12; pacompendium.com, read 2026-12-08). `code` is the
+ * Compendium's specific activity code, so every value can be checked there.
+ * Grouped and ordered as the UI lists them. Speeds in the labels are the
+ * Compendium's mph ranges converted to km/h.
+ */
+export const ACTIVITY_GROUPS = {
+  walking: [
+    { key: "walkSlow", code: "17152", met: 2.8 },
+    { key: "walkModerate", code: "17190", met: 3.8 },
+    { key: "walkBrisk", code: "17200", met: 4.8 },
+    { key: "walkVeryBrisk", code: "17220", met: 5.5 },
+    { key: "hiking", code: "17082", met: 5.3 },
+    { key: "stairs", code: "17138", met: 7.5 },
+  ],
+  running: [
+    { key: "jogging", code: "12020", met: 7.5 },
+    { key: "run8", code: "12030", met: 8.5 },
+    { key: "run10", code: "12050", met: 9.3 },
+    { key: "run11", code: "12070", met: 11.0 },
+    { key: "run12", code: "12080", met: 11.8 },
+    { key: "run16", code: "12120", met: 14.8 },
+  ],
+  cycling: [
+    { key: "bikeLeisure", code: "01010", met: 4.0 },
+    { key: "bikeModerate", code: "01030", met: 8.0 },
+    { key: "bikeFast", code: "01040", met: 10.0 },
+    { key: "bikeStationary", code: "01200", met: 6.8 },
+    { key: "spinClass", code: "01270", met: 9.0 },
+  ],
+  gym: [
+    { key: "weightsModerate", code: "02054", met: 3.5 },
+    { key: "weightsVigorous", code: "02050", met: 6.0 },
+    { key: "circuit", code: "02040", met: 7.5 },
+    { key: "hiit", code: "02214", met: 11.0 },
+    { key: "elliptical", code: "02048", met: 5.0 },
+    { key: "rowing", code: "02071", met: 5.0 },
+    { key: "jumpRope", code: "02068", met: 11.0 },
+    { key: "aerobicDance", code: "02005", met: 4.8 },
+    { key: "yoga", code: "02175", met: 2.3 },
+    { key: "pilates", code: "02105", met: 2.8 },
+  ],
+  sports: [
+    { key: "football", code: "15610", met: 7.0 },
+    { key: "basketball", code: "15055", met: 7.5 },
+    { key: "tennis", code: "15675", met: 6.8 },
+    { key: "badminton", code: "15030", met: 5.5 },
+    { key: "martialArts", code: "15430", met: 10.3 },
+    { key: "boxingBag", code: "15110", met: 5.8 },
+    { key: "swimSlow", code: "18240", met: 5.8 },
+    { key: "swimFast", code: "18230", met: 9.8 },
+  ],
+  daily: [
+    { key: "housework", code: "05030", met: 3.3 },
+    { key: "cooking", code: "05049", met: 3.5 },
+  ],
+} as const;
+
+export type ActivityGroup = keyof typeof ACTIVITY_GROUPS;
+export type ActivityKey = (typeof ACTIVITY_GROUPS)[ActivityGroup][number]["key"];
+
+export const ACTIVITIES = Object.values(ACTIVITY_GROUPS).flat();
+
+export function activityMet(key: ActivityKey): number {
+  return ACTIVITIES.find((a) => a.key === key)!.met;
+}
+
+/**
+ * Calories burned during an activity: MET × body weight (kg) × hours, using the
+ * Compendium's convention that 1 MET ≈ 1 kcal per kg per hour. `total` includes
+ * what the body would burn at rest anyway; `net` subtracts that 1 MET, which is
+ * the figure to add to a daily calorie budget so rest is not counted twice.
+ */
+export function caloriesBurned(met: number, weightKg: number, minutes: number) {
+  const hours = minutes / 60;
+  return {
+    total: met * weightKg * hours,
+    net: Math.max(0, met - 1) * weightKg * hours,
+  };
+}

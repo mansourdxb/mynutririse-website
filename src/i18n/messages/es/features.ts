@@ -65,7 +65,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
     body: "De los kebabs turcos al pulao afgano: cada receta incluye toda su información nutricional, y la comida de tu cultura ocupa un lugar protagonista, no es una entrada que falta en la base de datos.",
     bullets: [
       `${f.RECIPES} recetas con cantidades reales de ingredientes y pasos de preparación`,
-      `${f.CUISINES} cocinas del mundo, con verificación halal en todo el catálogo`,
+      `${f.CUISINES} cocinas del mundo, con el catálogo de platos revisado para excluir cerdo y alcohol`,
       "Filtros inteligentes: vegetariana, keto, alta en proteína y sin gluten",
       "Importa recetas de AllRecipes, BBC Good Food y otros sitios de recetas",
       "Explora por categoría: desayunos, sopas, postres y decenas más",
@@ -103,7 +103,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
   // Floating mock cards. {placeholders} are filled with demo values in code;
   // <count></count> marks where the animated number goes.
   cards: {
-    nutritionAlt: "Resultado de un escaneo de comida con IA en MyNutriRise con calorías, macros y puntaje de salud",
+    nutritionAlt: "Revisión de un escaneo de comida con IA en MyNutriRise con calorías, macros y los alimentos detectados",
     calories: "Calorías",
     caloriesOf: "/ {n} kcal",
     kcalRemaining: "{n} kcal restantes",
@@ -113,14 +113,14 @@ export default (f: Facts): ReturnType<typeof en> => ({
     fat: "Grasa",
     gramUnit: "g",
 
-    wellnessAlt: "Panel de MyNutriRise con seguimiento de calorías, agua, ejercicio y sueño",
+    wellnessAlt: "Pantalla Hoy de MyNutriRise con calorías restantes, consumidas y quemadas, macros y las comidas del día",
     fasting: "Ayuno",
     remaining: "restante",
     protocol: "Protocolo 16:8",
     sleep: "{h} h {m} min de sueño",
     goodQuality: "Buena calidad",
 
-    coachingAlt: "Chat con el coach IA de MyNutriRise con recomendaciones sobre comidas, ejercicio y peso",
+    coachingAlt: "Chat con el coach IA de MyNutriRise que sugiere una comida alta en proteína según las calorías restantes",
     weeklyReport: "Informe semanal",
     consistency: "Constancia",
     avgKcal: "kcal prom.",
@@ -140,7 +140,7 @@ export default (f: Facts): ReturnType<typeof en> => ({
     cuisineChips: ["Turca", "Marroquí", "Pakistaní", "Afgana", "Del Golfo"],
     cultureIncluded: "La comida de tu cultura, incluida",
 
-    workoutsAlt: "Rutinas de entrenamiento de MyNutriRise —Cuerpo completo, Día de empuje y Día de jalón— con botones para empezar",
+    workoutsAlt: "Pantalla de entrenamientos de MyNutriRise con una rutina guardada, sus ejercicios y un botón para iniciarla",
     cardioAlt: "Registro de cardio de MyNutriRise con caminar, correr, ciclismo y natación",
     cardioTracker: "Registro de cardio",
     exercisesCount: `${f.STRENGTH_EXERCISE_COUNT} ejercicios`,

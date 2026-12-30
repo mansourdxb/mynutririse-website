@@ -1,15 +1,18 @@
 import Link from "next/link";
-import { toolPages } from "@/data/tools";
+import { toolPage } from "@/data/tools";
 import { localePath, type Locale } from "@/i18n/config";
 import type { Messages } from "@/i18n/messages";
 import { articlesIn } from "@/i18n/posts";
 
-const cardClass =
-  "group flex h-full flex-col card p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-md hover:ring-emerald-200 dark:hover:ring-emerald-400/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2";
-const moreClass =
-  "rounded-sm font-semibold text-accent-strong transition-colors hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent";
+// The four calculators people search for most (Phase 1 keyword research).
+const FEATURED_TOOLS = ["calorie", "tdee", "macro", "deficit"] as const;
 
-/** "Free tools" grid and "Latest guides" list. Server-rendered internal links. */
+const itemLink =
+  "group block rounded-xl px-4 py-3.5 transition-colors hover:bg-surface-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent";
+const moreLink =
+  "rounded-sm text-sm font-semibold text-accent-strong underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-canvas";
+
+/** Section 5: four free calculators and the three newest guides, as plain internal links. */
 export function HomeResources({
   lang,
   t,
@@ -19,59 +22,47 @@ export function HomeResources({
   t: Messages["home"]["resources"];
   tools: Messages["tools"]["index"]["cards"];
 }) {
-  const latest = articlesIn(lang).slice(0, 6);
+  const latest = articlesIn(lang).slice(0, 3);
 
   return (
-    <section className="relative wash-mint section-y">
-      <div className="container-page space-y-16">
+    <section className="border-t border-line bg-surface py-16 md:py-20">
+      <div className="container-page grid gap-12 lg:grid-cols-2 lg:gap-16">
         <div>
           <p className="eyebrow mb-3">{t.toolsEyebrow}</p>
-          <h2 className="text-h2 text-ink">{t.toolsTitle}</h2>
-          <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {toolPages.map((tool) => (
-              <li key={tool.href}>
-                <Link href={localePath(lang, tool.href)} className={cardClass}>
-                  <span className="text-2xl" aria-hidden="true">
-                    {tool.emoji}
-                  </span>
-                  <h3 className="mt-3 font-semibold text-ink transition-colors group-hover:text-emerald-600 dark:group-hover:text-emerald-400">
-                    {tools[tool.key].title}
-                  </h3>
-                  <p className="mt-1.5 flex-1 text-sm leading-relaxed text-ink-3">
-                    {tools[tool.key].description}
-                  </p>
+          <h2 className="text-h3 text-ink">{t.toolsTitle}</h2>
+          <ul className="-mx-4 mt-6 divide-y divide-line">
+            {FEATURED_TOOLS.map((key) => (
+              <li key={key}>
+                <Link href={localePath(lang, toolPage(key).href)} className={itemLink}>
+                  <span className="font-semibold text-ink group-hover:text-accent-strong">{tools[key].title}</span>
+                  <span className="mt-0.5 block text-sm leading-relaxed text-ink-3">{tools[key].description}</span>
                 </Link>
               </li>
             ))}
           </ul>
-          <p className="mt-6">
-            <Link href={localePath(lang, "/tools")} className={moreClass}>
-              {t.allTools}
+          <p className="mt-5">
+            <Link href={localePath(lang, "/tools")} className={moreLink}>
+              {t.allTools} <span aria-hidden="true" className="inline-block rtl:-scale-x-100">→</span>
             </Link>
           </p>
         </div>
 
         <div>
           <p className="eyebrow mb-3">{t.guidesEyebrow}</p>
-          <h2 className="text-h2 text-ink">{t.guidesTitle}</h2>
-          <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <h2 className="text-h3 text-ink">{t.guidesTitle}</h2>
+          <ul className="-mx-4 mt-6 divide-y divide-line">
             {latest.map(({ article, text }) => (
               <li key={article.slug}>
-                <Link href={localePath(lang, `/blog/${article.slug}`)} className={cardClass}>
-                  <h3 className="font-semibold leading-snug text-ink transition-colors group-hover:text-emerald-600 dark:group-hover:text-emerald-400">
-                    {text.title}
-                  </h3>
-                  <p className="mt-1.5 flex-1 text-sm leading-relaxed text-ink-3">
-                    {text.description}
-                  </p>
-                  <p className="mt-3 text-xs font-medium text-ink-3">{text.readTime}</p>
+                <Link href={localePath(lang, `/blog/${article.slug}`)} className={itemLink}>
+                  <span className="font-semibold text-ink group-hover:text-accent-strong">{text.title}</span>
+                  <span className="mt-0.5 block text-sm leading-relaxed text-ink-3">{text.description}</span>
                 </Link>
               </li>
             ))}
           </ul>
-          <p className="mt-6">
-            <Link href={localePath(lang, "/blog")} className={moreClass}>
-              {t.allGuides}
+          <p className="mt-5">
+            <Link href={localePath(lang, "/blog")} className={moreLink}>
+              {t.allGuides} <span aria-hidden="true" className="inline-block rtl:-scale-x-100">→</span>
             </Link>
           </p>
         </div>
