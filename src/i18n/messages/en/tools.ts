@@ -102,7 +102,7 @@ const tools = (f: Facts) => ({
   },
 
   bmi: {
-    metaTitle: "BMI Calculator for Adults (Free, Accurate)",
+    metaTitle: "BMI Calculator for Men & Women: Free Adult BMI Check",
     metaDescription:
       "Free BMI calculator for adults: enter height and weight in metric or imperial units to get your body mass index and WHO weight category. Check your BMI now.",
     breadcrumb: "BMI Calculator",
@@ -147,7 +147,7 @@ const tools = (f: Facts) => ({
   },
 
   calorie: {
-    metaTitle: "Calorie Deficit Calculator for Weight Loss (Free)",
+    metaTitle: "Weight Loss & Calorie Deficit Calculator (Free)",
     metaDescription:
       "Free calorie deficit calculator: find your maintenance calories and a safe daily target to lose weight with the Mifflin-St Jeor equation. Get your number now.",
     breadcrumb: "Calorie Calculator",
@@ -175,9 +175,9 @@ const tools = (f: Facts) => ({
   },
 
   idealWeight: {
-    metaTitle: "Ideal Weight Calculator by Height & Gender (Free)",
+    metaTitle: "How Much Should I Weigh? Ideal Weight Calculator",
     metaDescription:
-      "Free ideal weight calculator by height and sex, using the Devine and Robinson formulas plus your healthy BMI weight range. Find your target weight in seconds.",
+      "How much should you weigh for your height and sex? Free ideal weight calculator with the Devine and Robinson formulas and your healthy BMI range.",
     breadcrumb: "Ideal Weight",
     title: "Ideal Weight Calculator",
     subtitle: "Estimate a healthy weight range for your height — free, no sign-up needed.",
